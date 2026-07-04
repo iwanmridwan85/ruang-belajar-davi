@@ -1,0 +1,172 @@
+{
+  "1.1": [
+    {
+      "kind": "svg",
+      "caption": "Angka penting dalam pengukuran: sebuah hasil ukur (2,300) — tiap digit punya makna ketelitian. Nol di belakang koma ikut penting.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><text x='200' y='30' text-anchor='middle' fill='#0f172a' font-size='13' font-family='sans-serif'>Angka Penting: 2,300 m (4 a.p.)</text><line x1='40' y1='80' x2='360' y2='80' stroke='rgba(15,23,42,0.5)' stroke-width='1'/><g font-family='monospace'><text x='90' y='115' text-anchor='middle' fill='#0891b2' font-size='34'>2</text><text x='150' y='115' text-anchor='middle' fill='#0f172a' font-size='34'>,</text><text x='195' y='115' text-anchor='middle' fill='#0891b2' font-size='34'>3</text><text x='245' y='115' text-anchor='middle' fill='#7c3aed' font-size='34'>0</text><text x='295' y='115' text-anchor='middle' fill='#7c3aed' font-size='34'>0</text></g><text x='90' y='150' text-anchor='middle' fill='#475569' font-size='10' font-family='sans-serif'>bukan nol</text><text x='195' y='150' text-anchor='middle' fill='#475569' font-size='10' font-family='sans-serif'>bukan nol</text><text x='270' y='150' text-anchor='middle' fill='#475569' font-size='10' font-family='sans-serif'>nol di belakang</text><text x='90' y='163' text-anchor='middle' fill='#0891b2' font-size='10' font-family='sans-serif'>penting</text><text x='195' y='163' text-anchor='middle' fill='#0891b2' font-size='10' font-family='sans-serif'>penting</text><text x='270' y='163' text-anchor='middle' fill='#7c3aed' font-size='10' font-family='sans-serif'>koma: penting</text><text x='200' y='205' text-anchor='middle' fill='#059669' font-size='11' font-family='sans-serif'>Notasi ilmiah: 2,300 = 2,300 x 10^0</text><text x='200' y='223' text-anchor='middle' fill='#d97706' font-size='10' font-family='sans-serif'>Perkalian -> ikut a.p. paling sedikit</text></svg>"
+    }
+  ],
+  "1.2": [
+    {
+      "kind": "svg",
+      "caption": "Penjumlahan vektor metode tip-to-tail: F1 = 6 N (timur) + F2 = 8 N (60 deg) menghasilkan resultan R ~ 12,2 N pada ~34,7 deg.",
+      "svg": "<svg viewBox='0 0 400 260' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ar1' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#0891b2'/></marker><marker id='ar2' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#7c3aed'/></marker><marker id='ar3' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#059669'/></marker></defs><line x1='0' y1='220' x2='400' y2='220' stroke='rgba(15,23,42,0.25)' stroke-width='1'/><line x1='60' y1='220' x2='60' y2='20' stroke='rgba(15,23,42,0.25)' stroke-width='1'/><line x1='60' y1='220' x2='210' y2='220' stroke='#0891b2' stroke-width='2.5' marker-end='url(#ar1)'/><text x='130' y='238' fill='#0891b2' font-size='11' font-family='sans-serif'>F1 = 6 N</text><line x1='210' y1='220' x2='310' y2='87' stroke='#7c3aed' stroke-width='2.5' marker-end='url(#ar2)'/><text x='262' y='150' fill='#7c3aed' font-size='11' font-family='sans-serif'>F2 = 8 N (60 deg)</text><line x1='60' y1='220' x2='310' y2='87' stroke='#059669' stroke-width='3' marker-end='url(#ar3)' stroke-dasharray='0'/><text x='150' y='140' fill='#059669' font-size='12' font-family='sans-serif'>R ~ 12,2 N</text><text x='120' y='210' fill='#475569' font-size='10' font-family='sans-serif'>34,7 deg</text></svg>"
+    },
+    {
+      "kind": "svg",
+      "caption": "Komponen sebuah vektor A: A_x = A cos(theta) (mendatar) dan A_y = A sin(theta) (tegak), membentuk segitiga siku-siku.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='am' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#db2777'/></marker><marker id='ax' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#0891b2'/></marker><marker id='ay' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#d97706'/></marker></defs><line x1='50' y1='200' x2='380' y2='200' stroke='rgba(15,23,42,0.25)'/><line x1='50' y1='200' x2='50' y2='20' stroke='rgba(15,23,42,0.25)'/><line x1='50' y1='200' x2='300' y2='70' stroke='#db2777' stroke-width='3' marker-end='url(#am)'/><text x='170' y='120' fill='#db2777' font-size='12' font-family='sans-serif'>A</text><line x1='50' y1='200' x2='300' y2='200' stroke='#0891b2' stroke-width='2' marker-end='url(#ax)' stroke-dasharray='4 3'/><text x='160' y='218' fill='#0891b2' font-size='11' font-family='sans-serif'>A_x = A cos(theta)</text><line x1='300' y1='200' x2='300' y2='70' stroke='#d97706' stroke-width='2' marker-end='url(#ay)' stroke-dasharray='4 3'/><text x='308' y='140' fill='#d97706' font-size='11' font-family='sans-serif'>A_y = A sin(theta)</text><path d='M 90 200 A 40 40 0 0 0 82 182' fill='none' stroke='#0f172a'/><text x='95' y='190' fill='#0f172a' font-size='11' font-family='sans-serif'>theta</text></svg>"
+    }
+  ],
+  "2.1": [
+    {
+      "kind": "plot",
+      "caption": "Grafik v-t GLBB: truk mengerem dari 20 m/s dengan perlambatan 2,5 m/s^2 hingga berhenti pada t = 8 s. Luas di bawah garis = jarak 80 m.",
+      "xRange": [0, 8],
+      "yRange": [0, 22],
+      "curves": [
+        { "fn": "20 - 2.5*x", "label": "v(t) = 20 - 2,5t", "color": "cy", "dashed": false }
+      ],
+      "points": [
+        { "x": 0, "y": 20, "label": "v0 = 20 m/s", "color": "pk" },
+        { "x": 8, "y": 0, "label": "berhenti", "color": "am" }
+      ],
+      "xLabel": "t (s)",
+      "yLabel": "v (m/s)"
+    },
+    {
+      "kind": "plot",
+      "caption": "Grafik x-t GLBB truk mengerem: posisi melengkung (parabola) hingga berhenti di 80 m. Kemiringan garis singgung = kecepatan sesaat.",
+      "xRange": [0, 8],
+      "yRange": [0, 90],
+      "curves": [
+        { "fn": "20*x - 1.25*x*x", "label": "x(t) = 20t - 1,25t^2", "color": "vi", "dashed": false }
+      ],
+      "points": [
+        { "x": 8, "y": 80, "label": "80 m", "color": "am" }
+      ],
+      "xLabel": "t (s)",
+      "yLabel": "x (m)"
+    }
+  ],
+  "2.2": [
+    {
+      "kind": "plot",
+      "caption": "Grafik v-t jatuh bebas (v0 = 0, g = 9,8 m/s^2): garis lurus v = g t. Setelah 3 s, v = 29,4 m/s; luas di bawah garis = kedalaman 44,1 m.",
+      "xRange": [0, 3],
+      "yRange": [0, 32],
+      "curves": [
+        { "fn": "9.8*x", "label": "v = g t", "color": "cy", "dashed": false }
+      ],
+      "points": [
+        { "x": 3, "y": 29.4, "label": "29,4 m/s", "color": "pk" }
+      ],
+      "xLabel": "t (s)",
+      "yLabel": "v (m/s)"
+    },
+    {
+      "kind": "svg",
+      "caption": "Benda dijatuhkan (v0 = 0): satu-satunya gaya adalah berat w = m g ke bawah; kecepatan bertambah tiap sekon, jarak makin renggang.",
+      "svg": "<svg viewBox='0 0 400 260' xmlns='http://www.w3.org/2000/svg'><defs><marker id='gd' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#e11d48'/></marker></defs><line x1='60' y1='20' x2='60' y2='240' stroke='rgba(15,23,42,0.3)'/><text x='40' y='25' fill='#475569' font-size='10' font-family='sans-serif'>0 s</text><circle cx='60' cy='30' r='7' fill='#0891b2'/><text x='40' y='75' fill='#475569' font-size='10' font-family='sans-serif'>1 s</text><circle cx='60' cy='70' r='7' fill='#0891b2'/><text x='40' y='150' fill='#475569' font-size='10' font-family='sans-serif'>2 s</text><circle cx='60' cy='145' r='7' fill='#0891b2'/><text x='40' y='240' fill='#475569' font-size='10' font-family='sans-serif'>3 s</text><circle cx='60' cy='235' r='7' fill='#0891b2'/><line x1='150' y1='120' x2='150' y2='180' stroke='#e11d48' stroke-width='3' marker-end='url(#gd)'/><text x='160' y='155' fill='#e11d48' font-size='12' font-family='sans-serif'>w = m g</text><text x='150' y='210' fill='#0f172a' font-size='11' font-family='sans-serif'>g = 9,8 m/s^2</text><text x='230' y='75' fill='#059669' font-size='10' font-family='sans-serif'>jarak tiap detik</text><text x='230' y='90' fill='#059669' font-size='10' font-family='sans-serif'>makin besar</text></svg>"
+    }
+  ],
+  "3.1": [
+    {
+      "kind": "plot",
+      "caption": "Lintasan parabola: v0 = 20 m/s, theta = 30 deg, g = 10 m/s^2. Puncak y = 5 m di x ~ 17,3 m; jatuh kembali di jangkauan R ~ 34,6 m.",
+      "xRange": [0, 35],
+      "yRange": [0, 8],
+      "curves": [
+        { "fn": "tan(PI/6)*x - (10/(2*pow(20*cos(PI/6),2)))*x*x", "label": "lintasan y(x)", "color": "cy", "dashed": false }
+      ],
+      "points": [
+        { "x": 17.3, "y": 5, "label": "puncak 5 m", "color": "pk" },
+        { "x": 34.6, "y": 0, "label": "R ~ 34,6 m", "color": "am" }
+      ],
+      "xLabel": "x (m)",
+      "yLabel": "y (m)"
+    },
+    {
+      "kind": "svg",
+      "caption": "Gerak parabola: kecepatan terurai jadi v_x (tetap, mendatar) dan v_y (berubah karena g). Di puncak v_y = 0.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='px' markerWidth='9' markerHeight='9' refX='7' refY='3' orient='auto'><polygon points='0 0, 8 3, 0 6' fill='#0891b2'/></marker><marker id='py' markerWidth='9' markerHeight='9' refX='7' refY='3' orient='auto'><polygon points='0 0, 8 3, 0 6' fill='#d97706'/></marker><marker id='pv' markerWidth='9' markerHeight='9' refX='7' refY='3' orient='auto'><polygon points='0 0, 8 3, 0 6' fill='#db2777'/></marker></defs><line x1='30' y1='210' x2='390' y2='210' stroke='rgba(15,23,42,0.25)'/><path d='M 40 210 Q 200 30 360 210' fill='none' stroke='#7c3aed' stroke-width='2'/><text x='185' y='55' fill='#475569' font-size='10' font-family='sans-serif'>v_y = 0 (puncak)</text><line x1='200' y1='75' x2='250' y2='75' stroke='#0891b2' stroke-width='2' marker-end='url(#px)'/><line x1='40' y1='210' x2='95' y2='170' stroke='#db2777' stroke-width='2.5' marker-end='url(#pv)'/><text x='45' y='160' fill='#db2777' font-size='11' font-family='sans-serif'>v0</text><line x1='40' y1='210' x2='85' y2='210' stroke='#0891b2' stroke-width='2' marker-end='url(#px)'/><text x='55' y='226' fill='#0891b2' font-size='10' font-family='sans-serif'>v_x</text><line x1='40' y1='210' x2='40' y2='172' stroke='#d97706' stroke-width='2' marker-end='url(#py)'/><text x='12' y='192' fill='#d97706' font-size='10' font-family='sans-serif'>v_y</text><line x1='360' y1='210' x2='360' y2='168' stroke='#d97706' stroke-width='2' marker-end='url(#py)'/><line x1='360' y1='210' x2='360' y2='168' stroke='#d97706' stroke-width='0'/><line x1='320' y1='170' x2='360' y2='170' stroke='#0891b2' stroke-width='2' marker-end='url(#px)'/></svg>"
+    }
+  ],
+  "3.2": [
+    {
+      "kind": "svg",
+      "caption": "Gerak melingkar beraturan: kecepatan v selalu menyinggung lingkaran (tangensial), percepatan sentripetal a_s selalu menuju pusat.",
+      "svg": "<svg viewBox='0 0 400 260' xmlns='http://www.w3.org/2000/svg'><defs><marker id='cv' markerWidth='9' markerHeight='9' refX='7' refY='3' orient='auto'><polygon points='0 0, 8 3, 0 6' fill='#0891b2'/></marker><marker id='ca' markerWidth='9' markerHeight='9' refX='7' refY='3' orient='auto'><polygon points='0 0, 8 3, 0 6' fill='#db2777'/></marker></defs><circle cx='200' cy='130' r='90' fill='none' stroke='rgba(15,23,42,0.4)' stroke-width='1.5' stroke-dasharray='4 4'/><circle cx='200' cy='130' r='4' fill='#0f172a'/><text x='185' y='150' fill='#475569' font-size='10' font-family='sans-serif'>pusat</text><line x1='200' y1='130' x2='290' y2='130' stroke='#7c3aed' stroke-width='1.5'/><text x='235' y='124' fill='#7c3aed' font-size='10' font-family='sans-serif'>R</text><circle cx='290' cy='130' r='9' fill='#059669'/><line x1='290' y1='130' x2='290' y2='60' stroke='#0891b2' stroke-width='2.5' marker-end='url(#cv)'/><text x='298' y='90' fill='#0891b2' font-size='11' font-family='sans-serif'>v (tangensial)</text><line x1='290' y1='130' x2='230' y2='130' stroke='#db2777' stroke-width='2.5' marker-end='url(#ca)'/><text x='230' y='118' fill='#db2777' font-size='11' font-family='sans-serif'>a_s = v^2/R</text><text x='200' y='245' text-anchor='middle' fill='#0f172a' font-size='11' font-family='sans-serif'>F_s = m v^2 / R menuju pusat</text></svg>"
+    }
+  ],
+  "4.1": [
+    {
+      "kind": "svg",
+      "caption": "Diagram gaya bebas balok di lantai ditarik gaya F: berat w ke bawah, normal N ke atas, tarikan F, dan gesek f_k melawan gerak.",
+      "svg": "<svg viewBox='0 0 400 260' xmlns='http://www.w3.org/2000/svg'><defs><marker id='fw' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#e11d48'/></marker><marker id='fn' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#059669'/></marker><marker id='ff' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#d97706'/></marker><marker id='fp' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#0891b2'/></marker></defs><line x1='20' y1='180' x2='380' y2='180' stroke='rgba(15,23,42,0.5)' stroke-width='2'/><rect x='150' y='130' width='100' height='50' fill='rgba(124,58,237,0.25)' stroke='#7c3aed' stroke-width='1.5'/><text x='200' y='160' text-anchor='middle' fill='#0f172a' font-size='11' font-family='sans-serif'>m = 10 kg</text><line x1='200' y1='155' x2='200' y2='230' stroke='#e11d48' stroke-width='3' marker-end='url(#fw)'/><text x='208' y='215' fill='#e11d48' font-size='11' font-family='sans-serif'>w = m g</text><line x1='200' y1='130' x2='200' y2='55' stroke='#059669' stroke-width='3' marker-end='url(#fn)'/><text x='208' y='75' fill='#059669' font-size='11' font-family='sans-serif'>N</text><line x1='250' y1='150' x2='340' y2='150' stroke='#0891b2' stroke-width='3' marker-end='url(#fp)'/><text x='285' y='142' fill='#0891b2' font-size='11' font-family='sans-serif'>F = 40 N</text><line x1='150' y1='168' x2='75' y2='168' stroke='#d97706' stroke-width='3' marker-end='url(#ff)'/><text x='75' y='160' fill='#d97706' font-size='11' font-family='sans-serif'>f_k</text></svg>"
+    }
+  ],
+  "4.2": [
+    {
+      "kind": "svg",
+      "caption": "Balok pada bidang miring theta: berat w terurai jadi w sin(theta) sejajar bidang (menuruni) dan w cos(theta) tegak lurus (dilawan N).",
+      "svg": "<svg viewBox='0 0 400 260' xmlns='http://www.w3.org/2000/svg'><defs><marker id='iw' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#e11d48'/></marker><marker id='is' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#0891b2'/></marker><marker id='ip' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#d97706'/></marker><marker id='in' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#059669'/></marker></defs><line x1='40' y1='220' x2='360' y2='220' stroke='rgba(15,23,42,0.4)'/><line x1='40' y1='220' x2='360' y2='90' stroke='rgba(15,23,42,0.5)' stroke-width='2'/><line x1='40' y1='220' x2='360' y2='220' stroke='rgba(15,23,42,0.4)'/><path d='M 90 220 A 50 50 0 0 0 88 205' fill='none' stroke='#0f172a'/><text x='100' y='214' fill='#0f172a' font-size='11' font-family='sans-serif'>theta</text><g transform='translate(200,175) rotate(-22)'><rect x='-28' y='-20' width='56' height='40' fill='rgba(124,58,237,0.25)' stroke='#7c3aed' stroke-width='1.5'/></g><line x1='200' y1='175' x2='200' y2='245' stroke='#e11d48' stroke-width='3' marker-end='url(#iw)'/><text x='206' y='235' fill='#e11d48' font-size='11' font-family='sans-serif'>w</text><line x1='200' y1='175' x2='255' y2='197' stroke='#0891b2' stroke-width='2.5' marker-end='url(#is)'/><text x='232' y='205' fill='#0891b2' font-size='10' font-family='sans-serif'>w sin(theta)</text><line x1='200' y1='175' x2='177' y2='120' stroke='#059669' stroke-width='2.5' marker-end='url(#in)'/><text x='120' y='120' fill='#059669' font-size='10' font-family='sans-serif'>N = w cos(theta)</text><text x='200' y='30' text-anchor='middle' fill='#0f172a' font-size='11' font-family='sans-serif'>a = g(sin theta - mu cos theta)</text></svg>"
+    }
+  ],
+  "5.1": [
+    {
+      "kind": "svg",
+      "caption": "Usaha oleh gaya F pada sudut theta: hanya komponen searah perpindahan (F cos theta) yang melakukan usaha. W = F s cos(theta).",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='wf' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#0891b2'/></marker><marker id='wc' markerWidth='9' markerHeight='9' refX='7' refY='3' orient='auto'><polygon points='0 0, 8 3, 0 6' fill='#059669'/></marker><marker id='ws' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#475569'/></marker></defs><line x1='20' y1='170' x2='380' y2='170' stroke='rgba(15,23,42,0.5)' stroke-width='2'/><rect x='60' y='135' width='70' height='35' fill='rgba(124,58,237,0.25)' stroke='#7c3aed' stroke-width='1.5'/><line x1='115' y1='150' x2='195' y2='105' stroke='#0891b2' stroke-width='3' marker-end='url(#wf)'/><text x='170' y='100' fill='#0891b2' font-size='11' font-family='sans-serif'>F</text><line x1='115' y1='150' x2='210' y2='150' stroke='#059669' stroke-width='2.5' marker-end='url(#wc)' stroke-dasharray='4 3'/><text x='150' y='166' fill='#059669' font-size='10' font-family='sans-serif'>F cos(theta)</text><path d='M 150 150 A 35 35 0 0 0 143 130' fill='none' stroke='#0f172a'/><text x='155' y='142' fill='#0f172a' font-size='10' font-family='sans-serif'>theta</text><line x1='130' y1='200' x2='340' y2='200' stroke='#475569' stroke-width='2' marker-end='url(#ws)'/><text x='220' y='220' fill='#475569' font-size='11' font-family='sans-serif'>perpindahan s</text><text x='300' y='120' fill='#d97706' font-size='11' font-family='sans-serif'>W = F s cos(theta)</text></svg>"
+    }
+  ],
+  "5.2": [
+    {
+      "kind": "svg",
+      "caption": "Kekekalan energi mekanik pada lereng licin: EP di puncak berubah jadi EK di dasar. Total EM = EK + EP tetap.",
+      "svg": "<svg viewBox='0 0 400 260' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='40' x2='120' y2='40' stroke='rgba(15,23,42,0.4)'/><path d='M 120 40 Q 200 150 340 220' fill='none' stroke='rgba(15,23,42,0.5)' stroke-width='2'/><line x1='40' y1='220' x2='360' y2='220' stroke='rgba(15,23,42,0.4)'/><circle cx='105' cy='30' r='9' fill='#7c3aed'/><circle cx='325' cy='210' r='9' fill='#0891b2'/><g font-family='sans-serif'><rect x='30' y='60' width='30' height='90' fill='#7c3aed' opacity='0.85'/><text x='45' y='158' text-anchor='middle' fill='#7c3aed' font-size='9'>EP</text><rect x='65' y='140' width='30' height='10' fill='#0891b2' opacity='0.85'/><text x='80' y='158' text-anchor='middle' fill='#0891b2' font-size='9'>EK</text></g><text x='45' y='50' text-anchor='middle' fill='#0f172a' font-size='9' font-family='sans-serif'>puncak</text><g font-family='sans-serif'><rect x='300' y='125' width='30' height='25' fill='#7c3aed' opacity='0.85'/><text x='315' y='118' text-anchor='middle' fill='#7c3aed' font-size='9'>EP</text><rect x='335' y='75' width='30' height='75' fill='#0891b2' opacity='0.85'/><text x='350' y='68' text-anchor='middle' fill='#0891b2' font-size='9'>EK</text></g><text x='330' y='245' text-anchor='middle' fill='#0f172a' font-size='9' font-family='sans-serif'>dasar</text><text x='200' y='250' text-anchor='middle' fill='#059669' font-size='11' font-family='sans-serif'>EM = EK + EP = konstan</text></svg>"
+    }
+  ],
+  "6.1": [
+    {
+      "kind": "svg",
+      "caption": "Impuls = perubahan momentum. Bola datang v0 = +15 m/s, memantul v = -12 m/s; dinding memberi impuls F dt = m(v - v0).",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='mi' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#0891b2'/></marker><marker id='mo' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#db2777'/></marker></defs><rect x='330' y='30' width='30' height='180' fill='rgba(15,23,42,0.15)' stroke='rgba(15,23,42,0.5)'/><text x='345' y='225' text-anchor='middle' fill='#475569' font-size='10' font-family='sans-serif'>dinding</text><circle cx='120' cy='90' r='14' fill='#0891b2'/><line x1='140' y1='90' x2='230' y2='90' stroke='#0891b2' stroke-width='3' marker-end='url(#mi)'/><text x='150' y='80' fill='#0891b2' font-size='11' font-family='sans-serif'>v0 = +15 m/s (datang)</text><circle cx='120' cy='160' r='14' fill='#db2777'/><line x1='230' y1='160' x2='140' y2='160' stroke='#db2777' stroke-width='3' marker-end='url(#mo)'/><text x='150' y='150' fill='#db2777' font-size='11' font-family='sans-serif'>v = -12 m/s (pantul)</text><text x='200' y='225' text-anchor='middle' fill='#d97706' font-size='11' font-family='sans-serif'>I = m(v - v0) = -5,4 N.s</text></svg>"
+    }
+  ],
+  "6.2": [
+    {
+      "kind": "svg",
+      "caption": "Tumbukan tak lenting sama sekali: A (2 kg, 4 m/s) menumbuk B (3 kg, diam), lalu menempel bergerak bersama 1,6 m/s. Momentum kekal, EK berkurang.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ba' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#0891b2'/></marker><marker id='bb' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#059669'/></marker></defs><text x='100' y='30' text-anchor='middle' fill='#475569' font-size='11' font-family='sans-serif'>SEBELUM</text><line x1='30' y1='80' x2='190' y2='80' stroke='rgba(15,23,42,0.3)'/><circle cx='70' cy='65' r='14' fill='#0891b2'/><text x='70' y='69' text-anchor='middle' fill='#e8edf5' font-size='10' font-family='sans-serif'>A</text><line x1='88' y1='65' x2='128' y2='65' stroke='#0891b2' stroke-width='2.5' marker-end='url(#ba)'/><text x='95' y='55' fill='#0891b2' font-size='9' font-family='sans-serif'>4 m/s</text><circle cx='165' cy='65' r='17' fill='#059669'/><text x='165' y='69' text-anchor='middle' fill='#e8edf5' font-size='10' font-family='sans-serif'>B</text><text x='165' y='50' text-anchor='middle' fill='#059669' font-size='9' font-family='sans-serif'>diam</text><text x='100' y='150' text-anchor='middle' fill='#475569' font-size='11' font-family='sans-serif'>SESUDAH (menempel)</text><line x1='30' y1='200' x2='260' y2='200' stroke='rgba(15,23,42,0.3)'/><circle cx='120' cy='185' r='14' fill='#0891b2'/><circle cx='148' cy='185' r='17' fill='#059669'/><line x1='168' y1='185' x2='218' y2='185' stroke='#db2777' stroke-width='3' marker-end='url(#bb)'/><text x='175' y='175' fill='#db2777' font-size='10' font-family='sans-serif'>1,6 m/s</text><text x='320' y='120' text-anchor='middle' fill='#d97706' font-size='10' font-family='sans-serif'>p kekal</text><text x='320' y='138' text-anchor='middle' fill='#e11d48' font-size='10' font-family='sans-serif'>EK turun 9,6 J</text></svg>"
+    }
+  ],
+  "7.1": [
+    {
+      "kind": "svg",
+      "caption": "Torsi: gaya F pada jarak r dari poros menghasilkan torsi tau = F r sin(theta). Gaya tangensial (theta = 90 deg) paling efektif memutar.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='tf' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#0891b2'/></marker></defs><circle cx='120' cy='140' r='75' fill='rgba(124,58,237,0.18)' stroke='#7c3aed' stroke-width='1.5'/><circle cx='120' cy='140' r='6' fill='#0f172a'/><text x='120' y='165' text-anchor='middle' fill='#475569' font-size='10' font-family='sans-serif'>poros</text><line x1='120' y1='140' x2='195' y2='140' stroke='#d97706' stroke-width='2'/><text x='150' y='133' fill='#d97706' font-size='11' font-family='sans-serif'>r</text><line x1='195' y1='140' x2='195' y2='65' stroke='#0891b2' stroke-width='3' marker-end='url(#tf)'/><text x='202' y='95' fill='#0891b2' font-size='11' font-family='sans-serif'>F (tangensial)</text><path d='M 155 105 A 55 55 0 0 1 178 90' fill='none' stroke='#059669' stroke-width='1.5'/><text x='250' y='180' fill='#0f172a' font-size='12' font-family='sans-serif'>tau = F r sin(theta)</text><text x='250' y='200' fill='#059669' font-size='11' font-family='sans-serif'>Sum tau = I alpha</text></svg>"
+    }
+  ],
+  "7.2": [
+    {
+      "kind": "svg",
+      "caption": "Kesetimbangan batang: tumpuan N_A dan N_B menahan berat batang (200 N) dan beban (600 N). Sum F = 0 dan Sum tau = 0 -> N_A = 550 N, N_B = 250 N.",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ea' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#059669'/></marker><marker id='eb' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#059669'/></marker><marker id='ew' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#e11d48'/></marker><marker id='ep' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#d97706'/></marker></defs><rect x='50' y='115' width='300' height='14' fill='rgba(124,58,237,0.35)' stroke='#7c3aed'/><text x='50' y='108' fill='#475569' font-size='9' font-family='sans-serif'>A (0 m)</text><text x='330' y='108' fill='#475569' font-size='9' font-family='sans-serif'>B (4 m)</text><line x1='55' y1='115' x2='55' y2='55' stroke='#059669' stroke-width='3' marker-end='url(#ea)'/><text x='30' y='50' fill='#059669' font-size='10' font-family='sans-serif'>N_A=550</text><line x1='345' y1='115' x2='345' y2='75' stroke='#059669' stroke-width='3' marker-end='url(#eb)'/><text x='320' y='68' fill='#059669' font-size='10' font-family='sans-serif'>N_B=250</text><line x1='125' y1='129' x2='125' y2='195' stroke='#d97706' stroke-width='3' marker-end='url(#ep)'/><text x='105' y='212' fill='#d97706' font-size='9' font-family='sans-serif'>P=600 (1 m)</text><line x1='200' y1='129' x2='200' y2='180' stroke='#e11d48' stroke-width='3' marker-end='url(#ew)'/><text x='205' y='170' fill='#e11d48' font-size='9' font-family='sans-serif'>W=200 (2 m)</text><text x='200' y='30' text-anchor='middle' fill='#0f172a' font-size='11' font-family='sans-serif'>Sum F = 0 ; Sum tau = 0</text></svg>"
+    }
+  ],
+  "8.1": [
+    {
+      "kind": "svg",
+      "caption": "Hukum Archimedes: balok tercelup mengalami gaya apung F_apung = rho g V ke atas, melawan berat w. Tekanan bawah > tekanan atas.",
+      "svg": "<svg viewBox='0 0 400 260' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ha' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#059669'/></marker><marker id='hw' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><polygon points='0 0, 9 3, 0 6' fill='#e11d48'/></marker></defs><rect x='40' y='55' width='320' height='185' fill='rgba(8,145,178,0.12)' stroke='rgba(8,145,178,0.4)'/><line x1='40' y1='55' x2='360' y2='55' stroke='#0891b2' stroke-width='1.5'/><text x='300' y='48' fill='#0891b2' font-size='10' font-family='sans-serif'>permukaan air</text><rect x='160' y='115' width='80' height='70' fill='rgba(124,58,237,0.4)' stroke='#7c3aed' stroke-width='1.5'/><text x='200' y='155' text-anchor='middle' fill='#0f172a' font-size='10' font-family='sans-serif'>balok</text><line x1='200' y1='115' x2='200' y2='55' stroke='#059669' stroke-width='3' marker-end='url(#ha)'/><text x='210' y='80' fill='#059669' font-size='11' font-family='sans-serif'>F_apung</text><line x1='200' y1='185' x2='200' y2='230' stroke='#e11d48' stroke-width='3' marker-end='url(#hw)'/><text x='210' y='220' fill='#e11d48' font-size='11' font-family='sans-serif'>w = m g</text><text x='70' y='210' fill='#475569' font-size='10' font-family='sans-serif'>P = rho g h (naik dgn kedalaman)</text></svg>"
+    }
+  ],
+  "8.2": [
+    {
+      "kind": "svg",
+      "caption": "Kontinuitas & Bernoulli: pipa menyempit -> aliran lebih cepat (A1 v1 = A2 v2) tetapi tekanan turun (P makin rendah saat v makin besar).",
+      "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'><defs><marker id='q1' markerWidth='9' markerHeight='9' refX='7' refY='3' orient='auto'><polygon points='0 0, 8 3, 0 6' fill='#0891b2'/></marker><marker id='q2' markerWidth='9' markerHeight='9' refX='7' refY='3' orient='auto'><polygon points='0 0, 8 3, 0 6' fill='#db2777'/></marker></defs><path d='M 20 60 L 200 60 L 300 100 L 380 100 L 380 140 L 300 140 L 200 180 L 20 180 Z' fill='rgba(8,145,178,0.12)' stroke='rgba(15,23,42,0.5)' stroke-width='1.5'/><text x='90' y='115' fill='#0891b2' font-size='11' font-family='sans-serif'>A1 besar</text><text x='90' y='132' fill='#0891b2' font-size='10' font-family='sans-serif'>v1 kecil, P1 tinggi</text><line x1='60' y1='120' x2='120' y2='120' stroke='#0891b2' stroke-width='2.5' marker-end='url(#q1)'/><text x='305' y='95' fill='#db2777' font-size='11' font-family='sans-serif'>A2 kecil</text><text x='300' y='158' fill='#db2777' font-size='10' font-family='sans-serif'>v2 besar, P2 rendah</text><line x1='315' y1='120' x2='370' y2='120' stroke='#db2777' stroke-width='3' marker-end='url(#q2)'/><text x='200' y='215' text-anchor='middle' fill='#d97706' font-size='11' font-family='sans-serif'>A1 v1 = A2 v2 ; P + rho v^2/2 = konstan</text></svg>"
+    }
+  ]
+}

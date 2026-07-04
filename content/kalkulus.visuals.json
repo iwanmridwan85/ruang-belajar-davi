@@ -1,0 +1,251 @@
+{
+  "1.1": [
+    {
+      "kind": "plot",
+      "caption": "Grafik f(x)=√(x-3). Domain mulai dari x=3 (titik awal), range [0,∞) yaitu proyeksi kurva ke sumbu-y.",
+      "xRange": [-1, 12],
+      "yRange": [-1, 4],
+      "curves": [
+        { "fn": "Math.sqrt(x-3)", "label": "f(x)=√(x-3)", "color": "cy", "dashed": false }
+      ],
+      "points": [
+        { "x": 3, "y": 0, "label": "(3, 0) awal domain", "color": "pk" }
+      ],
+      "xLabel": "x", "yLabel": "y"
+    }
+  ],
+  "1.2": [
+    {
+      "kind": "plot",
+      "caption": "Transformasi grafik: parabola dasar y=x² (putus-putus) digeser ke kanan 2 dan ke atas 3 menjadi g(x)=(x-2)²+3 dengan puncak (2,3).",
+      "xRange": [-3, 6],
+      "yRange": [-1, 12],
+      "curves": [
+        { "fn": "x*x", "label": "y=x²", "color": "vi", "dashed": true },
+        { "fn": "(x-2)*(x-2)+3", "label": "g(x)=(x-2)²+3", "color": "cy", "dashed": false }
+      ],
+      "points": [
+        { "x": 0, "y": 0, "label": "puncak (0,0)", "color": "vi" },
+        { "x": 2, "y": 3, "label": "puncak (2,3)", "color": "pk" }
+      ],
+      "xLabel": "x", "yLabel": "y"
+    }
+  ],
+  "2.1": [
+    {
+      "kind": "plot",
+      "caption": "f(x)=(x²-9)/(x-3) sama dengan garis y=x+3 kecuali ada lubang di x=3. Saat x→3 nilai fungsi menuju 6.",
+      "xRange": [-2, 6],
+      "yRange": [-2, 10],
+      "curves": [
+        { "fn": "x+3", "label": "f(x)=(x²-9)/(x-3)", "color": "cy", "dashed": false }
+      ],
+      "points": [
+        { "x": 3, "y": 6, "label": "lubang (3, 6)", "color": "pk" }
+      ],
+      "xLabel": "x", "yLabel": "y"
+    }
+  ],
+  "2.2": [
+    {
+      "kind": "plot",
+      "caption": "f(x)=(3x²+5x-1)/(6x²-2x+4) mendekati asimtot datar y=1/2 (putus-putus) saat x makin besar.",
+      "xRange": [-20, 20],
+      "yRange": [-1, 2],
+      "curves": [
+        { "fn": "(3*x*x+5*x-1)/(6*x*x-2*x+4)", "label": "f(x)", "color": "cy", "dashed": false },
+        { "fn": "0.5", "label": "asimtot y=1/2", "color": "am", "dashed": true }
+      ],
+      "xLabel": "x", "yLabel": "y"
+    },
+    {
+      "kind": "plot",
+      "caption": "f(x)=1/x memiliki asimtot tegak di x=0 (fungsi meledak ke ±∞) dan asimtot datar y=0.",
+      "xRange": [-5, 5],
+      "yRange": [-6, 6],
+      "curves": [
+        { "fn": "1/x", "label": "f(x)=1/x", "color": "vi", "dashed": false }
+      ],
+      "xLabel": "x", "yLabel": "y"
+    }
+  ],
+  "3.1": [
+    {
+      "kind": "plot",
+      "caption": "Turunan f(x)=x² di x=3. Garis singgung (amber) menyentuh kurva di (3,9) dengan kemiringan f'(3)=6.",
+      "xRange": [-1, 6],
+      "yRange": [-2, 20],
+      "curves": [
+        { "fn": "x*x", "label": "f(x)=x²", "color": "cy", "dashed": false }
+      ],
+      "tangent": { "fn": "x*x", "at": 3, "color": "am" },
+      "points": [
+        { "x": 3, "y": 9, "label": "(3, 9)", "color": "pk" }
+      ],
+      "xLabel": "x", "yLabel": "y"
+    }
+  ],
+  "3.2": [
+    {
+      "kind": "plot",
+      "caption": "Posisi s(t)=t²-6t+5. Kemiringan (kecepatan) nol di t=3: sebelumnya turun (mundur), sesudahnya naik (maju). Titik (3,-4) adalah minimum.",
+      "xRange": [0, 6],
+      "yRange": [-6, 8],
+      "curves": [
+        { "fn": "x*x-6*x+5", "label": "s(t)=t²-6t+5", "color": "cy", "dashed": false }
+      ],
+      "tangent": { "fn": "x*x-6*x+5", "at": 3, "color": "am" },
+      "points": [
+        { "x": 3, "y": -4, "label": "berhenti sesaat (3,-4)", "color": "pk" }
+      ],
+      "xLabel": "t", "yLabel": "s"
+    },
+    {
+      "kind": "plot",
+      "caption": "f(x)=|x| kontinu tetapi tidak punya turunan di x=0 karena ada sudut tajam: kemiringan kiri (-1) ≠ kanan (+1).",
+      "xRange": [-4, 4],
+      "yRange": [-1, 4],
+      "curves": [
+        { "fn": "Math.abs(x)", "label": "f(x)=|x|", "color": "vi", "dashed": false }
+      ],
+      "points": [
+        { "x": 0, "y": 0, "label": "sudut tajam (0,0)", "color": "pk" }
+      ],
+      "xLabel": "x", "yLabel": "y"
+    }
+  ],
+  "4.1": [
+    {
+      "kind": "plot",
+      "caption": "Fungsi f(x)=(x²+1)(3x-2) (cyan) dan turunannya f'(x)=9x²-4x+3 (dashed). Turunan bernilai nol di titik datar kurva.",
+      "xRange": [-3, 3],
+      "yRange": [-15, 25],
+      "curves": [
+        { "fn": "(x*x+1)*(3*x-2)", "label": "f(x)=(x²+1)(3x-2)", "color": "cy", "dashed": false },
+        { "fn": "9*x*x-4*x+3", "label": "f'(x)=9x²-4x+3", "color": "am", "dashed": true }
+      ],
+      "xLabel": "x", "yLabel": "y"
+    }
+  ],
+  "4.2": [
+    {
+      "kind": "plot",
+      "caption": "Lingkaran x²+y²=25 (turunan implisit). Setengah atas (cyan) dan bawah (violet); di titik (3,4) kemiringan garis singgung dy/dx=-x/y=-3/4.",
+      "xRange": [-6, 6],
+      "yRange": [-6, 6],
+      "curves": [
+        { "fn": "Math.sqrt(25-x*x)", "label": "y=√(25-x²)", "color": "cy", "dashed": false },
+        { "fn": "-Math.sqrt(25-x*x)", "label": "y=-√(25-x²)", "color": "vi", "dashed": false }
+      ],
+      "points": [
+        { "x": 3, "y": 4, "label": "(3, 4)", "color": "pk" }
+      ],
+      "xLabel": "x", "yLabel": "y"
+    }
+  ],
+  "5.1": [
+    {
+      "kind": "plot",
+      "caption": "f(x)=x³-3x²+4. Maksimum lokal di (0,4) [cekung ke bawah] dan minimum lokal di (2,0) [cekung ke atas], keduanya titik kritis f'(x)=0.",
+      "xRange": [-1.5, 3.5],
+      "yRange": [-2, 8],
+      "curves": [
+        { "fn": "x*x*x-3*x*x+4", "label": "f(x)=x³-3x²+4", "color": "cy", "dashed": false }
+      ],
+      "points": [
+        { "x": 0, "y": 4, "label": "maks (0,4)", "color": "pk" },
+        { "x": 2, "y": 0, "label": "min (2,0)", "color": "gr" }
+      ],
+      "xLabel": "x", "yLabel": "y"
+    }
+  ],
+  "5.2": [
+    {
+      "kind": "svg",
+      "caption": "Laju terkait: balon bola ditiup, dr/dt=2 cm/detik. Saat r=5, volume bertambah dV/dt=4πr²·(dr/dt)=200π cm³/detik.",
+      "svg": "<svg viewBox='0 0 400 260' xmlns='http://www.w3.org/2000/svg'><defs><marker id='a' markerWidth='8' markerHeight='8' refX='6' refY='3' orient='auto'><path d='M0 0 L6 3 L0 6 z' fill='#d97706'/></marker></defs><circle cx='150' cy='140' r='55' fill='none' stroke='#0891b2' stroke-width='2'/><circle cx='150' cy='140' r='85' fill='none' stroke='#7c3aed' stroke-width='2' stroke-dasharray='5 4'/><line x1='150' y1='140' x2='205' y2='140' stroke='#db2777' stroke-width='2'/><text x='168' y='133' fill='#db2777' font-size='12'>r=5</text><line x1='205' y1='140' x2='235' y2='140' stroke='#d97706' stroke-width='2' marker-end='url(#a)'/><text x='150' y='145' fill='#0f172a' font-size='11' text-anchor='middle'>bola</text><text x='300' y='100' fill='#475569' font-size='11'>dr/dt = 2</text><text x='300' y='120' fill='#475569' font-size='11'>cm/detik</text><text x='240' y='170' fill='#059669' font-size='12'>dV/dt = 4πr²·(dr/dt)</text><text x='240' y='190' fill='#059669' font-size='12'>= 200π cm³/detik</text><text x='150' y='240' fill='#0f172a' font-size='11' text-anchor='middle'>jari-jari membesar → volume membesar</text></svg>"
+    }
+  ],
+  "6.1": [
+    {
+      "kind": "plot",
+      "caption": "Antiturunan: F(x)=2x³-2x²+5x (cyan) adalah fungsi yang turunannya f(x)=6x²-4x+5 (dashed). Integrasi membalik diferensiasi.",
+      "xRange": [-2, 3],
+      "yRange": [-10, 40],
+      "curves": [
+        { "fn": "2*x*x*x-2*x*x+5*x", "label": "F(x)=2x³-2x²+5x", "color": "cy", "dashed": false },
+        { "fn": "6*x*x-4*x+5", "label": "f(x)=6x²-4x+5", "color": "am", "dashed": true }
+      ],
+      "xLabel": "x", "yLabel": "y"
+    }
+  ],
+  "6.2": [
+    {
+      "kind": "plot",
+      "caption": "Integran 2x·(x²+1)⁵ (amber, putus-putus) dan hasil substitusinya (x²+1)⁶/6 + C (cyan). Turunan kurva cyan tepat menghasilkan kurva amber.",
+      "xRange": [-1.5, 1.5],
+      "yRange": [-40, 60],
+      "curves": [
+        { "fn": "2*x*Math.pow(x*x+1,5)", "label": "f(x)=2x·(x²+1)⁵", "color": "am", "dashed": true },
+        { "fn": "Math.pow(x*x+1,6)/6", "label": "∫f = (x²+1)⁶/6", "color": "cy", "dashed": false }
+      ],
+      "xLabel": "x", "yLabel": "y"
+    }
+  ],
+  "7.1": [
+    {
+      "kind": "plot",
+      "caption": "Jumlah Riemann untuk f(x)=x² pada [0,2]: luas daerah di bawah kurva ditaksir dengan persegi panjang. Nilai eksaknya 8/3 ≈ 2,67.",
+      "xRange": [-0.5, 2.5],
+      "yRange": [-0.5, 5],
+      "curves": [
+        { "fn": "x*x", "label": "f(x)=x²", "color": "cy", "dashed": false }
+      ],
+      "area": { "fn": "x*x", "from": 0, "to": 2, "color": "vi" },
+      "xLabel": "x", "yLabel": "y"
+    },
+    {
+      "kind": "svg",
+      "caption": "Empat persegi panjang ujung kanan menaksir luas di bawah y=x² pada [0,2]. Tinggi tiap batang = f di ujung kanannya; Σ ≈ 3,75.",
+      "svg": "<svg viewBox='0 0 400 260' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='220' x2='380' y2='220' stroke='rgba(15,23,42,0.5)' stroke-width='1'/><line x1='40' y1='220' x2='40' y2='20' stroke='rgba(15,23,42,0.5)' stroke-width='1'/><rect x='40' y='210' width='80' height='10' fill='#7c3aed' fill-opacity='0.35' stroke='#7c3aed'/><rect x='120' y='180' width='80' height='40' fill='#7c3aed' fill-opacity='0.35' stroke='#7c3aed'/><rect x='200' y='130' width='80' height='90' fill='#7c3aed' fill-opacity='0.35' stroke='#7c3aed'/><rect x='280' y='60' width='80' height='160' fill='#7c3aed' fill-opacity='0.35' stroke='#7c3aed'/><path d='M40 220 Q 200 220 360 60' fill='none' stroke='#0891b2' stroke-width='2'/><text x='75' y='234' fill='#475569' font-size='10'>0.5</text><text x='157' y='234' fill='#475569' font-size='10'>1</text><text x='233' y='234' fill='#475569' font-size='10'>1.5</text><text x='316' y='234' fill='#475569' font-size='10'>2</text><text x='300' y='50' fill='#0891b2' font-size='11'>y=x²</text><text x='110' y='40' fill='#0f172a' font-size='11'>Σ f(xᵢ)·Δx ≈ 3.75</text></svg>"
+    }
+  ],
+  "7.2": [
+    {
+      "kind": "plot",
+      "caption": "Teorema Dasar Kalkulus: ∫₁³ 2x dx = [x²]₁³ = 9-1 = 8, yaitu luas daerah di bawah garis y=2x antara x=1 dan x=3.",
+      "xRange": [0, 4],
+      "yRange": [0, 8],
+      "curves": [
+        { "fn": "2*x", "label": "f(x)=2x", "color": "cy", "dashed": false }
+      ],
+      "area": { "fn": "2*x", "from": 1, "to": 3, "color": "gr" },
+      "xLabel": "x", "yLabel": "y"
+    }
+  ],
+  "8.1": [
+    {
+      "kind": "plot",
+      "caption": "Luas antara garis y=x+2 (atas) dan parabola y=x² (bawah), dari titik potong x=-1 sampai x=2. Luasnya 9/2 = 4,5.",
+      "xRange": [-2.5, 3],
+      "yRange": [-1, 6],
+      "curves": [
+        { "fn": "x+2", "label": "y=x+2 (atas)", "color": "cy", "dashed": false },
+        { "fn": "x*x", "label": "y=x² (bawah)", "color": "vi", "dashed": false }
+      ],
+      "area": { "fn": "x+2", "from": -1, "to": 2, "color": "gr" },
+      "points": [
+        { "x": -1, "y": 1, "label": "(-1, 1)", "color": "pk" },
+        { "x": 2, "y": 4, "label": "(2, 4)", "color": "pk" }
+      ],
+      "xLabel": "x", "yLabel": "y"
+    }
+  ],
+  "8.2": [
+    {
+      "kind": "svg",
+      "caption": "Metode cakram: daerah di bawah y=√x [0,4] diputar terhadap sumbu-x. Tiap irisan adalah cakram jari-jari r=√x, volume V=π∫₀⁴ x dx = 8π.",
+      "svg": "<svg viewBox='0 0 400 260' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='140' x2='370' y2='140' stroke='rgba(15,23,42,0.5)' stroke-width='1'/><text x='372' y='144' fill='#475569' font-size='10'>x</text><path d='M40 140 Q 180 78 340 55' fill='none' stroke='#0891b2' stroke-width='2'/><path d='M40 140 Q 180 202 340 225' fill='none' stroke='#0891b2' stroke-width='2' stroke-opacity='0.4'/><text x='298' y='48' fill='#0891b2' font-size='11'>y=√x</text><ellipse cx='230' cy='140' rx='9' ry='47' fill='#7c3aed' fill-opacity='0.4' stroke='#7c3aed'/><line x1='230' y1='140' x2='230' y2='93' stroke='#db2777' stroke-width='2'/><text x='236' y='115' fill='#db2777' font-size='11'>r=√x</text><ellipse cx='120' cy='140' rx='6' ry='33' fill='#7c3aed' fill-opacity='0.25' stroke='#7c3aed' stroke-opacity='0.6'/><ellipse cx='320' cy='140' rx='11' ry='58' fill='#7c3aed' fill-opacity='0.25' stroke='#7c3aed' stroke-opacity='0.6'/><text x='40' y='250' fill='#0f172a' font-size='11'>V = π∫₀⁴ (√x)² dx = π∫₀⁴ x dx = 8π ≈ 25.13</text></svg>"
+    }
+  ]
+}

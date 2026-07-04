@@ -1,0 +1,395 @@
+[
+  {
+    "id": "fisika-2-1.1",
+    "subject": "Fisika 2",
+    "semester": 2,
+    "bab": 1,
+    "babTitle": "Suhu & Kalor",
+    "code": "1.1",
+    "title": "Suhu, Pemuaian & Kalor Jenis",
+    "ringkasan": "Selamat datang di Fisika 2, Davi! Semester lalu kita berkutat dengan gerak dan gaya; sekarang kita masuk ke dunia panas, listrik, dan gelombang. Bab pertama ini soal suhu dan kalor — tema yang sangat kepakai di Teknik Pertambangan, misalnya saat memahami pemuaian rel lori, ekspansi termal pipa air tambang, atau panas yang timbul saat mata bor menembus batuan keras. Sebelum menghitung, bangun dulu intuisi fisisnya: panas bukanlah 'zat' yang mengalir, melainkan energi yang berpindah karena partikel-partikel benda saling bertumbukan dan menukar energi kinetik.\n\nSuhu adalah ukuran rata-rata energi kinetik translasi partikel suatu benda; makin cepat rata-rata gerak partikel, makin tinggi suhunya. Kalor (Q) adalah energi yang berpindah dari benda bersuhu tinggi ke benda bersuhu rendah semata-mata karena beda suhu. Keduanya beda tegas: suhu satuan SI-nya kelvin (K) dan merupakan besaran keadaan; kalor satuan SI-nya joule (J) dan merupakan energi yang sedang berpindah. Skala Celsius dan Kelvin punya ukuran derajat yang sama (kenaikan 1 °C = kenaikan 1 K), hanya beda titik nol: T(K) = t(°C) + 273,15. Skala Fahrenheit dipakai di sebagian literatur teknik: t(°F) = 9/5·t(°C) + 32. Nol mutlak (0 K = −273,15 °C) adalah batas bawah suhu, saat energi kinetik partikel mencapai minimum kuantumnya — dan tak pernah bisa dilewati.\n\nSaat suhu naik, jarak setimbang antar partikel membesar sehingga kebanyakan zat memuai. Untuk zat padat berbentuk batang, pemuaian panjang: ΔL = α·L0·ΔT, dengan α koefisien muai panjang (satuan /°C atau /K) dan L0 panjang mula-mula. Untuk pelat (dua dimensi), pemuaian luas memakai koefisien muai luas β ≈ 2α: ΔA = β·A0·ΔT. Untuk benda pejal (tiga dimensi) atau zat cair, pemuaian volume memakai γ ≈ 3α: ΔV = γ·V0·ΔT. Faktor 2 dan 3 muncul karena pemuaian terjadi serentak di dua atau tiga arah tegak lurus. Inilah alasan sambungan rel dan tumpuan jembatan diberi celah muai — tanpa celah, tegangan termal bisa membengkokkan atau mematahkan struktur.\n\nUntuk menaikkan suhu benda tanpa mengubah wujudnya diperlukan kalor Q = m·c·ΔT, dengan m massa (kg), c kalor jenis (J/(kg·K)), dan ΔT perubahan suhu (K). Kalor jenis menyatakan berapa joule yang diperlukan untuk menaikkan suhu 1 kg zat sebesar 1 K. Kalor jenis air sangat besar (c_air ≈ 4.200 J/(kg·K)), sehingga air lambat panas dan lambat dingin — sifat yang membuatnya ideal sebagai pendingin mesin dan penstabil iklim. Kapasitas kalor total benda C = m·c (satuan J/K) menyatakan kalor untuk menaikkan suhu seluruh benda itu sebesar 1 K.\n\nDalam soal pencampuran, gunakan Asas Black yang tak lain adalah kekekalan energi: bila hanya ada pertukaran kalor antar benda dalam wadah terisolasi, kalor yang dilepas benda panas sama dengan kalor yang diserap benda dingin, Q_lepas = Q_terima. Benda panas mendingin (ΔT negatif) dan benda dingin memanas (ΔT positif) sampai keduanya mencapai suhu setimbang yang sama.\n\nKesalahan yang sering terjadi, Davi: (1) lupa mengubah °C ke K padahal untuk ΔT keduanya bernilai sama sehingga sering aman, TAPI untuk rumus yang memakai suhu mutlak (nanti di gas dan radiasi) wajib kelvin; (2) tertukar antara kalor jenis c (per kg) dengan kapasitas kalor C (per benda); (3) memakai γ = 2α untuk volume — ingat volume tiga dimensi jadi γ ≈ 3α; (4) memasukkan massa dalam gram ke rumus SI. Jaga selalu satuan SI (kg, J, K, m) dan cek orde besarnya di akhir.",
+    "rumus": [
+      "Konversi suhu: T(K) = t(°C) + 273,15 ; t(°F) = 9/5·t(°C) + 32",
+      "Pemuaian panjang: ΔL = α·L0·ΔT ; L = L0(1 + α·ΔT) ; α satuan /°C atau /K",
+      "Pemuaian luas: ΔA = β·A0·ΔT, β ≈ 2α",
+      "Pemuaian volume: ΔV = γ·V0·ΔT, γ ≈ 3α (juga untuk zat cair)",
+      "Kalor untuk perubahan suhu: Q = m·c·ΔT (m dalam kg, c dalam J/(kg·K), ΔT dalam K)",
+      "Kapasitas kalor: C = m·c (satuan J/K), sehingga Q = C·ΔT",
+      "Asas Black (kekekalan energi): Q_lepas = Q_terima",
+      "Kalor jenis air: c_air ≈ 4.200 J/(kg·K) ; kalor jenis es ≈ 2.100 J/(kg·K)"
+    ],
+    "contoh": "Contoh 1 — Pemuaian rel\nSebatang rel baja panjang 10,00 m pada suhu 20 °C. Koefisien muai panjang baja α = 1,2×10^-5 /°C. Berapa pertambahan panjang rel jika suhunya naik menjadi 50 °C?\n\nDiketahui:\n- L0 = 10,00 m\n- α = 1,2×10^-5 /°C\n- T1 = 20 °C, T2 = 50 °C\n\nDitanya: ΔL = ?\n\nJawab:\nLangkah 1 — Perubahan suhu: ΔT = 50 − 20 = 30 °C\nLangkah 2 — Rumus muai panjang: ΔL = α·L0·ΔT\nLangkah 3 — ΔL = (1,2×10^-5)(10,00)(30) = 3,6×10^-3 m = 3,6 mm\n\nJadi rel memanjang sekitar 3,6 mm — itulah sebabnya sambungan rel diberi celah.\n\nContoh 2 — Memanaskan air\nBerapa kalor untuk menaikkan suhu 3,0 kg air dari 25 °C menjadi 100 °C? Gunakan c_air = 4.200 J/(kg·K).\n\nDiketahui:\n- m = 3,0 kg\n- c = 4.200 J/(kg·K)\n- ΔT = 100 − 25 = 75 K\n\nDitanya: Q = ?\n\nJawab:\nLangkah 1 — Rumus: Q = m·c·ΔT\nLangkah 2 — Q = (3,0)(4.200)(75)\nLangkah 3 — Q = 945.000 J = 9,45×10^5 J ≈ 945 kJ\n\nJadi diperlukan sekitar 945 kJ.\n\nContoh 3 — Asas Black (mencari kalor jenis logam)\nSepotong logam bermassa 0,50 kg pada 90 °C dimasukkan ke 1,0 kg air 20 °C dalam wadah terisolasi. Suhu akhir campuran 25 °C. Tentukan kalor jenis logam (c_air = 4.200 J/(kg·K)).\n\nDiketahui:\n- m_logam = 0,50 kg, T_logam = 90 °C\n- m_air = 1,0 kg, T_air = 20 °C\n- T_akhir = 25 °C\n\nDitanya: c_logam = ?\n\nJawab:\nLangkah 1 — Kalor diterima air: Q_terima = m_air·c_air·ΔT_air = (1,0)(4.200)(25 − 20) = 21.000 J\nLangkah 2 — Kalor dilepas logam: Q_lepas = m_logam·c_logam·ΔT_logam = (0,50)·c_logam·(90 − 25) = 32,5·c_logam\nLangkah 3 — Asas Black: Q_lepas = Q_terima → 32,5·c_logam = 21.000\nLangkah 4 — c_logam = 21.000 / 32,5 ≈ 646 J/(kg·K)\n\nJadi kalor jenis logam ≈ 6,5×10^2 J/(kg·K).",
+    "latihan": [
+      "Sebuah pipa tembaga panjang 25 m pada 15 °C dipasang di lokasi tambang. Jika α tembaga = 1,7×10^-5 /°C, berapa panjangnya saat suhu mencapai 45 °C?",
+      "Sebuah pelat aluminium berluas 2,0 m^2 pada 20 °C memiliki α = 2,4×10^-5 /°C. Berapa pertambahan luasnya jika suhu naik menjadi 70 °C? (gunakan β ≈ 2α)",
+      "Berapa kalor yang diperlukan untuk menaikkan suhu 2,0 kg air dari 25 °C menjadi 80 °C? Gunakan c_air = 4.200 J/(kg·K).",
+      "Sepotong logam bermassa 0,50 kg pada suhu 90 °C dimasukkan ke 1,0 kg air 20 °C. Suhu akhir campuran 25 °C. Dengan asas Black, tentukan kalor jenis logam tersebut (c_air = 4.200 J/(kg·K)).",
+      "Sebuah bejana berisi 0,80 kg air 15 °C dituangi 0,20 kg air panas 90 °C. Jika tidak ada kalor yang hilang ke lingkungan, berapa suhu akhir campuran?",
+      "Sebuah tangki baja volume 5,0×10^-2 m^3 pada 10 °C dipanaskan hingga 60 °C. Jika γ baja ≈ 3,6×10^-5 /°C, berapa pertambahan volumenya?"
+    ],
+    "sumber": [
+      { "label": "OpenStax University Physics Vol. 2 — Temperature and Heat", "url": "https://openstax.org/details/books/university-physics-volume-2" },
+      { "label": "HyperPhysics — Heat and Thermodynamics", "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html" }
+    ]
+  },
+  {
+    "id": "fisika-2-1.2",
+    "subject": "Fisika 2",
+    "semester": 2,
+    "bab": 1,
+    "babTitle": "Suhu & Kalor",
+    "code": "1.2",
+    "title": "Perubahan Wujud & Perpindahan Kalor",
+    "ringkasan": "Lanjutan bab suhu-kalor, Davi. Kali ini kita bahas dua hal: apa yang terjadi saat kalor membuat zat berubah wujud (mencair, menguap, membeku, mengembun), dan bagaimana kalor berpindah dari satu tempat ke tempat lain. Di tambang, ini penting untuk memahami pendinginan mesin diesel, ventilasi terowongan agar udara panas keluar, pengeringan bijih, dan pembentukan embun di dinding lubang tambang.\n\nMulai dari intuisi: saat kamu terus memanaskan es batu, suhunya naik sampai 0 °C, lalu — walau api tetap menyala — suhunya berhenti naik sampai seluruh es mencair. Kenapa? Karena energi yang masuk dipakai untuk memutus ikatan antar molekul (mengubah susunan padat menjadi cair), bukan menambah energi kinetik rata-rata (suhu). Kalor yang terlibat dalam perubahan wujud disebut kalor laten (tersembunyi) dan besarnya Q = m·L. Kalor lebur L_f dipakai untuk peralihan padat↔cair, kalor uap L_v untuk peralihan cair↔gas. Untuk air: L_f ≈ 3,34×10^5 J/kg dan L_v ≈ 2,26×10^6 J/kg. Perhatikan L_v jauh lebih besar — melepaskan diri dari fase cair ke gas jauh lebih 'mahal' energinya. Pada grafik suhu-vs-kalor, muncul bagian mendatar (suhu tetap) tiap kali terjadi perubahan wujud, dan bagian miring (suhu naik) saat kalor sensibel Q = m·c·ΔT bekerja.\n\nKalor berpindah dengan tiga cara. Konduksi: perpindahan energi lewat zat (biasanya padat) melalui tumbukan partikel tanpa perpindahan materinya, dengan laju Q/t = k·A·ΔT/L, di mana k konduktivitas termal (W/(m·K)), A luas penampang, ΔT beda suhu kedua sisi, dan L tebal. Logam ber-k besar (konduktor panas baik); udara, wol, dan busa ber-k kecil (isolator). Konveksi: perpindahan kalor lewat aliran fluida (cair/gas) — fluida panas memuai, jadi lebih ringan, lalu naik, sementara fluida dingin turun menggantikannya; lajunya didekati Q/t = h·A·ΔT dengan h koefisien konveksi. Inilah mengapa udara panas naik di terowongan tambang dan sistem ventilasi mengandalkan aliran ini.\n\nCara ketiga adalah radiasi: perpindahan kalor lewat gelombang elektromagnetik (terutama inframerah) tanpa memerlukan medium — beginilah panas Matahari sampai ke Bumi menembus ruang hampa. Daya yang dipancarkan permukaan mengikuti hukum Stefan-Boltzmann: P = e·σ·A·T^4, dengan e emisivitas (0 ≤ e ≤ 1, benda hitam sempurna e = 1), σ = 5,67×10^-8 W/(m^2·K^4), A luas permukaan, dan T suhu mutlak dalam kelvin. Perhatikan pangkat empat: menaikkan suhu dua kali lipat membuat pancaran radiasi naik 2^4 = 16 kali.\n\nStrategi menyelesaikan soal gabungan: pecah proses menjadi tahap-tahap dan hitung kalor tiap tahap secara terpisah, lalu jumlahkan. Contoh urutan lengkap untuk es → uap: (1) panaskan es dengan Q = m·c_es·ΔT, (2) lebur es dengan Q = m·L_f, (3) panaskan air dengan Q = m·c_air·ΔT, (4) uapkan air dengan Q = m·L_v. Kalor total = Σ(m·c·ΔT) + Σ(m·L).\n\nKesalahan yang sering muncul: (1) lupa bahwa suhu TETAP selama perubahan wujud, sehingga keliru menambahkan m·c·ΔT saat mencair; (2) tertukar antara L_f dan L_v; (3) untuk radiasi memakai suhu °C, padahal T^4 wajib kelvin; (4) lupa bahwa konduksi bergantung tebal L — makin tebal isolator, makin kecil laju kalornya.",
+    "rumus": [
+      "Kalor laten (perubahan wujud): Q = m·L (satuan J), suhu tetap selama proses",
+      "Kalor lebur air: L_f ≈ 3,34×10^5 J/kg ; kalor uap air: L_v ≈ 2,26×10^6 J/kg",
+      "Kalor sensibel (perubahan suhu): Q = m·c·ΔT",
+      "Konduksi: Q/t = k·A·ΔT/L (k dalam W/(m·K))",
+      "Konveksi: Q/t = h·A·ΔT (h koefisien konveksi, W/(m^2·K))",
+      "Radiasi (Stefan-Boltzmann): P = e·σ·A·T^4, σ = 5,67×10^-8 W/(m^2·K^4), T dalam K",
+      "Kalor total proses bertahap: Q_total = Σ(m·c·ΔT) + Σ(m·L)"
+    ],
+    "contoh": "Contoh 1 — Menguapkan air\nBerapa kalor untuk menguapkan seluruhnya 0,50 kg air yang sudah berada pada 100 °C? Gunakan L_v = 2,26×10^6 J/kg.\n\nDiketahui: m = 0,50 kg, L_v = 2,26×10^6 J/kg\nDitanya: Q = ?\nJawab:\nLangkah 1 — Karena air sudah 100 °C, hanya perlu kalor uap: Q = m·L_v\nLangkah 2 — Q = (0,50)(2,26×10^6) = 1,13×10^6 J\nJadi diperlukan ≈ 1,13×10^6 J (1,13 MJ).\n\nContoh 2 — Es menjadi air (gabungan sensibel + laten)\nHitung kalor total untuk mengubah 0,20 kg es −10 °C menjadi air 20 °C. Gunakan c_es = 2.100 J/(kg·K), c_air = 4.200 J/(kg·K), L_f = 3,34×10^5 J/kg.\n\nDiketahui: m = 0,20 kg; tahap: es −10→0 °C, lebur, air 0→20 °C\nDitanya: Q_total = ?\nJawab:\nLangkah 1 — Panaskan es: Q1 = m·c_es·ΔT = (0,20)(2.100)(10) = 4.200 J\nLangkah 2 — Lebur es: Q2 = m·L_f = (0,20)(3,34×10^5) = 66.800 J\nLangkah 3 — Panaskan air: Q3 = m·c_air·ΔT = (0,20)(4.200)(20) = 16.800 J\nLangkah 4 — Jumlahkan: Q_total = 4.200 + 66.800 + 16.800 = 87.800 J ≈ 8,78×10^4 J\nPerhatikan langkah peleburan menyerap kalor terbesar.\n\nContoh 3 — Radiasi Stefan-Boltzmann\nSebuah permukaan seluas 2,0 m^2 dengan emisivitas e = 0,90 bersuhu 400 K. Hitung daya radiasi yang dipancarkan (σ = 5,67×10^-8 W/(m^2·K^4)).\n\nDiketahui: A = 2,0 m^2, e = 0,90, T = 400 K\nDitanya: P = ?\nJawab:\nLangkah 1 — Hitung T^4 = (400)^4 = 2,56×10^10 K^4\nLangkah 2 — P = e·σ·A·T^4 = (0,90)(5,67×10^-8)(2,0)(2,56×10^10)\nLangkah 3 — P = (0,90)(5,67×10^-8)(2,0) = 1,0206×10^-7 ; kalikan T^4: P = 1,0206×10^-7 × 2,56×10^10 ≈ 2.613 W\nJadi permukaan memancarkan daya ≈ 2,6×10^3 W.",
+    "latihan": [
+      "Berapa kalor untuk menguapkan seluruhnya 0,50 kg air yang sudah berada pada 100 °C? Gunakan L_v = 2,26×10^6 J/kg.",
+      "Hitung kalor total untuk mengubah 0,30 kg es −5 °C menjadi air 40 °C (c_es = 2.100, c_air = 4.200 J/(kg·K), L_f = 3,34×10^5 J/kg).",
+      "Dinding batu bata terowongan tebal 0,20 m dan luas 5,0 m^2 memiliki k = 0,80 W/(m·K). Jika beda suhu kedua sisi 15 °C, berapa laju konduksi kalor Q/t melaluinya?",
+      "Sebuah permukaan seluas 2,0 m^2 dengan emisivitas e = 0,90 bersuhu 400 K. Hitung daya radiasi yang dipancarkan (σ = 5,67×10^-8 W/(m^2·K^4)).",
+      "Sebuah jendela kaca tebal 4,0×10^-3 m dan luas 1,5 m^2 memiliki k = 0,80 W/(m·K). Jika beda suhu antara sisi dalam dan luar 20 °C, hitung laju kalor yang lolos.",
+      "Berapa kalor yang harus dilepas untuk mengubah 0,25 kg air 100 °C menjadi es 0 °C? (nyatakan tahapnya: dinginkan air, bekukan; L_f = 3,34×10^5 J/kg, c_air = 4.200 J/(kg·K))"
+    ],
+    "sumber": [
+      { "label": "OpenStax University Physics Vol. 2 — Heat Transfer, Phase Changes", "url": "https://openstax.org/details/books/university-physics-volume-2" },
+      { "label": "HyperPhysics — Heat Transfer", "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html" }
+    ]
+  },
+  {
+    "id": "fisika-2-2.1",
+    "subject": "Fisika 2",
+    "semester": 2,
+    "bab": 2,
+    "babTitle": "Termodinamika",
+    "code": "2.1",
+    "title": "Usaha Gas & Hukum I Termodinamika",
+    "ringkasan": "Sekarang kita naik level, Davi: dari sekadar kalor mengalir ke bagaimana kalor bisa diubah menjadi kerja mekanik. Inilah termodinamika — ilmu di balik mesin diesel, kompresor udara, dan pompa hidraulik yang banyak dipakai di tambang. Bab ini fokus pada Hukum I Termodinamika, yang tak lain adalah hukum kekekalan energi dalam wujud kalor dan usaha.\n\nBayangkan gas terkurung dalam silinder berpiston. Saat gas dipanaskan, ia mendorong piston keluar — gas melakukan usaha (kerja) W terhadap lingkungan. Pada tekanan konstan (proses isobarik), usaha ini sederhana: W = p·ΔV, karena gaya pada piston = p·A dan perpindahannya = ΔV/A. Secara umum, saat tekanan berubah, usaha adalah luas di bawah kurva pada diagram tekanan-volume (p-V): W = ∫p dV. Diagram p-V adalah alat visual terpenting di termodinamika — kalau kamu bisa membaca luas di bawah kurvanya, kamu bisa membaca usahanya. Bila gas memuai (ΔV > 0), gas melakukan usaha positif pada lingkungan; bila dikompresi (ΔV < 0), lingkungan melakukan usaha pada gas dan W bertanda negatif.\n\nEnergi dalam U adalah total energi kinetik dan potensial seluruh partikel gas. Untuk gas ideal, U hanya bergantung pada suhu — tidak pada volume atau tekanan secara terpisah. Untuk gas ideal monoatomik, U = (3/2)·n·R·T dengan n jumlah mol dan R = 8,314 J/(mol·K); untuk gas diatomik pada suhu kamar, U = (5/2)·n·R·T. Karena U hanya fungsi suhu, ΔU = 0 berarti suhu tetap, dan ΔU > 0 berarti suhu naik.\n\nHukum I Termodinamika mengikat semuanya: ΔU = Q − W. Artinya, perubahan energi dalam sistem = kalor yang masuk ke sistem dikurangi usaha yang dilakukan sistem. Konvensi tanda yang kita pakai (dan yang paling umum di fisika): Q positif bila kalor masuk ke sistem, Q negatif bila kalor keluar; W positif bila sistem memuai (melakukan usaha keluar), W negatif bila sistem dikompresi. Contoh membaca: bila gas menyerap 500 J kalor dan melakukan 200 J usaha, energi dalamnya naik ΔU = 500 − 200 = 300 J (suhu naik).\n\nDua kapasitas kalor gas berbeda tergantung prosesnya: Cv (volume tetap) dan Cp (tekanan tetap). Pada volume tetap gas tak melakukan usaha, jadi semua kalor menjadi energi dalam; pada tekanan tetap sebagian kalor 'terbuang' jadi usaha memuai, sehingga Cp selalu lebih besar. Hubungan keduanya adalah relasi Mayer: Cp − Cv = R (per mol). Ini pondasi untuk menganalisis proses isotermal, isobarik, isokhorik, dan adiabatik di topik berikutnya.\n\nKesalahan umum, Davi: (1) tertukar tanda W — ingat W oleh sistem yang memuai bertanda positif, dan pada kompresi W negatif; (2) memakai rumus ΔU = Q + W (konvensi 'kimia' yang berbeda) tanpa konsisten — pilih satu konvensi dan pegang terus; (3) lupa bahwa untuk gas ideal ΔU ditentukan hanya oleh perubahan suhu; (4) memasukkan tekanan dalam kPa atau volume dalam liter tanpa mengubah ke Pa dan m^3 (1 L = 1×10^-3 m^3).",
+    "rumus": [
+      "Usaha isobarik (tekanan tetap): W = p·ΔV = p(V2 − V1), satuan J",
+      "Usaha umum: W = ∫p dV = luas di bawah kurva pada diagram p-V",
+      "Hukum I Termodinamika: ΔU = Q − W (Q masuk positif, W oleh sistem positif)",
+      "Persamaan gas ideal: p·V = n·R·T, R = 8,314 J/(mol·K)",
+      "Energi dalam gas monoatomik: U = (3/2)·n·R·T ; diatomik: U = (5/2)·n·R·T",
+      "Perubahan energi dalam gas ideal: ΔU hanya bergantung pada ΔT",
+      "Relasi Mayer: Cp − Cv = R (per mol)",
+      "Konversi satuan: 1 L = 1×10^-3 m^3 ; 1 atm ≈ 1,01×10^5 Pa"
+    ],
+    "contoh": "Contoh 1 — Isobarik dasar\nGas ideal menyerap kalor Q = 500 J sambil memuai pada tekanan tetap 1,0×10^5 Pa dari volume 2,0×10^-3 m^3 menjadi 4,0×10^-3 m^3. Tentukan usaha dan perubahan energi dalam.\n\nDiketahui: Q = 500 J, p = 1,0×10^5 Pa, V1 = 2,0×10^-3 m^3, V2 = 4,0×10^-3 m^3\nDitanya: W dan ΔU\nJawab:\nLangkah 1 — ΔV = 4,0×10^-3 − 2,0×10^-3 = 2,0×10^-3 m^3\nLangkah 2 — W = p·ΔV = (1,0×10^5)(2,0×10^-3) = 200 J\nLangkah 3 — ΔU = Q − W = 500 − 200 = 300 J\nEnergi dalam naik 300 J (suhu naik); 200 J terpakai jadi usaha memuai.\n\nContoh 2 — Kompresi (usaha negatif)\nSuatu gas dikompresi pada tekanan tetap 2,0×10^5 Pa dari 5,0×10^-3 m^3 menjadi 2,0×10^-3 m^3, sambil melepas kalor 400 J. Tentukan W dan ΔU.\n\nDiketahui: p = 2,0×10^5 Pa, V1 = 5,0×10^-3 m^3, V2 = 2,0×10^-3 m^3, Q = −400 J (dilepas)\nDitanya: W dan ΔU\nJawab:\nLangkah 1 — ΔV = 2,0×10^-3 − 5,0×10^-3 = −3,0×10^-3 m^3\nLangkah 2 — W = p·ΔV = (2,0×10^5)(−3,0×10^-3) = −600 J (lingkungan menekan gas)\nLangkah 3 — ΔU = Q − W = (−400) − (−600) = +200 J\nMeski kalor keluar, energi dalam naik 200 J karena kompresi memberi energi lebih besar.\n\nContoh 3 — Pemanasan volume tetap\n0,50 mol gas ideal monoatomik dipanaskan dari 300 K ke 400 K pada volume tetap. Berapa ΔU dan Q? (R = 8,314 J/(mol·K))\n\nDiketahui: n = 0,50 mol, T1 = 300 K, T2 = 400 K, U = (3/2)nRT\nDitanya: ΔU dan Q\nJawab:\nLangkah 1 — ΔU = (3/2)·n·R·ΔT = (3/2)(0,50)(8,314)(100) = 623,55 J ≈ 624 J\nLangkah 2 — Pada volume tetap W = 0, jadi Q = ΔU + W = 624 + 0 = 624 J\nJadi ΔU ≈ 624 J dan seluruh kalor 624 J menjadi energi dalam.",
+    "latihan": [
+      "Gas melakukan usaha 350 J saat memuai, sementara energi dalamnya berkurang 120 J. Berapa kalor yang dilibatkan, dan apakah gas menyerap atau melepas kalor?",
+      "Suatu gas dikompresi pada tekanan tetap 2,0×10^5 Pa dari 5,0×10^-3 m^3 menjadi 2,0×10^-3 m^3. Hitung usaha yang dilakukan gas (perhatikan tandanya).",
+      "0,50 mol gas ideal monoatomik dipanaskan sehingga suhunya naik dari 300 K ke 400 K pada volume tetap. Berapa perubahan energi dalamnya? (R = 8,314 J/(mol·K), gunakan U = (3/2)nRT).",
+      "Gas ideal memuai pada tekanan tetap 1,5×10^5 Pa sehingga volumenya bertambah 4,0 L (1 L = 1×10^-3 m^3). Bila gas menyerap 900 J kalor, tentukan usaha dan perubahan energi dalamnya.",
+      "Sebanyak 1,0 mol gas ideal monoatomik berada pada 350 K. Hitung energi dalamnya, lalu tentukan berapa kalor yang harus ditambahkan pada volume tetap untuk menaikkan suhunya menjadi 420 K.",
+      "Pada suatu proses, gas menerima 250 J kalor dan energi dalamnya bertambah 400 J. Tentukan usaha yang dilakukan gas dan jelaskan apakah gas memuai atau dikompresi."
+    ],
+    "sumber": [
+      { "label": "OpenStax University Physics Vol. 2 — The First Law of Thermodynamics", "url": "https://openstax.org/details/books/university-physics-volume-2" },
+      { "label": "HyperPhysics — First Law of Thermodynamics", "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html" }
+    ]
+  },
+  {
+    "id": "fisika-2-2.2",
+    "subject": "Fisika 2",
+    "semester": 2,
+    "bab": 2,
+    "babTitle": "Termodinamika",
+    "code": "2.2",
+    "title": "Proses Termodinamika, Hukum II & Efisiensi Mesin",
+    "ringkasan": "Di topik ini kita bedah empat proses termodinamika klasik, lalu masuk ke Hukum II Termodinamika dan efisiensi mesin kalor, Davi. Inilah inti dari pertanyaan besar: mengapa mesin tambang tak pernah bisa 100% efisien, dan berapa batas maksimum yang secara fisika mungkin dicapai.\n\nEmpat proses baku pada gas ideal, semuanya bisa dibaca dari diagram p-V. (1) Isotermal — suhu tetap, sehingga ΔU = 0 (energi dalam gas ideal hanya fungsi suhu); dari Hukum I, Q = W, dan usaha memuai isotermal W = n·R·T·ln(V2/V1). Kurvanya melengkung (hiperbola p·V = tetap). (2) Isobarik — tekanan tetap, W = p·ΔV, kurvanya garis mendatar. (3) Isokhorik (isovolumetrik) — volume tetap, tak ada usaha (W = 0), sehingga seluruh kalor menjadi energi dalam ΔU = Q; kurvanya garis tegak. (4) Adiabatik — tak ada pertukaran kalor (Q = 0), sehingga ΔU = −W; bila gas memuai adiabatik ia melakukan usaha dengan mengorbankan energi dalamnya sehingga suhunya turun. Pada adiabatik berlaku p·V^γ = tetap dengan γ = Cp/Cv (γ ≈ 1,67 untuk monoatomik, ≈ 1,40 untuk diatomik). Menggambar tiap proses di diagram p-V sangat membantu menentukan tanda usaha.\n\nHukum II Termodinamika menyatakan arah alami proses. Rumusan Clausius: kalor tidak dapat mengalir spontan dari benda dingin ke benda panas (butuh usaha luar, seperti pada kulkas/AC). Rumusan Kelvin-Planck: tidak ada mesin kalor yang dapat mengubah SELURUH kalor yang diserapnya menjadi usaha — selalu ada kalor yang terbuang ke reservoir dingin. Konsep pemersatunya adalah entropi (S), ukuran ketakteraturan/penyebaran energi. Pada setiap proses spontan, entropi total alam semesta selalu bertambah: ΔS_total ≥ 0. Untuk kalor Q yang berpindah pada suhu T, perubahan entropi ΔS = Q/T (satuan J/K).\n\nMesin kalor bekerja dalam siklus: menyerap kalor Q_H dari reservoir panas (suhu T_H), mengubah sebagian menjadi usaha W, dan membuang sisanya Q_C ke reservoir dingin (suhu T_C). Kekekalan energi memberi W = Q_H − Q_C. Efisiensinya η = W/Q_H = 1 − Q_C/Q_H — makin kecil kalor terbuang, makin tinggi efisiensi. Batas atas ideal ditetapkan oleh mesin Carnot (siklus reversibel dua isotermal + dua adiabatik): η_Carnot = 1 − T_C/T_H, dengan suhu WAJIB dalam kelvin. Tidak ada mesin nyata yang bisa melampaui efisiensi Carnot pada suhu reservoir yang sama — ini pagar mutlak yang dipasang alam, langsung akibat Hukum II.\n\nUntuk mesin pendingin/kalor terbalik (kulkas, AC, pompa kalor), ukurannya adalah koefisien performa COP, bukan efisiensi; kulkas: COP = Q_C/W. Perhatikan efisiensi bisa dinaikkan dengan memperbesar T_H atau memperkecil T_C — inilah alasan mesin uap bekerja pada suhu tinggi.\n\nKesalahan umum: (1) memakai °C dalam rumus Carnot — HARUS kelvin; (2) mengira mesin bisa mencapai 100% (melanggar Hukum II); (3) tertukar Q_H dan Q_C; (4) lupa ΔU = 0 pada isotermal sehingga salah menghitung Q; (5) memakai rumus isotermal untuk proses adiabatik. Selalu identifikasi dulu jenis prosesnya sebelum memilih rumus.",
+    "rumus": [
+      "Isotermal (T tetap): ΔU = 0, Q = W = n·R·T·ln(V2/V1)",
+      "Isobarik (p tetap): W = p·ΔV",
+      "Isokhorik (V tetap): W = 0, ΔU = Q",
+      "Adiabatik (Q = 0): ΔU = −W, p·V^γ = tetap, γ = Cp/Cv (mono ≈ 1,67, diatomik ≈ 1,40)",
+      "Mesin kalor: W = Q_H − Q_C",
+      "Efisiensi mesin: η = W/Q_H = 1 − Q_C/Q_H",
+      "Efisiensi maksimum Carnot: η_Carnot = 1 − T_C/T_H (T dalam K)",
+      "Entropi: ΔS = Q/T (satuan J/K), untuk proses spontan ΔS_total ≥ 0",
+      "COP pendingin: COP = Q_C/W"
+    ],
+    "contoh": "Contoh 1 — Usaha isotermal\n0,40 mol gas ideal memuai isotermal pada 350 K dari 1,0×10^-3 m^3 menjadi 3,0×10^-3 m^3. Hitung usaha (R = 8,314 J/(mol·K)).\n\nDiketahui: n = 0,40 mol, T = 350 K, V1 = 1,0×10^-3, V2 = 3,0×10^-3 m^3\nDitanya: W\nJawab:\nLangkah 1 — W = n·R·T·ln(V2/V1)\nLangkah 2 — V2/V1 = 3,0, ln 3,0 = 1,0986\nLangkah 3 — W = (0,40)(8,314)(350)(1,0986) = 1.279 J ≈ 1,28×10^3 J\nKarena isotermal, ΔU = 0 dan Q = W = 1,28×10^3 J (gas menyerap kalor sebanyak usaha yang dilakukan).\n\nContoh 2 — Efisiensi mesin & Carnot\nSebuah mesin menyerap Q_H = 2.000 J dan membuang Q_C = 1.500 J tiap siklus, antara reservoir 500 K dan 300 K. Hitung W, η, dan η_Carnot, lalu bandingkan.\n\nDiketahui: Q_H = 2.000 J, Q_C = 1.500 J, T_H = 500 K, T_C = 300 K\nDitanya: W, η, η_Carnot\nJawab:\nLangkah 1 — W = Q_H − Q_C = 2.000 − 1.500 = 500 J\nLangkah 2 — η = W/Q_H = 500/2.000 = 0,25 = 25%\nLangkah 3 — η_Carnot = 1 − T_C/T_H = 1 − 300/500 = 0,40 = 40%\nLangkah 4 — Efisiensi nyata (25%) < batas Carnot (40%), konsisten dengan Hukum II.\n\nContoh 3 — Merancang mesin Carnot\nSebuah mesin Carnot bekerja antara 600 K dan 300 K dan menyerap 1.200 J dari reservoir panas tiap siklus. Hitung efisiensi maksimum dan usaha yang dihasilkan.\n\nDiketahui: T_H = 600 K, T_C = 300 K, Q_H = 1.200 J\nDitanya: η_Carnot dan W\nJawab:\nLangkah 1 — η_Carnot = 1 − T_C/T_H = 1 − 300/600 = 0,50 = 50%\nLangkah 2 — W = η_Carnot·Q_H = (0,50)(1.200) = 600 J\nLangkah 3 — Kalor terbuang Q_C = Q_H − W = 1.200 − 600 = 600 J\nJadi efisiensi maksimum 50% dan usaha 600 J per siklus.",
+    "latihan": [
+      "0,40 mol gas ideal memuai secara isotermal pada 350 K dari volume 1,0×10^-3 m^3 menjadi 3,0×10^-3 m^3. Hitung usaha yang dilakukan gas (R = 8,314 J/(mol·K)).",
+      "Sebuah mesin Carnot bekerja antara reservoir 600 K dan 300 K. Berapa efisiensi maksimumnya, dan berapa usaha yang dihasilkan jika menyerap 1.200 J dari reservoir panas?",
+      "Sebuah proses adiabatik memiliki Q = 0 dan gas melakukan usaha 250 J saat memuai. Tentukan perubahan energi dalam gas dan jelaskan apa yang terjadi pada suhunya.",
+      "Sebuah mesin kalor menghasilkan usaha 800 J per siklus sambil membuang 1.200 J ke reservoir dingin. Hitung kalor yang diserap dari reservoir panas dan efisiensinya.",
+      "Sebuah pabrik ingin mesin dengan efisiensi 45% antara reservoir dingin 320 K. Berapa suhu minimum reservoir panas yang dibutuhkan menurut batas Carnot?",
+      "Sebanyak 200 J kalor mengalir dari benda 400 K ke benda 300 K. Hitung perubahan entropi masing-masing benda (ΔS = Q/T) dan tunjukkan bahwa entropi total bertambah."
+    ],
+    "sumber": [
+      { "label": "OpenStax University Physics Vol. 2 — The Second Law of Thermodynamics", "url": "https://openstax.org/details/books/university-physics-volume-2" },
+      { "label": "HyperPhysics — Heat Engines and Entropy", "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html" }
+    ]
+  },
+  {
+    "id": "fisika-2-3.1",
+    "subject": "Fisika 2",
+    "semester": 2,
+    "bab": 3,
+    "babTitle": "Listrik Statis",
+    "code": "3.1",
+    "title": "Muatan, Hukum Coulomb & Medan Listrik",
+    "ringkasan": "Kita pindah ke dunia listrik, Davi. Semua elektronik, sensor tambang, sistem tenaga, hingga pengendap elektrostatik untuk menangkap debu tambang, bermula dari konsep dasar ini: muatan listrik dan gaya di antaranya. Bagian ini mungkin terasa baru, jadi kita bangun pelan-pelan dari pijakan SMA.\n\nMuatan listrik ada dua jenis: positif (dibawa proton) dan negatif (dibawa elektron). Aturannya sederhana: muatan sejenis tolak-menolak, muatan berlawanan tarik-menarik. Satuan muatan adalah coulomb (C). Muatan bersifat kekal (tidak diciptakan atau dimusnahkan, hanya berpindah dari satu benda ke benda lain) dan terkuantisasi — selalu kelipatan bulat muatan dasar e = 1,6×10^-19 C, sehingga q = n·e dengan n bilangan bulat. Benda bermuatan negatif berarti kelebihan elektron; bermuatan positif berarti kekurangan elektron. Benda dapat bermuatan lewat gosokan, konduksi (sentuhan), atau induksi (pendekatan tanpa sentuh).\n\nGaya antara dua muatan titik diberikan Hukum Coulomb: F = k·|q1·q2|/r^2, dengan k = 8,99×10^9 N·m^2/C^2 dan r jarak antar muatan. Bentuknya sangat mirip gaya gravitasi Newton (sama-sama ∝ 1/r^2), tetapi ada dua perbedaan penting: gaya listrik jauh lebih kuat, dan bisa tarik maupun tolak (gravitasi selalu tarik). Konstanta k dapat ditulis k = 1/(4·π·ε0) dengan ε0 = 8,85×10^-12 C^2/(N·m^2) yang disebut permitivitas ruang hampa. Gaya adalah besaran vektor; bila ada banyak muatan, gaya total pada satu muatan adalah jumlah vektor gaya dari tiap muatan lain (prinsip superposisi). Untuk muatan segaris, jumlahkan dengan tanda; untuk muatan membentuk sudut, uraikan ke komponen x dan y.\n\nAgar tak selalu bergantung pada muatan uji tertentu, kita definisikan medan listrik E sebagai gaya per satuan muatan uji positif: E = F/q, satuan N/C (sama dengan V/m). Medan adalah 'keadaan ruang' yang diciptakan muatan sumber, ada walau belum ada muatan uji di situ. Medan oleh muatan titik: E = k·|Q|/r^2. Arah E menjauhi muatan positif dan menuju muatan negatif. Garis-garis medan membantu memvisualkan: keluar dari muatan positif, masuk ke muatan negatif, tak pernah saling potong, dan makin rapat berarti medan makin kuat. Muatan q yang diletakkan di medan E mengalami gaya F = q·E — muatan positif searah E, muatan negatif berlawanan E. Inilah fondasi kerja hampir semua alat listrik.\n\nKesalahan umum, Davi: (1) memasukkan tanda muatan ke dalam rumus Coulomb untuk mencari BESAR gaya — pakai nilai mutlak untuk besarnya, lalu tentukan arah (tarik/tolak) dari jenis muatan; (2) lupa mengkuadratkan r; (3) menjumlahkan medan sebagai skalar padahal medan itu vektor; (4) memakai jarak dalam cm tanpa mengubah ke meter; (5) tertukar N/C untuk medan dengan N untuk gaya.",
+    "rumus": [
+      "Hukum Coulomb: F = k·|q1·q2|/r^2, k = 8,99×10^9 N·m^2/C^2",
+      "k = 1/(4·π·ε0), ε0 = 8,85×10^-12 C^2/(N·m^2)",
+      "Muatan dasar (elektron): e = 1,6×10^-19 C",
+      "Kuantisasi muatan: q = n·e (n bilangan bulat)",
+      "Medan listrik: E = F/q (satuan N/C atau V/m)",
+      "Medan oleh muatan titik: E = k·|Q|/r^2, arah menjauhi (+) / menuju (−)",
+      "Gaya pada muatan dalam medan: F = q·E",
+      "Superposisi: F_total dan E_total dijumlahkan secara vektor"
+    ],
+    "contoh": "Contoh 1 — Gaya & medan satu muatan\nDua muatan q1 = +3,0×10^-6 C dan q2 = −5,0×10^-6 C terpisah 0,20 m di udara. (a) Hitung besar gaya Coulomb. (b) Hitung medan yang dihasilkan q1 pada jarak 0,20 m.\n\nDiketahui: q1 = 3,0×10^-6 C, q2 = 5,0×10^-6 C, r = 0,20 m, k = 8,99×10^9\nDitanya: F dan E oleh q1\nJawab:\nLangkah 1 — F = k·|q1·q2|/r^2 = (8,99×10^9)(3,0×10^-6 × 5,0×10^-6)/(0,20)^2\nLangkah 2 — Pembilang = 8,99×10^9 × 1,5×10^-11 = 0,1349 ; penyebut = 0,040 m^2\nLangkah 3 — F = 0,1349/0,040 = 3,37 N (tarik-menarik, muatan berlawanan)\nLangkah 4 — E oleh q1: E = k·|q1|/r^2 = (8,99×10^9)(3,0×10^-6)/0,040 = 6,7×10^5 N/C (menjauhi q1)\nJadi F ≈ 3,4 N dan E ≈ 6,7×10^5 N/C.\n\nContoh 2 — Gaya dari medan\nSebuah muatan uji +1,5×10^-8 C berada di titik dengan medan listrik 4,0×10^4 N/C ke arah timur. Hitung gaya yang dialaminya.\n\nDiketahui: q = +1,5×10^-8 C, E = 4,0×10^4 N/C\nDitanya: F\nJawab:\nLangkah 1 — F = q·E = (1,5×10^-8)(4,0×10^4) = 6,0×10^-4 N\nLangkah 2 — Karena q positif, arah gaya searah E (ke timur).\nJadi F = 6,0×10^-4 N ke timur.\n\nContoh 3 — Superposisi segaris\nTiga muatan segaris: q1 = +2,0 μC di x = 0, q2 = +2,0 μC di x = 0,20 m. Hitung gaya total pada q3 = +1,0 μC di x = 0,10 m (tepat di tengah).\n\nDiketahui: q1 = q2 = 2,0×10^-6 C, q3 = 1,0×10^-6 C, jarak q3 ke tiap muatan = 0,10 m\nDitanya: F_total pada q3\nJawab:\nLangkah 1 — Gaya q1 pada q3: F1 = k·|q1·q3|/r^2 = (8,99×10^9)(2,0×10^-6)(1,0×10^-6)/(0,10)^2 = 1,80 N, arah ke kanan (tolak dari q1)\nLangkah 2 — Gaya q2 pada q3: F2 = besar sama = 1,80 N, arah ke kiri (tolak dari q2)\nLangkah 3 — Kedua gaya berlawanan dan sama besar: F_total = 1,80 − 1,80 = 0 N\nJadi gaya total pada q3 = 0 N (titik setimbang di tengah dua muatan sama).",
+    "latihan": [
+      "Dua muatan +2,0 μC dan +2,0 μC terpisah 0,10 m. Hitung gaya di antara keduanya dan tentukan apakah tarik atau tolak.",
+      "Berapa besar dan arah medan listrik pada jarak 0,30 m dari muatan titik −4,0×10^-6 C?",
+      "Sebuah muatan uji +1,5×10^-8 C ditempatkan di suatu titik dan mengalami gaya 3,0×10^-3 N. Berapa besar medan listrik di titik tersebut?",
+      "Berapa banyak elektron berlebih yang terdapat pada benda bermuatan −4,8×10^-9 C? (e = 1,6×10^-19 C)",
+      "Dua muatan +6,0 μC dan −6,0 μC terpisah 0,40 m. Hitung besar gaya Coulomb antara keduanya dan sebutkan jenisnya (tarik/tolak).",
+      "Sebuah muatan +5,0 μC di x = 0 dan muatan −3,0 μC di x = 0,30 m. Hitung besar dan arah medan listrik total di titik x = 0,15 m."
+    ],
+    "sumber": [
+      { "label": "OpenStax University Physics Vol. 2 — Electric Charges and Fields", "url": "https://openstax.org/details/books/university-physics-volume-2" },
+      { "label": "MIT OCW 8.02 Physics II — Electricity and Magnetism", "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/" }
+    ]
+  },
+  {
+    "id": "fisika-2-3.2",
+    "subject": "Fisika 2",
+    "semester": 2,
+    "bab": 3,
+    "babTitle": "Listrik Statis",
+    "code": "3.2",
+    "title": "Hukum Gauss & Potensial Listrik",
+    "ringkasan": "Lanjutan listrik statis, Davi. Sekarang dua alat ampuh: Hukum Gauss (cara pintar menghitung medan pada benda bersimetri tinggi) dan potensial listrik (versi 'energi' dari listrik yang menjadi jembatan menuju tegangan/voltase di rangkaian).\n\nMulai dari fluks listrik Φ, yang mengukur 'berapa banyak' garis medan menembus suatu permukaan. Untuk medan seragam yang menembus bidang datar: Φ = E·A·cos θ, dengan θ sudut antara E dan garis normal (garis tegak lurus) permukaan. Bila E tegak lurus bidang (θ = 0°), fluks maksimum Φ = E·A; bila E sejajar bidang (θ = 90°), fluks nol karena tak ada garis menembus. Satuan fluks N·m^2/C.\n\nHukum Gauss menyatakan hubungan mendalam: fluks listrik total yang menembus permukaan tertutup (permukaan Gauss) sebanding dengan muatan total yang terkurung di dalamnya, Φ = Q_dalam/ε0, dengan ε0 = 8,85×10^-12 C^2/(N·m^2). Kekuatan hukum ini muncul pada kasus bersimetri tinggi: dengan memilih permukaan Gauss yang cocok (bola untuk muatan titik/bola, silinder untuk kawat panjang, kotak untuk pelat), medan E bisa dikeluarkan dari integral sehingga perhitungan jauh lebih cepat daripada menjumlahkan Coulomb. Hasil penting: medan di LUAR bola bermuatan seragam sama persis seperti bila seluruh muatan terkumpul di pusat, E = k·Q/r^2; medan di dalam konduktor berongga nol; medan dekat pelat luas seragam E = σ/(2ε0) dengan σ rapat muatan permukaan.\n\nSekarang sisi energi. Energi potensial listrik dua muatan titik: U = k·q1·q2/r (bertanda: positif untuk muatan sejenis, negatif untuk berlawanan). Dari sini didefinisikan potensial listrik V sebagai energi potensial per satuan muatan uji: V = U/q, satuan volt (1 V = 1 J/C). Potensial oleh muatan titik: V = k·Q/r (perhatikan pangkat r hanya satu, beda dengan medan yang r^2). Keunggulan besar: potensial adalah besaran SKALAR, jadi potensial dari banyak muatan cukup dijumlahkan biasa dengan memperhatikan tanda muatan (V_total = Σ k·Qi/ri) — tanpa perlu menguraikan vektor. Ini sering membuat soal jauh lebih mudah daripada menghitung medan.\n\nBeda potensial (tegangan) ΔV antara dua titik adalah usaha per satuan muatan untuk memindahkan muatan di antara keduanya: W = q·ΔV. Bila memindahkan muatan positif ke potensial lebih tinggi, diperlukan usaha positif (melawan gaya). Pada medan seragam antara dua pelat sejajar berjarak d, hubungan medan dan potensial sederhana: E = V/d, satuan V/m (identik dengan N/C). Konsep inilah yang mendasari baterai (sumber beda potensial), kapasitor (penyimpan muatan pada beda potensial), dan seluruh rangkaian listrik di bab berikutnya.\n\nKesalahan umum: (1) menghitung potensial sebagai vektor — ingat V skalar, cukup jumlahkan dengan tanda; (2) sebaliknya, menjumlahkan medan sebagai skalar — medan itu vektor; (3) memakai r^2 pada rumus potensial (yang benar r pangkat satu); (4) lupa memasukkan tanda muatan saat menjumlahkan potensial; (5) mencampur cos θ terhadap bidang, bukan terhadap normal — θ selalu diukur dari garis normal permukaan.",
+    "rumus": [
+      "Fluks listrik (medan seragam): Φ = E·A·cos θ (θ dari garis normal), satuan N·m^2/C",
+      "Hukum Gauss: Φ = Q_dalam/ε0, ε0 = 8,85×10^-12 C^2/(N·m^2)",
+      "Medan di luar bola bermuatan: E = k·Q/r^2 (seperti muatan titik di pusat)",
+      "Energi potensial dua muatan: U = k·q1·q2/r (bertanda)",
+      "Potensial muatan titik: V = k·Q/r (satuan volt, V = J/C)",
+      "Superposisi potensial (skalar): V_total = Σ k·Qi/ri (dengan tanda muatan)",
+      "Usaha & tegangan: W = q·ΔV",
+      "Medan seragam antar pelat: E = V/d (satuan V/m = N/C)"
+    ],
+    "contoh": "Contoh 1 — Fluks listrik\nSebuah bidang datar 0,50 m^2 berada dalam medan seragam 200 N/C. Hitung fluks bila bidang tegak lurus medan, lalu bila dimiringkan 60° terhadap medan.\n\nDiketahui: A = 0,50 m^2, E = 200 N/C\nDitanya: Φ pada dua orientasi\nJawab:\nLangkah 1 — Tegak lurus medan berarti normal sejajar E, θ = 0°: Φ = E·A·cos 0° = (200)(0,50)(1) = 100 N·m^2/C\nLangkah 2 — Bidang dimiringkan 60° terhadap medan berarti normal membentuk 30° dengan E: Φ = (200)(0,50)(cos 30°) = 100 × 0,866 = 86,6 N·m^2/C\nJadi fluks 100 N·m^2/C saat tegak lurus, dan 86,6 N·m^2/C saat miring.\n\nContoh 2 — Potensial & usaha\nMuatan Q = +6,0×10^-9 C di ruang hampa. (a) Hitung potensial pada r = 0,30 m. (b) Hitung usaha memindahkan q = +2,0×10^-9 C dari 0,30 m ke 0,10 m.\n\nDiketahui: Q = 6,0×10^-9 C, r1 = 0,30 m, r2 = 0,10 m, q = 2,0×10^-9 C, k = 8,99×10^9\nDitanya: V(0,30 m) dan W\nJawab:\nLangkah 1 — V1 = k·Q/r1 = (8,99×10^9)(6,0×10^-9)/0,30 = 53,94/0,30 = 179,8 V ≈ 180 V\nLangkah 2 — V2 = k·Q/r2 = 53,94/0,10 = 539,4 V\nLangkah 3 — ΔV = V2 − V1 = 539,4 − 179,8 = 359,6 V\nLangkah 4 — W = q·ΔV = (2,0×10^-9)(359,6) = 7,2×10^-7 J (positif, melawan tolakan)\nJadi V(0,30 m) ≈ 180 V dan usaha ≈ 7,2×10^-7 J.\n\nContoh 3 — Medan antar pelat\nDua pelat sejajar berjarak 2,0×10^-2 m memiliki beda potensial 120 V. Hitung medan seragam di antaranya, lalu gaya pada muatan 5,0×10^-9 C di dalamnya.\n\nDiketahui: d = 2,0×10^-2 m, V = 120 V, q = 5,0×10^-9 C\nDitanya: E dan F\nJawab:\nLangkah 1 — E = V/d = 120/(2,0×10^-2) = 6.000 V/m = 6,0×10^3 N/C\nLangkah 2 — F = q·E = (5,0×10^-9)(6,0×10^3) = 3,0×10^-5 N\nJadi medan 6,0×10^3 N/C dan gaya pada muatan 3,0×10^-5 N.",
+    "latihan": [
+      "Sebuah permukaan datar seluas 0,50 m^2 berada tegak lurus medan listrik seragam 200 N/C. Hitung fluks listrik yang menembusnya, lalu ulangi jika permukaan dimiringkan 60° terhadap medan.",
+      "Sebuah muatan titik −3,0×10^-9 C berada di ruang hampa. Hitung potensial listrik pada jarak 0,15 m darinya.",
+      "Dua pelat sejajar berjarak 2,0×10^-2 m memiliki beda potensial 120 V. Hitung besar medan listrik seragam di antara pelat.",
+      "Sebuah permukaan tertutup mengurung muatan total +8,0×10^-9 C. Hitung fluks listrik total yang menembus permukaan itu (ε0 = 8,85×10^-12 C^2/(N·m^2)).",
+      "Dua muatan +4,0×10^-9 C dan −4,0×10^-9 C berjarak masing-masing 0,20 m dari suatu titik P. Hitung potensial listrik total di P.",
+      "Berapa usaha yang diperlukan untuk memindahkan muatan +3,0×10^-9 C dari titik berpotensial 50 V ke titik berpotensial 200 V?"
+    ],
+    "sumber": [
+      { "label": "OpenStax University Physics Vol. 2 — Gauss's Law and Electric Potential", "url": "https://openstax.org/details/books/university-physics-volume-2" },
+      { "label": "MIT OCW 8.02 Physics II — Electricity and Magnetism", "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/" }
+    ]
+  },
+  {
+    "id": "fisika-2-4.1",
+    "subject": "Fisika 2",
+    "semester": 2,
+    "bab": 4,
+    "babTitle": "Kapasitor & Arus Searah",
+    "code": "4.1",
+    "title": "Kapasitor, Kapasitansi & Energi Tersimpan",
+    "ringkasan": "Setelah paham potensial listrik, kita bertemu komponen yang menyimpan energi listrik: kapasitor. Kamu temui benda ini di hampir semua rangkaian elektronik, dari lampu kilat kamera hingga penstabil tegangan (filter) pada catu daya alat tambang dan penyimpan energi cadangan sesaat, Davi.\n\nKapasitor pada dasarnya adalah dua konduktor (paling sederhana: dua pelat sejajar) yang dipisahkan bahan isolator. Saat dihubungkan ke sumber tegangan, elektron ditarik dari satu pelat dan dipindahkan ke pelat lain, sehingga kedua pelat menyimpan muatan sama besar tetapi berlawanan tanda (+Q dan −Q). Di antara pelat terbentuk medan listrik dan beda potensial. Kapasitansi C mengukur seberapa banyak muatan yang bisa disimpan per volt beda potensial: C = Q/V, satuan farad (1 F = 1 C/V). Karena 1 farad itu sangat besar, praktiknya dipakai satuan mikrofarad μF (10^-6 F), nanofarad nF (10^-9 F), atau pikofarad pF (10^-12 F).\n\nKapasitansi ditentukan oleh geometri dan bahan, bukan oleh muatan atau tegangan. Untuk kapasitor pelat sejajar: C = ε0·A/d, dengan A luas pelat (m^2) dan d jarak antar pelat (m). Semakin luas pelat dan semakin dekat jaraknya, semakin besar kapasitansinya. Menyisipkan bahan dielektrik (isolator seperti mika, keramik, atau plastik) di antara pelat menaikkan kapasitansi menjadi C = κ·ε0·A/d, dengan κ konstanta dielektrik (κ > 1; misalnya udara ≈ 1, kertas ≈ 3,7, keramik bisa ratusan). Dielektrik bekerja dengan melemahkan medan di dalam sehingga lebih banyak muatan dapat ditampung pada tegangan sama.\n\nKapasitor menyimpan energi dalam medan listrik di antara pelatnya. Energi tersimpan dapat ditulis tiga bentuk setara: E = (1/2)·C·V^2 = (1/2)·Q·V = Q^2/(2·C), satuan joule. Bentuk mana yang dipakai tergantung besaran yang diketahui. Faktor 1/2 muncul karena tegangan naik bertahap dari 0 saat pengisian, bukan langsung penuh.\n\nSaat beberapa kapasitor dirangkai, aturannya justru KEBALIKAN dari resistor — ini yang sering tertukar, Davi. Pada susunan paralel, semua kapasitor berbagi tegangan sama dan kapasitansinya dijumlah langsung: C_par = C1 + C2 + … (paralel memperbesar total, seperti memperluas pelat). Pada susunan seri, muatan tiap kapasitor sama dan kebalikan kapasitansi yang dijumlah: 1/C_seri = 1/C1 + 1/C2 + … (seri memperkecil total, seperti menambah jarak). Ingat pola ini baik-baik karena pada resistor nanti justru serilah yang dijumlah langsung.\n\nKesalahan umum: (1) menukar aturan seri/paralel kapasitor dengan resistor; (2) memakai luas dalam cm^2 atau jarak dalam mm tanpa ubah ke SI; (3) lupa mengalikan κ saat ada dielektrik; (4) memakai rumus energi (1/2)Q·V padahal yang diketahui hanya C dan V (pakai (1/2)C·V^2); (5) mengira menyisipkan dielektrik menurunkan kapasitansi — justru menaikkan.",
+    "rumus": [
+      "Kapasitansi: C = Q/V (satuan farad, 1 F = 1 C/V)",
+      "Kapasitor pelat sejajar (udara): C = ε0·A/d",
+      "Dengan dielektrik: C = κ·ε0·A/d (κ = konstanta dielektrik, κ > 1)",
+      "ε0 = 8,85×10^-12 C^2/(N·m^2)",
+      "Energi tersimpan: E = (1/2)·C·V^2 = (1/2)·Q·V = Q^2/(2·C), satuan J",
+      "Susunan paralel: C_par = C1 + C2 + … (dijumlah langsung)",
+      "Susunan seri: 1/C_seri = 1/C1 + 1/C2 + …",
+      "Satuan praktis: 1 μF = 10^-6 F, 1 nF = 10^-9 F, 1 pF = 10^-12 F"
+    ],
+    "contoh": "Contoh 1 — Kapasitor pelat sejajar\nKapasitor pelat sejajar berluas A = 0,020 m^2, jarak d = 1,0×10^-3 m, berisi udara, dihubungkan ke 12 V. Hitung C, Q, dan energi tersimpan.\n\nDiketahui: A = 0,020 m^2, d = 1,0×10^-3 m, V = 12 V, ε0 = 8,85×10^-12\nDitanya: C, Q, E\nJawab:\nLangkah 1 — C = ε0·A/d = (8,85×10^-12)(0,020)/(1,0×10^-3) = 1,77×10^-10 F ≈ 177 pF\nLangkah 2 — Q = C·V = (1,77×10^-10)(12) = 2,12×10^-9 C ≈ 2,1 nC\nLangkah 3 — E = (1/2)C·V^2 = (1/2)(1,77×10^-10)(144) = 1,27×10^-8 J\nJadi C ≈ 177 pF, Q ≈ 2,1 nC, E ≈ 1,3×10^-8 J.\n\nContoh 2 — Muatan & energi kapasitor komersial\nKapasitor 4,7 μF dihubungkan ke 9,0 V. Hitung muatan dan energi tersimpan.\n\nDiketahui: C = 4,7×10^-6 F, V = 9,0 V\nDitanya: Q dan E\nJawab:\nLangkah 1 — Q = C·V = (4,7×10^-6)(9,0) = 4,23×10^-5 C ≈ 42 μC\nLangkah 2 — E = (1/2)C·V^2 = (1/2)(4,7×10^-6)(81) = 1,90×10^-4 J\nJadi Q ≈ 42 μC dan E ≈ 1,9×10^-4 J.\n\nContoh 3 — Susunan seri & paralel\nDua kapasitor 6,0 μF dan 3,0 μF. Hitung kapasitansi pengganti bila (a) seri dan (b) paralel.\n\nDiketahui: C1 = 6,0 μF, C2 = 3,0 μF\nDitanya: C_seri dan C_par\nJawab:\nLangkah 1 — Seri: 1/C_seri = 1/6,0 + 1/3,0 = 1/6 + 2/6 = 3/6 → C_seri = 6/3 = 2,0 μF\nLangkah 2 — Paralel: C_par = 6,0 + 3,0 = 9,0 μF\nJadi C_seri = 2,0 μF dan C_par = 9,0 μF (seri lebih kecil dari komponen terkecil, paralel lebih besar).",
+    "latihan": [
+      "Sebuah kapasitor 4,7 μF dihubungkan ke tegangan 9,0 V. Hitung muatan tersimpan dan energi tersimpannya.",
+      "Dua kapasitor 6,0 μF dan 3,0 μF dirangkai seri. Berapa kapasitansi penggantinya? Ulangi jika keduanya dirangkai paralel.",
+      "Kapasitor pelat sejajar berkapasitansi 50 pF diisi bahan dielektrik dengan κ = 4,0 menggantikan udara. Berapa kapasitansi barunya?",
+      "Sebuah kapasitor pelat sejajar berluas 0,015 m^2 dan jarak 0,50×10^-3 m berisi udara. Hitung kapasitansinya (ε0 = 8,85×10^-12 C^2/(N·m^2)).",
+      "Sebuah kapasitor 220 μF menyimpan energi 0,10 J. Berapa tegangan pada kapasitor dan berapa muatan yang tersimpan?",
+      "Tiga kapasitor 2,0 μF, 4,0 μF, dan 4,0 μF dirangkai paralel lalu dihubungkan ke 10 V. Hitung kapasitansi total dan muatan total yang tersimpan."
+    ],
+    "sumber": [
+      { "label": "OpenStax University Physics Vol. 2 — Capacitance", "url": "https://openstax.org/details/books/university-physics-volume-2" },
+      { "label": "HyperPhysics — Capacitors", "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html" }
+    ]
+  },
+  {
+    "id": "fisika-2-4.2",
+    "subject": "Fisika 2",
+    "semester": 2,
+    "bab": 4,
+    "babTitle": "Kapasitor & Arus Searah",
+    "code": "4.2",
+    "title": "Hukum Ohm, Rangkaian & Hukum Kirchhoff",
+    "ringkasan": "Sekarang muatan bergerak: arus listrik searah (DC), Davi. Ini dasar dari semua rangkaian tenaga, dan kamu wajib lancar mengurainya untuk merancang dan memeriksa sistem kelistrikan tambang, mulai dari penerangan terowongan sampai kontrol motor.\n\nArus listrik I adalah laju aliran muatan yang melewati suatu penampang: I = Q/t, satuan ampere (1 A = 1 C/s). Secara konvensi, arah arus diambil sebagai arah gerak muatan positif (berlawanan dengan gerak elektron sebenarnya). Hambatan listrik R menyatakan seberapa besar suatu bahan menghalangi aliran arus, satuan ohm (Ω). Hukum Ohm menghubungkan tegangan, arus, dan hambatan pada penghantar ohmik: V = I·R. Hambatan sebuah kawat bergantung pada bahan dan bentuknya: R = ρ·L/A, dengan ρ hambatan jenis/resistivitas (Ω·m), L panjang kawat, dan A luas penampang. Kawat panjang dan tipis berhambatan besar; kawat pendek dan tebal berhambatan kecil.\n\nDaya listrik yang diserap (diubah menjadi panas/cahaya/gerak) oleh komponen: P = V·I. Dengan menggabungkan Hukum Ohm diperoleh tiga bentuk setara: P = V·I = I^2·R = V^2/R, satuan watt (W). Bentuk I^2·R berguna saat arus diketahui (misalnya rugi daya pada kabel), V^2/R saat tegangan diketahui. Energi listrik yang dipakai selama waktu t: W = P·t (satuan joule).\n\nDua susunan dasar. Pada rangkaian seri, komponen berderet satu jalur: arus sama di setiap komponen, tegangan sumber terbagi, dan hambatan dijumlah langsung R_seri = R1 + R2 + …. Pada rangkaian paralel, komponen bercabang: tegangan sama di tiap cabang, arus terbagi, dan kebalikan hambatan yang dijumlah 1/R_par = 1/R1 + 1/R2 + …. Perhatikan: aturan resistor ini KEBALIKAN dari aturan kapasitor di topik sebelumnya. Hambatan pengganti paralel selalu lebih kecil dari hambatan terkecil di cabang.\n\nUntuk rangkaian rumit dengan banyak cabang dan lebih dari satu sumber, dua Hukum Kirchhoff menjadi andalan. Hukum Kirchhoff Arus (KCL/hukum titik cabang): total arus yang masuk suatu titik percabangan = total arus yang keluar, Σ I_masuk = Σ I_keluar — ini pernyataan kekekalan muatan. Hukum Kirchhoff Tegangan (KVL/hukum loop): jumlah aljabar seluruh beda potensial mengelilingi satu loop tertutup = 0, Σ V = 0 — ini pernyataan kekekalan energi (naik di baterai, turun di resistor sebesar I·R). Dengan kedua hukum ini, arus di rangkaian serumit apa pun bisa dicari secara sistematis dengan menyusun persamaan.\n\nKesalahan umum, Davi: (1) menukar rumus seri/paralel resistor dengan kapasitor; (2) mengira hambatan paralel dijumlah langsung; (3) memakai P = V·I tapi salah menentukan V atau I komponen tersebut (bukan V sumber); (4) lupa tanda saat menerapkan KVL (naik/turun potensial); (5) mengira arus 'habis' setelah melewati resistor — arus kekal, yang berkurang adalah potensial.",
+    "rumus": [
+      "Arus: I = Q/t (satuan A = C/s)",
+      "Hukum Ohm: V = I·R (satuan Ω)",
+      "Hambatan kawat: R = ρ·L/A (ρ = resistivitas, Ω·m)",
+      "Daya listrik: P = V·I = I^2·R = V^2/R (satuan W)",
+      "Energi listrik: W = P·t (satuan J)",
+      "Susunan seri: R_seri = R1 + R2 + … (arus sama, tegangan terbagi)",
+      "Susunan paralel: 1/R_par = 1/R1 + 1/R2 + … (tegangan sama, arus terbagi)",
+      "Kirchhoff arus (KCL): Σ I_masuk = Σ I_keluar",
+      "Kirchhoff tegangan (KVL): Σ V = 0 dalam satu loop tertutup"
+    ],
+    "contoh": "Contoh 1 — Daya lampu\nSebuah lampu 220 V menyerap daya 40 W. Hitung arus yang mengalir dan hambatan filamennya.\n\nDiketahui: V = 220 V, P = 40 W\nDitanya: I dan R\nJawab:\nLangkah 1 — I = P/V = 40/220 = 0,182 A ≈ 0,18 A\nLangkah 2 — R = V^2/P = (220)^2/40 = 48.400/40 = 1.210 Ω\nJadi arus ≈ 0,18 A dan hambatan filamen ≈ 1,2×10^3 Ω.\n\nContoh 2 — Rangkaian gabungan seri-paralel\nR1 = 4,0 Ω dan R2 = 6,0 Ω dirangkai seri, gabungan itu diparalel dengan R3 = 10 Ω, lalu dihubungkan ke baterai 12 V (hambatan dalam diabaikan). Tentukan R_total, arus total, dan daya total.\n\nDiketahui: R1 = 4,0 Ω, R2 = 6,0 Ω (seri), R3 = 10 Ω (paralel), V = 12 V\nDitanya: R_total, I_total, P_total\nJawab:\nLangkah 1 — Seri R1+R2: R_12 = 4,0 + 6,0 = 10 Ω\nLangkah 2 — Paralel dengan R3: 1/R_total = 1/10 + 1/10 = 2/10 → R_total = 5,0 Ω\nLangkah 3 — I_total = V/R_total = 12/5,0 = 2,4 A\nLangkah 4 — P_total = V·I_total = (12)(2,4) = 28,8 W\nJadi R_total = 5,0 Ω, I_total = 2,4 A, P_total ≈ 28,8 W.\n\nContoh 3 — Hukum Kirchhoff Arus\nPada suatu titik cabang, arus 5,0 A masuk. Dari titik itu keluar dua cabang; satu cabang membawa 2,0 A. Tentukan arus di cabang kedua.\n\nDiketahui: I_masuk = 5,0 A, satu cabang keluar 2,0 A\nDitanya: arus cabang kedua I2\nJawab:\nLangkah 1 — KCL: Σ I_masuk = Σ I_keluar → 5,0 = 2,0 + I2\nLangkah 2 — I2 = 5,0 − 2,0 = 3,0 A\nJadi cabang kedua membawa 3,0 A.",
+    "latihan": [
+      "Sebuah lampu 220 V menyerap daya 40 W. Hitung arus yang mengalir dan hambatan filamennya.",
+      "Tiga resistor 3,0 Ω, 6,0 Ω, dan 9,0 Ω dirangkai paralel dan dihubungkan ke baterai 18 V. Hitung hambatan pengganti dan arus total dari baterai.",
+      "Pada suatu titik cabang, arus 5,0 A masuk dan dua cabang keluar; satu cabang membawa 2,0 A. Dengan Hukum Kirchhoff Arus, tentukan arus di cabang kedua.",
+      "Sebuah kawat tembaga panjang 50 m dan luas penampang 1,5×10^-6 m^2 memiliki resistivitas ρ = 1,7×10^-8 Ω·m. Hitung hambatannya.",
+      "Dua resistor 8,0 Ω dan 12 Ω dirangkai seri ke baterai 20 V. Hitung arus rangkaian dan tegangan pada masing-masing resistor.",
+      "Sebuah pemanas listrik 1.500 W bekerja pada 220 V selama 2,0 jam. Hitung arus yang mengalir dan energi listrik (dalam joule) yang dikonsumsinya."
+    ],
+    "sumber": [
+      { "label": "OpenStax University Physics Vol. 2 — Current, Resistance, DC Circuits", "url": "https://openstax.org/details/books/university-physics-volume-2" },
+      { "label": "MIT OCW 8.02 Physics II — Electricity and Magnetism", "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/" }
+    ]
+  },
+  {
+    "id": "fisika-2-5.1",
+    "subject": "Fisika 2",
+    "semester": 2,
+    "bab": 5,
+    "babTitle": "Kemagnetan",
+    "code": "5.1",
+    "title": "Medan Magnet, Gaya Lorentz & Medan oleh Arus",
+    "ringkasan": "Sekarang kita masuk kemagnetan, Davi — pasangan tak terpisahkan dari listrik. Motor listrik penggerak conveyor, generator pembangkit, hingga separator magnetik untuk memisahkan bijih besi dari batuan buangan di tambang, semuanya bekerja atas prinsip di bab ini.\n\nMedan magnet B (satuan tesla, T) dihasilkan oleh magnet permanen atau — yang lebih mendasar — oleh muatan listrik yang bergerak (arus). Berbeda dari medan listrik yang beraksi pada muatan diam maupun bergerak, medan magnet hanya beraksi pada muatan yang BERGERAK. Muatan q yang melaju dengan kecepatan v dalam medan B mengalami gaya Lorentz: F = q·v·B·sin θ, dengan θ sudut antara v dan B. Gaya ini maksimum saat v tegak lurus B (θ = 90°, sin 90° = 1) dan nol saat v sejajar B (θ = 0°). Arah gaya tegak lurus terhadap bidang yang memuat v dan B, ditentukan dengan kaidah tangan kanan (untuk muatan positif; muatan negatif berlawanan). Karena gaya magnet selalu tegak lurus kecepatan, ia tidak pernah menambah laju — hanya membelokkan arah. Akibatnya, muatan yang masuk medan seragam tegak lurus bergerak melingkar beraturan, dengan gaya magnet berperan sebagai gaya sentripetal: q·v·B = m·v^2/r, sehingga jari-jari lintasan r = m·v/(q·B).\n\nKawat berarus adalah kumpulan muatan bergerak, jadi kawat berarus dalam medan magnet juga mengalami gaya: F = B·I·L·sin θ, dengan I arus, L panjang kawat dalam medan, dan θ sudut antara arah arus dan B. Inilah prinsip dasar motor listrik: arus yang mengalir dalam medan magnet menghasilkan gaya yang memutar kumparan rotor. Membalik arah arus membalik arah gaya — itulah mengapa komutator membalik arus tiap setengah putaran agar motor terus berputar satu arah.\n\nSebaliknya, arus listrik justru MENGHASILKAN medan magnet di sekitarnya (penemuan Oersted). Untuk kawat lurus panjang: B = μ0·I/(2·π·r), dengan μ0 = 4π×10^-7 T·m/A (permeabilitas ruang hampa) dan r jarak tegak lurus dari kawat; garis medannya berupa lingkaran mengelilingi kawat. Untuk solenoida (kumparan panjang rapat): medan di dalamnya nyaris seragam B = μ0·n·I, dengan n jumlah lilitan per meter (n = N/L). Arah medan ditentukan kaidah tangan kanan: bila ibu jari searah arus, jari-jari yang menggenggam menunjukkan arah B (untuk kawat lurus); untuk solenoida, jari menggenggam searah arus dan ibu jari menunjuk kutub utara. Konsep 'arus menghasilkan magnet' inilah yang membuka jalan menuju induksi elektromagnetik di topik berikutnya.\n\nKesalahan umum, Davi: (1) memakai θ sebagai sudut sembarang padahal harus sudut antara v (atau arah arus) dan B; (2) lupa sin θ sehingga hasil terlalu besar; (3) mengira gaya magnet mempercepat muatan — gaya ini hanya membelokkan (kerja gaya magnet = 0); (4) tertukar rumus medan kawat lurus (ada 2π) dengan solenoida (tanpa 2π, pakai n); (5) lupa n adalah lilitan PER METER, bukan jumlah total lilitan.",
+    "rumus": [
+      "Gaya Lorentz pada muatan: F = q·v·B·sin θ (θ = sudut v terhadap B), satuan gaya N",
+      "Gaya pada kawat berarus: F = B·I·L·sin θ",
+      "Gerak melingkar dalam medan: r = m·v/(q·B) (gaya magnet = gaya sentripetal)",
+      "Medan kawat lurus panjang: B = μ0·I/(2·π·r)",
+      "μ0 = 4π×10^-7 T·m/A",
+      "Medan dalam solenoida: B = μ0·n·I, dengan n = N/L (lilitan per meter)",
+      "Kaidah tangan kanan menentukan arah gaya/medan"
+    ],
+    "contoh": "Contoh 1 — Gaya pada kawat berarus\nKawat lurus 0,25 m dialiri arus 8,0 A, tegak lurus medan 0,40 T. Hitung gaya magnet pada kawat.\n\nDiketahui: L = 0,25 m, I = 8,0 A, B = 0,40 T, θ = 90°\nDitanya: F\nJawab:\nLangkah 1 — F = B·I·L·sin θ = (0,40)(8,0)(0,25)(sin 90°)\nLangkah 2 — F = (0,40)(8,0)(0,25)(1) = 0,80 N\nJadi gaya pada kawat 0,80 N.\n\nContoh 2 — Proton melingkar\nProton (q = 1,6×10^-19 C, m = 1,67×10^-27 kg) melaju 2,0×10^6 m/s tegak lurus medan 0,50 T. Hitung gaya magnet dan jari-jari lintasannya.\n\nDiketahui: q = 1,6×10^-19 C, v = 2,0×10^6 m/s, B = 0,50 T, m = 1,67×10^-27 kg\nDitanya: F dan r\nJawab:\nLangkah 1 — F = q·v·B·sin 90° = (1,6×10^-19)(2,0×10^6)(0,50)(1) = 1,6×10^-13 N\nLangkah 2 — Gaya ini jadi gaya sentripetal, r = m·v/(q·B)\nLangkah 3 — Pembilang = (1,67×10^-27)(2,0×10^6) = 3,34×10^-21 ; penyebut = (1,6×10^-19)(0,50) = 8,0×10^-20\nLangkah 4 — r = 3,34×10^-21/8,0×10^-20 = 0,042 m ≈ 4,2 cm\nJadi F = 1,6×10^-13 N dan r ≈ 4,2 cm.\n\nContoh 3 — Medan solenoida\nSolenoida 500 lilitan sepanjang 0,25 m dialiri arus 3,0 A. Hitung medan magnet di dalamnya (μ0 = 4π×10^-7 T·m/A).\n\nDiketahui: N = 500, L = 0,25 m, I = 3,0 A\nDitanya: B\nJawab:\nLangkah 1 — n = N/L = 500/0,25 = 2.000 lilitan/m\nLangkah 2 — B = μ0·n·I = (4π×10^-7)(2.000)(3,0)\nLangkah 3 — B = (1,2566×10^-6)(2.000)(3,0) = 7,54×10^-3 T ≈ 7,5 mT\nJadi medan di dalam solenoida ≈ 7,5×10^-3 T.",
+    "latihan": [
+      "Sebuah kawat lurus panjang 0,25 m dialiri arus 8,0 A dan berada tegak lurus medan magnet 0,40 T. Hitung besar gaya magnet pada kawat.",
+      "Berapa besar medan magnet pada jarak 0,05 m dari kawat lurus panjang yang dialiri arus 10 A? (μ0 = 4π×10^-7 T·m/A).",
+      "Sebuah solenoida memiliki 500 lilitan sepanjang 0,25 m dan dialiri arus 3,0 A. Hitung medan magnet di dalamnya.",
+      "Sebuah elektron (q = 1,6×10^-19 C, m = 9,1×10^-31 kg) bergerak 3,0×10^6 m/s tegak lurus medan 0,20 T. Hitung gaya magnet dan jari-jari lintasannya.",
+      "Sebuah muatan +5,0×10^-6 C bergerak 4,0×10^4 m/s membentuk sudut 30° terhadap medan 0,60 T. Hitung besar gaya magnet yang dialaminya.",
+      "Dua kawat lurus sejajar berjarak 0,10 m masing-masing dialiri arus 6,0 A. Hitung besar medan magnet yang dihasilkan salah satu kawat di posisi kawat lainnya (μ0 = 4π×10^-7 T·m/A)."
+    ],
+    "sumber": [
+      { "label": "OpenStax University Physics Vol. 2 — Magnetic Forces and Fields", "url": "https://openstax.org/details/books/university-physics-volume-2" },
+      { "label": "MIT OCW 8.02 Physics II — Electricity and Magnetism", "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/" }
+    ]
+  },
+  {
+    "id": "fisika-2-5.2",
+    "subject": "Fisika 2",
+    "semester": 2,
+    "bab": 5,
+    "babTitle": "Kemagnetan",
+    "code": "5.2",
+    "title": "Induksi Elektromagnetik & Hukum Faraday",
+    "ringkasan": "Ini salah satu penemuan paling penting dalam sejarah teknologi, Davi: bahwa medan magnet yang BERUBAH bisa menghasilkan listrik. Prinsip inilah jantung dari generator, transformator, dinamo sepeda, kartu tap, dan hampir seluruh pembangkit listrik yang menyalakan tambang. Di topik sebelumnya kita belajar arus menghasilkan magnet; kini kita balik: magnet yang berubah menghasilkan arus.\n\nKuncinya adalah fluks magnetik Φ_B — ukuran 'banyaknya' garis medan magnet yang menembus suatu luasan: Φ_B = B·A·cos θ, dengan B kuat medan, A luas bidang, dan θ sudut antara arah B dan garis normal (tegak lurus) bidang. Satuannya weber (1 Wb = 1 T·m^2). Fluks maksimum saat medan tegak lurus bidang (θ = 0°, cos 0° = 1) dan nol saat medan sejajar bidang (θ = 90°). Yang penting: fluks bisa berubah lewat tiga cara — mengubah kuat medan B, mengubah luas A yang tercakup, atau mengubah orientasi θ (memutar kumparan). Ketiganya menghasilkan efek yang sama: induksi.\n\nHukum Faraday menyatakan inti fenomena: bila fluks magnetik yang menembus kumparan berubah terhadap waktu, timbul gaya gerak listrik (ggl/tegangan induksi) yang besarnya sebanding dengan laju perubahan fluks dan jumlah lilitan: ε = −N·ΔΦ_B/Δt, dengan N jumlah lilitan (satuan ε adalah volt). Semakin cepat fluks berubah dan semakin banyak lilitan, semakin besar tegangan yang dibangkitkan — inilah mengapa generator diputar cepat dan memakai banyak lilitan.\n\nTanda minus mewakili Hukum Lenz: arah arus induksi selalu sedemikian rupa sehingga MELAWAN perubahan fluks yang menyebabkannya. Ini bukan aturan sembarang, melainkan konsekuensi langsung kekekalan energi — kalau arus induksi 'membantu' perubahan, energi akan tercipta dari ketiadaan. Contoh: saat magnet kutub utara didekatkan ke kumparan, arus induksi mengalir sehingga sisi kumparan yang dihadapi magnet menjadi kutub utara pula (menolak magnet yang mendekat); saat magnet ditarik menjauh, arus berbalik untuk menahannya. Untuk menggerakkan magnet, kamu harus melakukan usaha melawan gaya ini, dan usaha itulah yang diubah menjadi energi listrik.\n\nBentuk khusus yang penting: sebuah batang konduktor panjang L yang bergerak dengan laju v tegak lurus medan B (memotong garis medan) membangkitkan ggl ε = B·L·v (ggl gerak/motional emf). Bila batang menjadi bagian rangkaian tertutup berhambatan R, mengalir arus I = ε/R. Penerapan nyata: generator (kumparan berputar dalam medan → tegangan bolak-balik), transformator (arus berubah di kumparan primer menginduksi tegangan di sekunder), dan rem induksi (arus pusar/eddy current yang melawan gerak).\n\nKesalahan umum, Davi: (1) lupa mengalikan N (jumlah lilitan); (2) memakai B, bukan ΔΦ, sehingga tak menghitung PERUBAHAN; (3) memakai θ terhadap bidang, bukan terhadap normal; (4) menghitung fluks dalam T·cm^2 tanpa ubah ke SI; (5) mengira ggl timbul dari fluks besar — yang menimbulkan ggl adalah fluks yang BERUBAH cepat, bukan fluks yang besar tapi tetap.",
+    "rumus": [
+      "Fluks magnetik: Φ_B = B·A·cos θ (θ dari garis normal), satuan Wb = T·m^2",
+      "Hukum Faraday: ε = −N·ΔΦ_B/Δt (satuan volt)",
+      "Hukum Lenz: arus induksi melawan perubahan fluks (arti tanda minus)",
+      "GGL batang bergerak (motional emf): ε = B·L·v",
+      "Arus induksi: I = ε/R",
+      "Fluks berubah lewat perubahan B, A, atau θ"
+    ],
+    "contoh": "Contoh 1 — Faraday dengan banyak lilitan\nKumparan N = 200 lilitan, luas A = 0,010 m^2, medan tegak lurus (θ = 0°) berubah dari 0,20 T ke 0,50 T dalam 0,10 s. Hambatan 5,0 Ω. Hitung ggl induksi dan arusnya.\n\nDiketahui: N = 200, A = 0,010 m^2, θ = 0°, B1 = 0,20 T, B2 = 0,50 T, Δt = 0,10 s, R = 5,0 Ω\nDitanya: ε dan I\nJawab:\nLangkah 1 — Φ1 = B1·A = (0,20)(0,010) = 2,0×10^-3 Wb ; Φ2 = (0,50)(0,010) = 5,0×10^-3 Wb\nLangkah 2 — ΔΦ = 5,0×10^-3 − 2,0×10^-3 = 3,0×10^-3 Wb\nLangkah 3 — ε = N·ΔΦ/Δt = (200)(3,0×10^-3)/(0,10) = 6,0 V\nLangkah 4 — I = ε/R = 6,0/5,0 = 1,2 A\nJadi ggl 6,0 V dan arus induksi 1,2 A (Lenz: arus melawan kenaikan fluks).\n\nContoh 2 — GGL batang bergerak\nBatang logam panjang 0,40 m digerakkan 3,0 m/s tegak lurus medan 0,25 T. Hitung ggl yang timbul.\n\nDiketahui: L = 0,40 m, v = 3,0 m/s, B = 0,25 T\nDitanya: ε\nJawab:\nLangkah 1 — ε = B·L·v = (0,25)(0,40)(3,0)\nLangkah 2 — ε = 0,30 V\nJadi ggl yang timbul 0,30 V.\n\nContoh 3 — Perubahan orientasi (memutar kumparan)\nLingkaran kawat tunggal berluas 0,020 m^2 dalam medan 0,60 T. Bidangnya diputar dari tegak lurus medan (θ = 0°) menjadi sejajar medan (θ = 90°) dalam 0,050 s. Hitung ggl induksi rata-rata.\n\nDiketahui: N = 1, A = 0,020 m^2, B = 0,60 T, θ: 0° → 90°, Δt = 0,050 s\nDitanya: ε\nJawab:\nLangkah 1 — Φ_awal = B·A·cos 0° = (0,60)(0,020)(1) = 1,2×10^-2 Wb\nLangkah 2 — Φ_akhir = B·A·cos 90° = (0,60)(0,020)(0) = 0 Wb\nLangkah 3 — ΔΦ = 0 − 1,2×10^-2 = −1,2×10^-2 Wb (ambil besar 1,2×10^-2 Wb)\nLangkah 4 — ε = N·|ΔΦ|/Δt = (1)(1,2×10^-2)/(0,050) = 0,24 V\nJadi ggl induksi rata-rata 0,24 V.",
+    "latihan": [
+      "Sebuah kumparan 50 lilitan mengalami perubahan fluks magnetik dari 4,0×10^-3 Wb menjadi 1,0×10^-3 Wb dalam 0,020 s. Hitung ggl induksi rata-ratanya.",
+      "Sebuah batang logam panjang 0,40 m digerakkan dengan laju 3,0 m/s tegak lurus medan magnet 0,25 T. Hitung ggl yang timbul pada batang.",
+      "Sebuah lingkaran kawat tunggal berluas 0,020 m^2 berada dalam medan 0,60 T. Jika bidang lingkaran diputar dari tegak lurus (θ = 0°) menjadi sejajar medan (θ = 90°) dalam 0,050 s, hitung ggl induksi rata-ratanya.",
+      "Sebuah kumparan 120 lilitan dan luas 0,015 m^2 berada dalam medan yang turun dari 0,80 T ke 0 dalam 0,040 s (medan tegak lurus bidang). Hitung ggl induksi rata-ratanya.",
+      "Sebuah batang panjang 0,50 m bergerak 6,0 m/s tegak lurus medan 0,30 T dan menjadi bagian rangkaian berhambatan 2,0 Ω. Hitung ggl dan arus induksi yang mengalir.",
+      "Fluks magnetik menembus sebuah kumparan 80 lilitan naik secara tetap sebesar 5,0×10^-4 Wb tiap 0,010 s. Hitung besar ggl induksi yang dihasilkan."
+    ],
+    "sumber": [
+      { "label": "OpenStax University Physics Vol. 2 — Electromagnetic Induction", "url": "https://openstax.org/details/books/university-physics-volume-2" },
+      { "label": "MIT OCW 8.02 Physics II — Electricity and Magnetism", "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/" }
+    ]
+  },
+  {
+    "id": "fisika-2-6.1",
+    "subject": "Fisika 2",
+    "semester": 2,
+    "bab": 6,
+    "babTitle": "Gelombang & Optik",
+    "code": "6.1",
+    "title": "Gelombang Elektromagnetik & Pemantulan–Pembiasan",
+    "ringkasan": "Bab terakhir Fisika 2, Davi: gelombang dan optik. Kita mulai dari gelombang elektromagnetik (cahaya termasuk di dalamnya) dan bagaimana cahaya berkelakuan saat mengenai cermin serta menembus medium berbeda. Konsep ini berguna dari komunikasi radio di tambang, sensor inframerah, hingga serat optik untuk transmisi data.\n\nGelombang elektromagnetik (EM) adalah rambatan medan listrik E dan medan magnet B yang saling tegak lurus dan tegak lurus arah rambat, saling menghasilkan satu sama lain saat berubah. Keistimewaannya: gelombang EM tidak memerlukan medium, sehingga dapat merambat di ruang hampa — beginilah cahaya Matahari dan sinyal satelit sampai ke Bumi. Di vakum, semua gelombang EM merambat dengan laju cahaya c = 3,0×10^8 m/s, tak peduli frekuensinya. Hubungan dasar gelombang berlaku: c = λ·f, dengan λ panjang gelombang (m) dan f frekuensi (Hz). Karena c tetap, panjang gelombang dan frekuensi berbanding terbalik: frekuensi tinggi berarti panjang gelombang pendek.\n\nSpektrum EM tersusun dari frekuensi rendah ke tinggi (panjang gelombang panjang ke pendek): gelombang radio, gelombang mikro, inframerah, cahaya tampak (merah→ungu), ultraviolet, sinar-X, lalu sinar gamma. Cahaya tampak hanya sepotong kecil di tengah. Setiap gelombang EM juga bersifat partikel (foton) dengan energi tiap foton E = h·f, dengan h = 6,63×10^-34 J·s (tetapan Planck) — sehingga sinar gamma yang berfrekuensi tinggi jauh lebih energetik dan berbahaya daripada gelombang radio.\n\nSaat cahaya mengenai permukaan, sebagian dipantulkan. Hukum pemantulan menyatakan: sudut datang sama dengan sudut pantul (θi = θr), keduanya diukur dari garis normal (tegak lurus permukaan), dan sinar datang, sinar pantul, serta normal terletak sebidang. Prinsip inilah yang bekerja pada cermin datar (menghasilkan bayangan maya, tegak, sama besar) dan cermin lengkung.\n\nSaat cahaya berpindah dari satu medium ke medium lain (misalnya udara ke air), lajunya berubah, dan bila datang miring, arahnya membelok — inilah pembiasan. Indeks bias suatu medium n = c/v, dengan v laju cahaya dalam medium tersebut; karena v ≤ c, selalu n ≥ 1 (vakum n = 1, air ≈ 1,33, kaca ≈ 1,50, intan ≈ 2,42). Hubungan sudut diberikan Hukum Snell: n1·sin θ1 = n2·sin θ2. Cahaya yang masuk ke medium lebih rapat (n lebih besar) membelok MENDEKATI garis normal; sebaliknya, keluar ke medium lebih renggang membelok MENJAUHI normal. Bila cahaya bergerak dari medium rapat ke renggang dengan sudut cukup besar, ia tak bisa keluar dan dipantulkan seluruhnya — pemantulan internal total, terjadi di atas sudut kritis sin θc = n2/n1 (untuk n1 > n2). Inilah prinsip di balik serat optik yang mengurung cahaya sepanjang seratnya.\n\nKesalahan umum, Davi: (1) mengukur sudut dari permukaan, bukan dari normal — semua sudut optik diukur dari garis normal; (2) membalik n1 dan n2 dalam Hukum Snell; (3) mengira laju cahaya berubah membuat frekuensi berubah — yang berubah saat masuk medium adalah laju dan panjang gelombang, frekuensi TETAP; (4) mencari sudut kritis dengan n1 < n2 (sudut kritis hanya ada bila cahaya dari medium rapat ke renggang); (5) lupa c = λ·f hanya berlaku dengan c untuk vakum (di medium pakai v = λ·f).",
+    "rumus": [
+      "Laju cahaya di vakum: c = 3,0×10^8 m/s (sama untuk semua gelombang EM)",
+      "Hubungan gelombang: c = λ·f (di medium: v = λ·f), f tetap saat pindah medium",
+      "Energi foton: E = h·f, h = 6,63×10^-34 J·s",
+      "Hukum pemantulan: θi = θr (diukur dari garis normal)",
+      "Indeks bias: n = c/v (n ≥ 1)",
+      "Hukum Snell (pembiasan): n1·sin θ1 = n2·sin θ2",
+      "Sudut kritis: sin θc = n2/n1 (hanya untuk n1 > n2, syarat pemantulan internal total)"
+    ],
+    "contoh": "Contoh 1 — Panjang gelombang radio\nGelombang radio berfrekuensi 100 MHz (1,0×10^8 Hz). Hitung panjang gelombangnya di ruang hampa.\n\nDiketahui: f = 1,0×10^8 Hz, c = 3,0×10^8 m/s\nDitanya: λ\nJawab:\nLangkah 1 — c = λ·f → λ = c/f\nLangkah 2 — λ = (3,0×10^8)/(1,0×10^8) = 3,0 m\nJadi panjang gelombangnya 3,0 m.\n\nContoh 2 — Pembiasan udara ke air\nCahaya dari udara (n1 = 1,00) masuk ke air (n2 = 1,33) dengan sudut datang 40°. Hitung sudut bias dan laju cahaya dalam air.\n\nDiketahui: n1 = 1,00, n2 = 1,33, θ1 = 40°, c = 3,0×10^8 m/s\nDitanya: θ2 dan v dalam air\nJawab:\nLangkah 1 — Hukum Snell: n1·sin θ1 = n2·sin θ2 → (1,00)(sin 40°) = (1,33)(sin θ2)\nLangkah 2 — sin 40° = 0,643 ; sin θ2 = 0,643/1,33 = 0,483\nLangkah 3 — θ2 = arcsin(0,483) ≈ 28,9°\nLangkah 4 — v = c/n2 = (3,0×10^8)/1,33 = 2,26×10^8 m/s\nSudut bias (28,9°) < sudut datang (40°) karena masuk medium lebih rapat. Jadi θ2 ≈ 28,9° dan v ≈ 2,26×10^8 m/s.\n\nContoh 3 — Sudut kritis\nHitung sudut kritis untuk cahaya yang bergerak dari kaca (n1 = 1,50) menuju udara (n2 = 1,00).\n\nDiketahui: n1 = 1,50, n2 = 1,00\nDitanya: θc\nJawab:\nLangkah 1 — sin θc = n2/n1 = 1,00/1,50 = 0,667\nLangkah 2 — θc = arcsin(0,667) ≈ 41,8°\nJadi sudut kritisnya ≈ 41,8°; di atas sudut ini cahaya dipantulkan total di dalam kaca.",
+    "latihan": [
+      "Sebuah gelombang radio memiliki frekuensi 100 MHz (1,0×10^8 Hz). Hitung panjang gelombangnya di ruang hampa.",
+      "Cahaya berpindah dari kaca (n = 1,50) ke udara (n = 1,00). Jika sudut datang di dalam kaca 25°, hitung sudut biasnya di udara.",
+      "Hitung sudut kritis untuk cahaya yang bergerak dari air (n = 1,33) menuju udara (n = 1,00).",
+      "Cahaya tampak berpanjang gelombang 500 nm (5,0×10^-7 m) merambat di vakum. Hitung frekuensinya dan energi tiap fotonnya (h = 6,63×10^-34 J·s).",
+      "Cahaya masuk dari udara (n = 1,00) ke kaca (n = 1,52) dengan sudut datang 50°. Hitung sudut biasnya di dalam kaca.",
+      "Laju cahaya dalam suatu medium terukur 2,0×10^8 m/s. Hitung indeks bias medium tersebut (c = 3,0×10^8 m/s)."
+    ],
+    "sumber": [
+      { "label": "OpenStax University Physics Vol. 3 — Electromagnetic Waves, Geometric Optics", "url": "https://openstax.org/details/books/university-physics-volume-3" },
+      { "label": "HyperPhysics — Light and Vision", "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html" }
+    ]
+  },
+  {
+    "id": "fisika-2-6.2",
+    "subject": "Fisika 2",
+    "semester": 2,
+    "bab": 6,
+    "babTitle": "Gelombang & Optik",
+    "code": "6.2",
+    "title": "Lensa, Cermin & Interferensi Cahaya",
+    "ringkasan": "Penutup Fisika 2, Davi: kita pakai hukum pemantulan dan pembiasan untuk memahami alat optik nyata — cermin lengkung dan lensa tipis — lalu mengintip fenomena interferensi yang membuktikan bahwa cahaya sungguh sebuah gelombang. Ilmu ini dipakai pada kacamata, kamera, teropong survei tambang, mikroskop pemeriksa mineral, dan lapisan antipantul pada lensa.\n\nCermin lengkung dan lensa tipis, meski cara kerjanya berbeda (pemantulan vs pembiasan), dijelaskan oleh persamaan yang bentuknya sama: 1/f = 1/s + 1/s', dengan f jarak fokus, s jarak benda ke cermin/lensa, dan s' jarak bayangan. Perbesaran bayangan: M = −s'/s = h'/h, dengan h tinggi benda dan h' tinggi bayangan. Untuk cermin lengkung, jarak fokus terkait jari-jari kelengkungan: f = R/2.\n\nKonvensi tanda adalah kunci agar tak salah menafsir. Umumnya: untuk cermin cekung dan lensa cembung (keduanya konvergen/mengumpulkan cahaya), f bertanda positif; untuk cermin cembung dan lensa cekung (divergen/menyebarkan cahaya), f bertanda negatif. Jarak bayangan s' positif berarti bayangan NYATA (dapat ditangkap layar, di sisi keluarnya cahaya); s' negatif berarti bayangan MAYA (hanya tampak seolah ada, tak bisa ditangkap layar). Tanda perbesaran memberi info tambahan: M negatif → bayangan terbalik; M positif → bayangan tegak; |M| > 1 → diperbesar; |M| < 1 → diperkecil. Alat optik bertingkat (mikroskop, teleskop) dianalisis bertahap: bayangan lensa pertama menjadi benda bagi lensa kedua.\n\nSekarang bagian yang membuktikan sifat gelombang cahaya: interferensi. Ketika dua berkas cahaya koheren (frekuensi sama, beda fase tetap) bertemu, amplitudonya berpadu. Bila keduanya tiba sefase (puncak bertemu puncak), terjadi interferensi konstruktif → titik terang; bila berlawanan fase (puncak bertemu lembah), terjadi interferensi destruktif → titik gelap. Yang menentukan sefase atau tidak adalah beda lintasan (selisih jarak tempuh kedua berkas).\n\nPada percobaan celah ganda Young, cahaya melewati dua celah sempit berjarak d, lalu jatuh di layar sejauh L. Pita terang muncul saat beda lintasan kelipatan bulat panjang gelombang: d·sin θ = m·λ (m = 0, 1, 2, …), dan pita gelap saat beda lintasan kelipatan setengah: d·sin θ = (m + 1/2)·λ. Untuk sudut kecil, jarak antar pita terang yang berdekatan di layar: Δy ≈ λ·L/d. Percobaan Young inilah yang secara meyakinkan menunjukkan cahaya berperilaku sebagai gelombang (partikel takkan menghasilkan pola gelap-terang berselang-seling). Pola serupa dari lapisan tipis (gelembung sabun, tumpahan oli) juga hasil interferensi.\n\nKesalahan umum, Davi: (1) salah tanda f untuk lensa/cermin divergen (harus negatif); (2) menganggap semua bayangan nyata — periksa tanda s'; (3) lupa f = R/2 pada cermin; (4) memakai satuan campur (cm dan m) tanpa konsisten; (5) pada Young, memasukkan λ dalam nm tanpa ubah ke meter, atau d/L tertukar posisinya di rumus Δy ≈ λ·L/d.",
+    "rumus": [
+      "Persamaan lensa/cermin tipis: 1/f = 1/s + 1/s'",
+      "Perbesaran: M = −s'/s = h'/h",
+      "Cermin lengkung: f = R/2",
+      "Tanda: f > 0 cermin cekung/lensa cembung (konvergen); f < 0 cermin cembung/lensa cekung (divergen)",
+      "s' > 0 bayangan nyata; s' < 0 bayangan maya; M < 0 terbalik, M > 0 tegak",
+      "Interferensi terang (celah ganda Young): d·sin θ = m·λ, m = 0,1,2,…",
+      "Interferensi gelap: d·sin θ = (m + 1/2)·λ",
+      "Jarak antar pita terang (sudut kecil): Δy ≈ λ·L/d"
+    ],
+    "contoh": "Contoh 1 — Lensa cembung\nBenda 30 cm di depan lensa cembung berfokus f = 10 cm. Tentukan jarak bayangan, perbesaran, dan sifat bayangan.\n\nDiketahui: s = 30 cm, f = +10 cm (konvergen)\nDitanya: s', M, sifat\nJawab:\nLangkah 1 — 1/f = 1/s + 1/s' → 1/10 = 1/30 + 1/s'\nLangkah 2 — 1/s' = 1/10 − 1/30 = 3/30 − 1/30 = 2/30 = 1/15\nLangkah 3 — s' = 15 cm (positif → nyata, di sisi seberang lensa)\nLangkah 4 — M = −s'/s = −15/30 = −0,50\nLangkah 5 — M negatif → terbalik; |M| = 0,50 < 1 → diperkecil; s' > 0 → nyata\nJadi bayangan 15 cm dari lensa, nyata, terbalik, diperkecil setengah.\n\nContoh 2 — Cermin cekung\nBenda 20 cm di depan cermin cekung berjari-jari 24 cm (f = R/2). Tentukan jarak dan sifat bayangan.\n\nDiketahui: s = 20 cm, R = 24 cm → f = R/2 = +12 cm\nDitanya: s', M, sifat\nJawab:\nLangkah 1 — 1/f = 1/s + 1/s' → 1/12 = 1/20 + 1/s'\nLangkah 2 — 1/s' = 1/12 − 1/20 = 5/60 − 3/60 = 2/60 = 1/30\nLangkah 3 — s' = 30 cm (positif → nyata, di depan cermin)\nLangkah 4 — M = −s'/s = −30/20 = −1,5\nLangkah 5 — M negatif → terbalik; |M| = 1,5 > 1 → diperbesar; nyata\nJadi bayangan 30 cm di depan cermin, nyata, terbalik, diperbesar 1,5 kali.\n\nContoh 3 — Celah ganda Young\nJarak antar celah 0,20 mm, layar berjarak 1,5 m, cahaya berpanjang gelombang 600 nm. Hitung jarak antar pita terang (Δy).\n\nDiketahui: d = 0,20 mm = 2,0×10^-4 m, L = 1,5 m, λ = 600 nm = 6,0×10^-7 m\nDitanya: Δy\nJawab:\nLangkah 1 — Δy ≈ λ·L/d\nLangkah 2 — Δy = (6,0×10^-7)(1,5)/(2,0×10^-4)\nLangkah 3 — Pembilang = 9,0×10^-7 ; bagi 2,0×10^-4 → Δy = 4,5×10^-3 m = 4,5 mm\nJadi jarak antar pita terang ≈ 4,5 mm.",
+    "latihan": [
+      "Sebuah benda diletakkan 20 cm di depan cermin cekung yang jari-jari kelengkungannya 24 cm (f = R/2). Tentukan jarak dan sifat bayangannya.",
+      "Sebuah lensa cekung (divergen) memiliki f = −15 cm. Jika benda diletakkan 30 cm di depannya, hitung jarak bayangan dan perbesarannya.",
+      "Pada percobaan celah ganda Young, jarak antar celah 0,20 mm dan layar berjarak 1,5 m. Jika cahaya berpanjang gelombang 600 nm, hitung jarak antar pita terang (Δy) di layar.",
+      "Sebuah benda setinggi 4,0 cm diletakkan 15 cm di depan lensa cembung berfokus 10 cm. Tentukan jarak bayangan, perbesaran, dan tinggi bayangannya.",
+      "Sebuah benda diletakkan 8,0 cm di depan lensa cembung berfokus 12 cm. Tentukan jarak bayangan dan sifatnya (nyata/maya, tegak/terbalik).",
+      "Pada percobaan celah ganda, dua celah berjarak 0,50 mm disinari cahaya 500 nm dan pola ditangkap di layar 2,0 m. Hitung jarak dari pita terang pusat ke pita terang orde pertama (m = 1)."
+    ],
+    "sumber": [
+      { "label": "OpenStax University Physics Vol. 3 — Geometric Optics and Interference", "url": "https://openstax.org/details/books/university-physics-volume-3" },
+      { "label": "HyperPhysics — Interference and Optical Instruments", "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html" }
+    ]
+  }
+]

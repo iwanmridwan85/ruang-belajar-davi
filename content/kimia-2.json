@@ -1,0 +1,465 @@
+[
+  {
+    "id": "kimia-2-1.1",
+    "subject": "Kimia 2",
+    "semester": 2,
+    "bab": 1,
+    "babTitle": "Sifat Koligatif Larutan",
+    "code": "1.1",
+    "title": "Penurunan Tekanan Uap & Kenaikan Titik Didih",
+    "ringkasan": "Selamat datang di Kimia 2, Davi! Di semester ini kita lanjutkan perjalanan dari kimia dasar menuju topik yang lebih 'hidup': bagaimana zat bereaksi, seberapa cepat, dan ke mana arah reaksinya. Kita mulai dari sifat koligatif larutan — sifat larutan yang HANYA bergantung pada JUMLAH partikel zat terlarut, bukan pada jenis atau ukuran partikelnya. Kata 'koligatif' berasal dari bahasa Latin colligare yang berarti 'mengikat bersama'; maksudnya sifat ini muncul dari kumpulan partikel terlarut secara kolektif. Karena itu 1 mol gula dan 1 mol urea (sama-sama nonelektrolit) memberi efek koligatif yang sama besar, walaupun molekulnya sangat berbeda. Yang membedakan efeknya bukan 'apa' zatnya, melainkan 'berapa banyak' partikelnya.\n\nDua sifat koligatif pertama adalah penurunan tekanan uap dan kenaikan titik didih. Untuk memahaminya, ingat dulu apa itu tekanan uap: pada permukaan cairan, sebagian molekul terus-menerus lolos ke fase gas, dan pada suhu tertentu tercapai kesetimbangan sehingga tekanan uap punya nilai tetap (P°). Ketika zat nonvolatil (tidak mudah menguap, misalnya garam atau gula) dilarutkan, partikel terlarut 'menghalangi' sebagian permukaan pelarut dan menurunkan kecenderungan (entropi penguapan) molекul pelarut untuk lolos ke fase gas. Akibatnya tekanan uap larutan (P) selalu LEBIH RENDAH daripada tekanan uap pelarut murni (P°). Inilah Hukum Raoult: P = X_pelarut · P°, dengan X_pelarut = fraksi mol pelarut. Penurunan tekanan uapnya sendiri: ΔP = P° − P = X_terlarut · P°.\n\nKarena tekanan uapnya turun, larutan tidak mendidih pada suhu yang sama dengan pelarut murni. Titik didih adalah suhu ketika tekanan uap cairan menyamai tekanan luar (biasanya 1 atm). Karena tekanan uap larutan lebih rendah, kita harus MEMANASKAN LEBIH TINGGI supaya tekanan uapnya kembali mencapai 1 atm — inilah kenaikan titik didih (ΔTb). Besarnya sebanding dengan molalitas (m, mol terlarut per kg pelarut): ΔTb = Kb · m, dengan Kb = tetapan kenaikan titik didih molal pelarut (untuk air Kb = 0,52 °C/m). Titik didih larutan = titik didih pelarut + ΔTb, jadi ΔTb selalu DITAMBAHKAN.\n\nUntuk zat elektrolit yang terurai menjadi ion (misalnya NaCl -> Na+ + Cl-), satu 'unit rumus' menghasilkan lebih dari satu partikel, sehingga efek koligatifnya lebih besar. Untuk itu dikalikan faktor Van't Hoff i: ΔTb = Kb · m · i. Secara ideal i = jumlah ion (NaCl -> i = 2; CaCl2 -> i = 3; glukosa nonelektrolit -> i = 1). Untuk elektrolit lemah yang terionisasi sebagian dengan derajat ionisasi α, dipakai i = 1 + (n − 1)α, dengan n = jumlah ion yang terbentuk dari satu rumus. Perhatikan bedanya molalitas (memakai massa PELARUT dalam kg, bukan volume larutan) dengan molaritas — molalitas dipilih untuk sifat koligatif karena tidak berubah terhadap suhu.\n\nKesalahan yang sering terjadi: (1) memakai koefisien reaksi atau massa larutan padahal molalitas memakai massa pelarut; (2) lupa mengalikan faktor i untuk elektrolit sehingga hasil terlalu kecil; (3) tertukar arah — tekanan uap TURUN dan titik didih NAIK (banyak yang salah mengira keduanya turun); (4) mengira sifat koligatif bergantung pada 'jenis' zat. Aplikasinya nyata: menambahkan garam pada air rebusan sedikit menaikkan titik didihnya; antibeku pada radiator menaikkan titik didih agar mesin tidak overheat; dan di dunia tambang, memahami mengapa larutan garam pekat pada proses tertentu punya titik didih berbeda dari air murni membantu mengatur suhu proses pelindian dan penguapan.",
+    "rumus": [
+      "Hukum Raoult: P = X_pelarut · P°",
+      "Penurunan tekanan uap: ΔP = P° − P = X_terlarut · P°",
+      "Fraksi mol: X_pelarut = mol pelarut / (mol pelarut + mol terlarut) ; X_pelarut + X_terlarut = 1",
+      "Molalitas: m = mol zat terlarut / massa pelarut (kg)",
+      "Molalitas dari data: m = (massa terlarut / Mr terlarut) / massa pelarut (kg)",
+      "Kenaikan titik didih (nonelektrolit): ΔTb = Kb · m",
+      "Kenaikan titik didih (elektrolit): ΔTb = Kb · m · i",
+      "Faktor Van't Hoff: i = 1 + (n − 1)α (n = jumlah ion, α = derajat ionisasi; elektrolit kuat α = 1)",
+      "Titik didih larutan: Tb larutan = Tb pelarut + ΔTb",
+      "Kb air = 0,52 °C/m ; Tb air murni = 100 °C (1 atm)"
+    ],
+    "contoh": "Contoh 1 (dasar — nonelektrolit)\nSoal: Sebanyak 18 g glukosa (C6H12O6, Mr = 180 g/mol) dilarutkan dalam 250 g air. Jika Kb air = 0,52 °C/m dan titik didih air murni = 100 °C, tentukan titik didih larutan.\n\nDiketahui:\n- massa glukosa = 18 g; Mr = 180 g/mol\n- massa air (pelarut) = 250 g = 0,250 kg\n- Kb air = 0,52 °C/m ; Tb air murni = 100 °C ; glukosa nonelektrolit (i = 1)\nDitanya: titik didih larutan (°C)\nJawab:\nLangkah 1 — mol glukosa: n = 18 / 180 = 0,10 mol\nLangkah 2 — molalitas: m = 0,10 / 0,250 = 0,40 m\nLangkah 3 — ΔTb = Kb · m = 0,52 × 0,40 = 0,208 °C\nLangkah 4 — Tb larutan = 100 + 0,208 = 100,208 °C ≈ 100,21 °C\nJadi larutan glukosa mendidih pada ≈ 100,21 °C.\n\nContoh 2 (menengah — elektrolit, faktor i)\nSoal: Sebanyak 5,85 g NaCl (Mr = 58,5) dilarutkan dalam 500 g air. NaCl elektrolit kuat (α = 1, n = 2). Kb air = 0,52 °C/m. Tentukan titik didih larutan.\n\nDiketahui: massa NaCl = 5,85 g; Mr = 58,5; massa air = 0,500 kg; i = 2\nDitanya: Tb larutan\nJawab:\nLangkah 1 — mol NaCl = 5,85 / 58,5 = 0,10 mol\nLangkah 2 — molalitas m = 0,10 / 0,500 = 0,20 m\nLangkah 3 — i = 1 + (n − 1)α = 1 + (2 − 1)(1) = 2\nLangkah 4 — ΔTb = Kb · m · i = 0,52 × 0,20 × 2 = 0,208 °C\nLangkah 5 — Tb = 100 + 0,208 = 100,21 °C\nCatatan: walau mol NaCl sama dengan mol glukosa di Contoh 1, di sini massa pelarut dua kali lipat namun i = 2, sehingga efeknya kebetulan mirip. Yang penting: elektrolit selalu dikali i.\n\nContoh 3 (lanjut — mencari Mr dari tekanan uap)\nSoal: Larutan 45 g zat nonvolatil nonelektrolit dalam 90 g air (Mr air = 18) memiliki tekanan uap 22,5 mmHg pada suhu di mana tekanan uap air murni = 23,76 mmHg. Tentukan Mr zat terlarut.\n\nDiketahui: massa terlarut = 45 g; massa air = 90 g; P = 22,5 mmHg; P° = 23,76 mmHg\nDitanya: Mr zat terlarut\nJawab:\nLangkah 1 — mol air = 90 / 18 = 5,0 mol\nLangkah 2 — Hukum Raoult: P = X_air · P° -> X_air = P/P° = 22,5 / 23,76 = 0,9470\nLangkah 3 — X_terlarut = 1 − 0,9470 = 0,0530\nLangkah 4 — X_terlarut = mol terlarut / (mol terlarut + mol air):\n0,0530 = n / (n + 5,0) -> 0,0530(n + 5) = n -> 0,265 = n − 0,0530n = 0,947n -> n = 0,280 mol\nLangkah 5 — Mr = massa / mol = 45 / 0,280 ≈ 161 g/mol\nJadi Mr zat terlarut ≈ 161 g/mol.",
+    "latihan": [
+      "Hitung tekanan uap larutan yang dibuat dari 45 g glukosa (Mr = 180) dalam 90 g air (Mr = 18) pada suhu di mana tekanan uap air murni = 23,76 mmHg.",
+      "Sebanyak 5,85 g NaCl (Mr = 58,5) dilarutkan dalam 500 g air. Jika Kb air = 0,52 °C/m dan NaCl terionisasi sempurna (α = 1), tentukan titik didih larutan.",
+      "Suatu larutan dibuat dengan melarutkan 12 g zat nonelektrolit dalam 200 g air dan mendidih pada 100,26 °C (Kb = 0,52 °C/m). Tentukan massa molekul relatif (Mr) zat tersebut.",
+      "Sebanyak 6,0 g urea (CO(NH2)2, Mr = 60) dan 5,85 g NaCl (Mr = 58,5) masing-masing dilarutkan dalam 1 kg air terpisah. Bandingkan ΔTb keduanya dan jelaskan mengapa berbeda (Kb = 0,52 °C/m).",
+      "Larutan CaCl2 0,20 m terionisasi sempurna menjadi 3 ion. Hitung ΔTb dan titik didih larutannya (Kb air = 0,52 °C/m).",
+      "Sebuah larutan asam lemah HA 0,10 m memiliki derajat ionisasi α = 0,20 (n = 2). Tentukan faktor Van't Hoff i dan ΔTb larutan (Kb = 0,52 °C/m)."
+    ],
+    "sumber": [
+      {"label": "OpenStax Chemistry 2e — Colligative Properties", "url": "https://openstax.org/details/books/chemistry-2e"},
+      {"label": "MIT OCW 5.111 — Principles of Chemical Science", "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"},
+      {"label": "Khan Academy — Colligative Properties", "url": "https://www.khanacademy.org/science/chemistry"}
+    ]
+  },
+  {
+    "id": "kimia-2-1.2",
+    "subject": "Kimia 2",
+    "semester": 2,
+    "bab": 1,
+    "babTitle": "Sifat Koligatif Larutan",
+    "code": "1.2",
+    "title": "Penurunan Titik Beku & Tekanan Osmotik",
+    "ringkasan": "Dua sifat koligatif berikutnya adalah penurunan titik beku (ΔTf) dan tekanan osmotik (π). Keduanya, sama seperti penurunan tekanan uap dan kenaikan titik didih, hanya bergantung pada JUMLAH partikel terlarut — bukan jenisnya. Dengan menguasai keempat sifat ini, Davi bisa memprediksi bagaimana penambahan zat terlarut mengubah perilaku fisis larutan, sebuah kemampuan yang dipakai mulai dari dapur sampai laboratorium tambang.\n\nPenurunan titik beku terjadi karena adanya zat terlarut mengganggu proses membekunya pelarut. Saat cairan membeku, molekul pelarut harus tersusun rapi membentuk kisi kristal padat. Partikel terlarut 'menghalangi' penyusunan ini, sehingga larutan baru membeku pada suhu LEBIH RENDAH daripada pelarut murni. Inilah alasan air garam membeku di bawah 0 °C — prinsip yang dipakai untuk menaburkan garam di jalan bersalju agar es mencair, dan untuk membuat es krim dengan campuran es-garam. Besarnya dihitung ΔTf = Kf · m (nonelektrolit) atau ΔTf = Kf · m · i (elektrolit). Untuk air, Kf = 1,86 °C/m. Karena titik beku TURUN, titik beku larutan = titik beku pelarut − ΔTf. Perhatikan tandanya: ΔTf selalu DIKURANGKAN (berlawanan dengan titik didih yang ditambahkan).\n\nTekanan osmotik muncul dari peristiwa osmosis. Bila dua larutan berbeda konsentrasi dipisahkan membran semipermeabel (hanya bisa dilewati molekul pelarut, tidak oleh zat terlarut), pelarut akan mengalir dari larutan encer (potensial air tinggi) menuju larutan pekat (potensial air rendah). Aliran ini cenderung menyamakan konsentrasi. Tekanan yang perlu diberikan pada sisi larutan pekat untuk MENGHENTIKAN aliran osmosis itu disebut tekanan osmotik (π). Persamaannya mirip gas ideal: π = M · R · T (nonelektrolit) atau π = M · R · T · i (elektrolit), dengan M = molaritas (mol/L), R = 0,0821 L·atm/(mol·K), dan T dalam kelvin. Karena memakai molaritas dan suhu, tekanan osmotik sangat sensitif terhadap konsentrasi.\n\nDua larutan dengan tekanan osmotik sama disebut isotonik; yang lebih pekat disebut hipertonik dan yang lebih encer hipotonik. Konsep ini penting dalam biologi (sel darah pecah/mengkerut bila cairan infus tidak isotonik) dan dalam teknologi. Reverse osmosis (osmosis balik) memberi tekanan lebih besar dari π untuk MEMBALIK aliran, memaksa air murni keluar dari larutan pekat — ini dipakai untuk desalinasi air laut dan pengolahan air limbah tambang agar air bersih dapat dipisahkan dari kontaminan terlarut. Tekanan osmotik juga metode ampuh menentukan Mr molekul besar (mis. protein) karena bahkan konsentrasi kecil menghasilkan π terukur.\n\nKesalahan umum: (1) tertukar antara Kf (1,86) dan Kb (0,52) untuk air; (2) menambahkan ΔTf padahal harus dikurangkan; (3) memakai molalitas untuk tekanan osmotik padahal π memakai molaritas; (4) lupa mengubah suhu ke kelvin (π sangat bergantung T); (5) lupa faktor i untuk elektrolit. Ingat: titik didih NAIK (+), titik beku TURUN (−); molalitas untuk Tb dan Tf, molaritas untuk π.",
+    "rumus": [
+      "Penurunan titik beku (nonelektrolit): ΔTf = Kf · m",
+      "Penurunan titik beku (elektrolit): ΔTf = Kf · m · i",
+      "Titik beku larutan: Tf larutan = Tf pelarut − ΔTf",
+      "Kf air = 1,86 °C/m ; Tf air murni = 0 °C",
+      "Tekanan osmotik (nonelektrolit): π = M · R · T",
+      "Tekanan osmotik (elektrolit): π = M · R · T · i",
+      "Molaritas: M = mol terlarut / volume larutan (L)",
+      "R = 0,0821 L·atm/(mol·K) ; T (K) = t(°C) + 273",
+      "Faktor Van't Hoff: i = 1 + (n − 1)α",
+      "Isotonik: π1 = π2 -> M1·i1 = M2·i2 (pada T sama)"
+    ],
+    "contoh": "Contoh 1 (dasar — tekanan osmotik nonelektrolit)\nSoal: 3,42 g sukrosa (C12H22O11, Mr = 342) dilarutkan dalam air hingga 100 mL pada 27 °C. Tentukan tekanan osmotik.\n\nDiketahui: massa = 3,42 g; Mr = 342; V = 0,100 L; t = 27 °C; i = 1; R = 0,0821\nDitanya: π (atm)\nJawab:\nLangkah 1 — mol sukrosa = 3,42 / 342 = 0,0100 mol\nLangkah 2 — M = 0,0100 / 0,100 = 0,100 M\nLangkah 3 — T = 27 + 273 = 300 K\nLangkah 4 — π = M·R·T = 0,100 × 0,0821 × 300 = 2,463 atm ≈ 2,46 atm\nJadi tekanan osmotik ≈ 2,46 atm.\n\nContoh 2 (menengah — titik beku elektrolit)\nSoal: 6,2 g etilena glikol (C2H6O2, Mr = 62, nonelektrolit) dilarutkan dalam 250 g air. Kf air = 1,86 °C/m. Tentukan titik beku larutan, lalu bandingkan bila diganti 5,85 g NaCl (Mr = 58,5, i = 2) dalam 250 g air.\n\nDiketahui: dua kasus; massa pelarut 0,250 kg; Kf = 1,86; Tf air = 0 °C\nDitanya: Tf kedua larutan\nJawab:\nKasus A (glikol):\nmol = 6,2 / 62 = 0,10 mol ; m = 0,10 / 0,250 = 0,40 m\nΔTf = 1,86 × 0,40 = 0,744 °C -> Tf = 0 − 0,744 = −0,744 °C\nKasus B (NaCl):\nmol = 5,85 / 58,5 = 0,10 mol ; m = 0,10 / 0,250 = 0,40 m ; i = 2\nΔTf = 1,86 × 0,40 × 2 = 1,488 °C -> Tf = 0 − 1,488 = −1,488 °C\nKesimpulan: dengan molalitas sama, NaCl membekukan larutan pada suhu lebih rendah karena menghasilkan 2× partikel.\n\nContoh 3 (lanjut — Mr protein dari tekanan osmotik)\nSoal: 1,50 g protein dilarutkan dalam air hingga 100 mL dan menunjukkan π = 0,0128 atm pada 25 °C. Tentukan Mr protein.\n\nDiketahui: massa = 1,50 g; V = 0,100 L; π = 0,0128 atm; T = 298 K; i = 1\nDitanya: Mr protein\nJawab:\nLangkah 1 — cari M dari π = M·R·T:\nM = π / (R·T) = 0,0128 / (0,0821 × 298) = 0,0128 / 24,47 = 5,232×10^-4 M\nLangkah 2 — mol protein = M × V = 5,232×10^-4 × 0,100 = 5,232×10^-5 mol\nLangkah 3 — Mr = massa / mol = 1,50 / 5,232×10^-5 ≈ 28.670 g/mol\nJadi Mr protein ≈ 2,87×10^4 g/mol. (Perhatikan: konsentrasi sangat kecil pun memberi π terukur — itulah kelebihan metode osmometri untuk molekul besar.)",
+    "latihan": [
+      "Sebanyak 6,2 g etilena glikol (C2H6O2, Mr = 62) sebagai antibeku dilarutkan dalam 250 g air. Jika Kf air = 1,86 °C/m, tentukan titik beku larutan.",
+      "Larutan CaCl2 0,10 m (terionisasi sempurna menjadi 3 ion) dibandingkan dengan larutan urea 0,10 m. Hitung ΔTf masing-masing (Kf air = 1,86 °C/m) dan jelaskan mana yang membeku pada suhu lebih rendah.",
+      "Suatu larutan protein dibuat dengan melarutkan 1,50 g protein dalam air hingga 100 mL dan menunjukkan tekanan osmotik 0,0128 atm pada 25 °C. Tentukan massa molekul relatif (Mr) protein tersebut.",
+      "Larutan glukosa 0,30 M dan larutan NaCl x M bersifat isotonik pada suhu sama. Tentukan konsentrasi NaCl (anggap i NaCl = 2).",
+      "Hitung tekanan osmotik larutan yang dibuat dari 11,7 g NaCl (Mr = 58,5, i = 2) dalam air hingga 2,0 L pada 27 °C.",
+      "Sebanyak 34,2 g sukrosa (Mr = 342) dilarutkan dalam 500 g air. Tentukan titik beku larutan (Kf = 1,86 °C/m) dan jelaskan mengapa nilainya di bawah 0 °C."
+    ],
+    "sumber": [
+      {"label": "OpenStax Chemistry 2e — Colligative Properties", "url": "https://openstax.org/details/books/chemistry-2e"},
+      {"label": "MIT OCW 5.111 — Principles of Chemical Science", "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"},
+      {"label": "Khan Academy — Colligative Properties", "url": "https://www.khanacademy.org/science/chemistry"}
+    ]
+  },
+  {
+    "id": "kimia-2-2.1",
+    "subject": "Kimia 2",
+    "semester": 2,
+    "bab": 2,
+    "babTitle": "Kinetika Kimia",
+    "code": "2.1",
+    "title": "Laju Reaksi, Hukum Laju & Orde Reaksi",
+    "ringkasan": "Kinetika kimia mempelajari SEBERAPA CEPAT reaksi berlangsung dan faktor apa yang memengaruhinya. Ini berbeda dari termodinamika/kesetimbangan yang membahas 'ke mana' dan 'sejauh mana' reaksi berjalan. Sebuah reaksi bisa saja sangat 'diinginkan' secara termodinamika (spontan) tetapi berlangsung amat lambat — misalnya besi berkarat atau berlian berubah jadi grafit. Kinetika menjawab kapan dan seberapa cepat.\n\nLaju reaksi didefinisikan sebagai perubahan konsentrasi reaktan atau produk per satuan waktu. Untuk reaksi aA + bB -> cC + dD, laju yang seragam ditulis: laju = −(1/a)(Δ[A]/Δt) = −(1/b)(Δ[B]/Δt) = +(1/c)(Δ[C]/Δt) = +(1/d)(Δ[D]/Δt). Tanda minus untuk reaktan karena konsentrasinya berkurang seiring waktu; tanda plus untuk produk yang bertambah. Pembagian dengan koefisien membuat nilai laju konsisten dari sisi mana pun kita mengukur. Satuan laju umumnya M/s (mol L^-1 s^-1). Kita bisa membedakan laju rata-rata (Δ[ ]/Δt pada selang waktu) dan laju sesaat (kemiringan garis singgung kurva konsentrasi-waktu pada satu titik).\n\nHukum laju (rate law) menghubungkan laju dengan konsentrasi reaktan: v = k·[A]^m·[B]^n. Di sini k = tetapan laju (bergantung suhu dan katalis, tidak bergantung konsentrasi), sedangkan m dan n = orde reaksi terhadap masing-masing reaktan. PENTING SEKALI: orde reaksi ditentukan secara EKSPERIMEN, TIDAK boleh diambil dari koefisien persamaan setara. Orde total = m + n. Reaksi bisa berorde nol (laju tidak bergantung konsentrasi, v = k), orde satu (laju sebanding [A]), orde dua ([A]^2 atau [A][B]), bahkan orde pecahan atau negatif dalam kasus tertentu.\n\nCara paling umum menentukan orde adalah metode laju awal (initial rates): lakukan beberapa percobaan, ubah SATU konsentrasi sementara yang lain tetap, lalu amati perubahan laju. Perbandingannya (v2/v1) = ([A]2/[A]1)^m. Jika konsentrasi digandakan (×2) dan laju juga menggandakan (×2), maka 2^m = 2 -> m = 1; jika laju naik ×4, maka 2^m = 4 -> m = 2; jika laju TETAP, maka 2^m = 1 -> m = 0. Setelah semua orde diketahui, nilai k dihitung dengan memasukkan data salah satu percobaan ke hukum laju. Bila perbandingan bukan kelipatan bulat rapi, gunakan logaritma: m = log(v2/v1) / log([A]2/[A]1).\n\nSatuan k selalu MENGIKUTI orde total agar laju tetap bersatuan M/s: orde 0 -> k dalam M·s^-1; orde 1 -> k dalam s^-1; orde 2 -> k dalam M^-1·s^-1; orde 3 -> k dalam M^-2·s^-1. Kesalahan yang sering muncul: (1) memakai koefisien sebagai orde; (2) salah menentukan konsentrasi mana yang berubah saat membandingkan percobaan; (3) lupa membagi laju dengan koefisien saat menghubungkan laju antar-zat; (4) menuliskan satuan k yang salah. Menguasai hukum laju penting di industri dan tambang, misalnya untuk memodelkan kecepatan pelindian (leaching) bijih dan mengendalikan reaktor kimia.",
+    "rumus": [
+      "Laju reaksi (aA + bB -> cC + dD): v = −(1/a)(Δ[A]/Δt) = −(1/b)(Δ[B]/Δt) = +(1/c)(Δ[C]/Δt) = +(1/d)(Δ[D]/Δt)",
+      "Hukum laju: v = k · [A]^m · [B]^n",
+      "Orde total = m + n (ditentukan dari eksperimen, bukan koefisien)",
+      "Orde terhadap A: (v2/v1) = ([A]2/[A]1)^m",
+      "Orde via logaritma: m = log(v2/v1) / log([A]2/[A]1)",
+      "Satuan k orde 0: M·s^-1 (mol L^-1 s^-1)",
+      "Satuan k orde 1: s^-1",
+      "Satuan k orde 2: M^-1·s^-1 (L mol^-1 s^-1)",
+      "Satuan k orde n (umum): M^(1−n)·s^-1"
+    ],
+    "contoh": "Contoh 1 (dasar — orde satu variabel)\nSoal: Reaksi A -> produk memberi data: (1) [A]=0,10 M, v=0,020 M/s; (2) [A]=0,20 M, v=0,080 M/s. Tentukan orde terhadap A dan nilai k.\n\nDiketahui: dua percobaan di atas.\nDitanya: orde m, nilai k.\nJawab:\nLangkah 1 — [A] digandakan (×2), laju naik 0,020 -> 0,080 (×4). Maka 2^m = 4 -> m = 2.\nLangkah 2 — Hukum laju: v = k[A]^2.\nLangkah 3 — k = v/[A]^2 = 0,020 / (0,10)^2 = 0,020 / 0,010 = 2,0 M^-1·s^-1.\nJadi orde 2, k = 2,0 M^-1·s^-1.\n\nContoh 2 (menengah — dua reaktan)\nSoal: Untuk 2NO(g) + O2(g) -> 2NO2(g):\nP1: [NO]=0,10, [O2]=0,10, v=2,5×10^-3 M/s\nP2: [NO]=0,20, [O2]=0,10, v=1,0×10^-2 M/s\nP3: [NO]=0,10, [O2]=0,20, v=5,0×10^-3 M/s\nTentukan hukum laju dan k.\n\nDiketahui: data P1–P3.\nDitanya: orde NO, orde O2, hukum laju, k.\nJawab:\nLangkah 1 — Orde NO (bandingkan P1 & P2, [O2] tetap): [NO] ×2, laju ×4 -> 2^m=4 -> m=2.\nLangkah 2 — Orde O2 (bandingkan P1 & P3, [NO] tetap): [O2] ×2, laju ×2 -> 2^n=2 -> n=1.\nLangkah 3 — Hukum laju: v = k[NO]^2[O2], orde total = 3.\nLangkah 4 — k dari P1: k = v/([NO]^2[O2]) = 2,5×10^-3 / ((0,10)^2 × 0,10) = 2,5×10^-3 / 1,0×10^-3 = 2,5 M^-2·s^-1.\nJadi v = 2,5·[NO]^2·[O2], k = 2,5 M^-2·s^-1.\n\nContoh 3 (lanjut — orde pakai logaritma & satuan)\nSoal: Reaksi X -> Y memberi: (1) [X]=0,20 M, v=1,5×10^-3 M/s; (2) [X]=0,60 M, v=1,35×10^-2 M/s. Tentukan orde dan k lengkap dengan satuan.\n\nDiketahui: dua percobaan.\nDitanya: orde m, nilai & satuan k.\nJawab:\nLangkah 1 — Rasio konsentrasi = 0,60/0,20 = 3; rasio laju = 1,35×10^-2 / 1,5×10^-3 = 9.\nLangkah 2 — 3^m = 9 -> m = 2 (atau m = log 9 / log 3 = 0,954/0,477 = 2).\nLangkah 3 — k = v/[X]^2 = 1,5×10^-3 / (0,20)^2 = 1,5×10^-3 / 0,040 = 0,0375.\nLangkah 4 — orde 2 -> satuan k = M^-1·s^-1, jadi k = 0,0375 M^-1·s^-1.\nJadi reaksi orde 2 terhadap X dengan k = 3,75×10^-2 M^-1·s^-1.",
+    "latihan": [
+      "Untuk reaksi A + B -> produk, ketika [A] digandakan (B tetap) laju naik 4 kali, dan ketika [B] digandakan (A tetap) laju tidak berubah. Tentukan orde terhadap A, orde terhadap B, dan orde total.",
+      "Suatu reaksi orde satu terhadap X memiliki k = 0,030 s^-1. Jika [X] awal = 0,50 M, hitung laju reaksi awalnya dan tuliskan satuan yang benar.",
+      "Diberikan reaksi 2A + B -> C dengan data: (1) [A]=0,1, [B]=0,1, v=0,02; (2) [A]=0,2, [B]=0,1, v=0,08; (3) [A]=0,1, [B]=0,2, v=0,04 (semua dalam M dan M/s). Tentukan hukum laju dan nilai k.",
+      "Pada reaksi 2N2O5 -> 4NO2 + O2, laju berkurangnya [N2O5] adalah 4,0×10^-4 M/s. Tentukan laju bertambahnya [NO2] dan [O2].",
+      "Suatu reaksi orde nol terhadap A memiliki k = 5,0×10^-3 M/s. Jelaskan bagaimana laju berubah bila [A] digandakan, lalu tentukan waktu untuk [A] turun dari 0,10 M menjadi 0,05 M.",
+      "Reaksi P + Q -> R menunjukkan: saat [P] ×3 laju ×3, dan saat [Q] ×2 laju ×8. Tentukan orde terhadap P, orde terhadap Q, orde total, dan satuan k."
+    ],
+    "sumber": [
+      {"label": "OpenStax Chemistry 2e — Chemical Kinetics", "url": "https://openstax.org/details/books/chemistry-2e"},
+      {"label": "MIT OCW 5.111 — Principles of Chemical Science", "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"},
+      {"label": "Khan Academy — Kinetics", "url": "https://www.khanacademy.org/science/chemistry"}
+    ]
+  },
+  {
+    "id": "kimia-2-2.2",
+    "subject": "Kimia 2",
+    "semester": 2,
+    "bab": 2,
+    "babTitle": "Kinetika Kimia",
+    "code": "2.2",
+    "title": "Faktor Laju Reaksi & Energi Aktivasi (Arrhenius)",
+    "ringkasan": "Mengapa laju reaksi bisa dipercepat atau diperlambat? Jawabannya ada pada teori tumbukan (collision theory): agar reaksi terjadi, partikel-partikel reaktan harus BERTUMBUKAN, dan tumbukan itu harus (1) memiliki energi cukup dan (2) berorientasi tepat. Tidak semua tumbukan menghasilkan reaksi; hanya tumbukan 'efektif' yang berhasil. Energi minimum yang diperlukan agar suatu tumbukan menghasilkan reaksi disebut energi aktivasi (Ea). Bayangkan Ea sebagai 'bukit' yang harus didaki reaktan sebelum menuruni lembah menjadi produk; di puncak bukit terbentuk keadaan transisi (kompleks teraktivasi) yang sangat tidak stabil. Semakin tinggi Ea, semakin sedikit partikel yang cukup bertenaga melewatinya, sehingga reaksi makin lambat.\n\nAda empat faktor utama yang memengaruhi laju. (1) Konsentrasi/tekanan: makin pekat larutan atau makin tinggi tekanan gas, makin rapat partikel, sehingga frekuensi tumbukan naik dan laju bertambah. (2) Luas permukaan: untuk reaksi yang melibatkan zat padat, serbuk halus bereaksi jauh lebih cepat daripada bongkahan karena permukaan kontaknya besar — inilah sebabnya bijih tambang digiling halus agar pelindian (leaching) berjalan cepat, dan juga mengapa debu tepung/logam halus bisa meledak. (3) Suhu: kenaikan suhu tidak sekadar memperbanyak tumbukan, tetapi terutama menaikkan FRAKSI partikel yang berenergi ≥ Ea (distribusi Maxwell-Boltzmann bergeser ke energi tinggi). Sebagai aturan praktis, tiap kenaikan 10 °C laju sering menjadi ~2 kali lipat. (4) Katalis: zat yang mempercepat reaksi dengan menyediakan JALUR ALTERNATIF ber-Ea lebih rendah, tanpa ikut habis terpakai. Katalis tidak mengubah ΔH maupun posisi kesetimbangan; ia hanya mempercepat tercapainya kesetimbangan (menaikkan laju maju dan balik sama besar).\n\nHubungan kuantitatif antara tetapan laju k, suhu T, dan energi aktivasi Ea diberikan persamaan Arrhenius: k = A·e^(−Ea/(R·T)). Di sini A = faktor frekuensi/pra-eksponensial (mencerminkan frekuensi tumbukan dan faktor orientasi), e = bilangan Euler ≈ 2,718, dan R = 8,314 J/(mol·K). Faktor e^(−Ea/RT) adalah fraksi tumbukan yang cukup berenergi; makin besar Ea atau makin kecil T, makin kecil fraksi ini dan makin kecil k.\n\nDalam bentuk logaritma natural: ln k = ln A − Ea/(R·T). Bentuk ini linier terhadap 1/T; bila kita membuat grafik ln k versus 1/T, kemiringannya = −Ea/R sehingga Ea dapat dicari dari eksperimen. Bila hanya tersedia k pada dua suhu, gunakan bentuk dua-titik: ln(k2/k1) = −(Ea/R)·(1/T2 − 1/T1), atau ekuivalennya ln(k2/k1) = (Ea/R)·((T2 − T1)/(T1·T2)). Rumus ini memungkinkan menghitung Ea dari dua data k-T, atau memprediksi k pada suhu lain bila Ea diketahui.\n\nKesalahan umum: (1) memakai R = 0,0821 (satuan atm) padahal Arrhenius memakai R = 8,314 J/(mol·K); (2) lupa mengubah suhu ke kelvin; (3) tertukar tanda pada 1/T2 − 1/T1 (perhatikan T2 > T1 membuat suku ini negatif); (4) mengira katalis menggeser kesetimbangan atau mengubah Ea produk-reaktan — katalis hanya menurunkan Ea jalur; (5) hasil Ea dalam joule tidak diubah ke kJ. Menguasai Arrhenius membuat Davi bisa memperkirakan bagaimana laju proses (mis. pelindian bijih atau korosi) berubah terhadap suhu.",
+    "rumus": [
+      "Persamaan Arrhenius: k = A · e^(−Ea/(R·T))",
+      "Bentuk logaritma (linier): ln k = ln A − Ea/(R·T)",
+      "Bentuk dua titik: ln(k2/k1) = −(Ea/R)·(1/T2 − 1/T1)",
+      "Bentuk dua titik (ekuivalen): ln(k2/k1) = (Ea/R)·((T2 − T1)/(T1·T2))",
+      "Kemiringan grafik ln k vs 1/T = −Ea/R",
+      "R = 8,314 J/(mol·K) ; e ≈ 2,718",
+      "T (K) = t(°C) + 273",
+      "Aturan praktis suhu: tiap +10 °C, laju ≈ ×2 (perkiraan)"
+    ],
+    "contoh": "Contoh 1 (dasar — cari Ea dari dua suhu)\nSoal: k1 = 2,0×10^-3 s^-1 pada 300 K dan k2 = 8,0×10^-3 s^-1 pada 320 K. Tentukan Ea (kJ/mol).\n\nDiketahui: k1, T1 = 300 K; k2, T2 = 320 K; R = 8,314.\nDitanya: Ea.\nJawab:\nLangkah 1 — ln(k2/k1) = ln(8,0×10^-3 / 2,0×10^-3) = ln 4 = 1,386.\nLangkah 2 — (1/T2 − 1/T1) = 1/320 − 1/300 = 3,125×10^-3 − 3,333×10^-3 = −2,083×10^-4 K^-1.\nLangkah 3 — 1,386 = −(Ea/8,314)(−2,083×10^-4) = (Ea/8,314)(2,083×10^-4).\nLangkah 4 — Ea = 1,386 × 8,314 / (2,083×10^-4) = 11,52 / 2,083×10^-4 ≈ 55.320 J/mol ≈ 55,3 kJ/mol.\nJadi Ea ≈ 55,3 kJ/mol.\n\nContoh 2 (menengah — prediksi k pada suhu lain)\nSoal: k = 1,0×10^-2 s^-1 pada 25 °C (298 K), Ea = 50 kJ/mol. Tentukan k pada 45 °C (318 K). R = 8,314.\n\nDiketahui: k1 = 1,0×10^-2; T1 = 298 K; T2 = 318 K; Ea = 50.000 J/mol.\nDitanya: k2.\nJawab:\nLangkah 1 — (1/T2 − 1/T1) = 1/318 − 1/298 = 3,145×10^-3 − 3,356×10^-3 = −2,111×10^-4 K^-1.\nLangkah 2 — ln(k2/k1) = −(Ea/R)(1/T2 − 1/T1) = −(50.000/8,314)(−2,111×10^-4) = (6014)(2,111×10^-4) = 1,270.\nLangkah 3 — k2/k1 = e^1,270 = 3,56.\nLangkah 4 — k2 = 3,56 × 1,0×10^-2 = 3,56×10^-2 s^-1.\nJadi pada 45 °C, k ≈ 3,6×10^-2 s^-1 (naik ~3,6 kali).\n\nContoh 3 (lanjut — cari A / faktor frekuensi)\nSoal: Suatu reaksi punya Ea = 60 kJ/mol dan k = 5,0×10^-2 s^-1 pada 350 K. Tentukan faktor frekuensi A.\n\nDiketahui: Ea = 60.000 J/mol; k = 5,0×10^-2 s^-1; T = 350 K; R = 8,314.\nDitanya: A.\nJawab:\nLangkah 1 — ln k = ln A − Ea/(R·T).\nLangkah 2 — Ea/(R·T) = 60.000 / (8,314 × 350) = 60.000 / 2909,9 = 20,62.\nLangkah 3 — ln k = ln(5,0×10^-2) = −3,00.\nLangkah 4 — ln A = ln k + Ea/(RT) = −3,00 + 20,62 = 17,62.\nLangkah 5 — A = e^17,62 ≈ 4,5×10^7 s^-1.\nJadi faktor frekuensi A ≈ 4,5×10^7 s^-1.",
+    "latihan": [
+      "Jelaskan dengan teori tumbukan mengapa menggiling bijih menjadi serbuk halus mempercepat proses pelarutan (leaching) dibanding memakai bongkahan besar.",
+      "Tetapan laju suatu reaksi adalah 1,0×10^-2 s^-1 pada 25 °C. Jika energi aktivasi = 50 kJ/mol, tentukan nilai k pada 45 °C (gunakan R = 8,314 J/(mol·K)).",
+      "Sebuah reaksi memiliki k = 0,015 M^-1·s^-1 pada 310 K dan k = 0,060 M^-1·s^-1 pada 330 K. Hitung energi aktivasi Ea dalam kJ/mol dan jelaskan pengaruh penambahan katalis terhadap Ea.",
+      "Gambarkan (secara deskriptif) diagram energi reaksi eksoterm dan tunjukkan letak reaktan, produk, keadaan transisi, Ea maju, Ea balik, dan ΔH. Jelaskan bagaimana katalis mengubah diagram tersebut.",
+      "Sebuah reaksi menjadi 4 kali lebih cepat ketika suhu naik dari 300 K ke 320 K. Tentukan energi aktivasinya (R = 8,314 J/(mol·K)).",
+      "Suatu reaksi punya A = 1,0×10^13 s^-1 dan Ea = 75 kJ/mol. Hitung tetapan laju k pada 300 K menggunakan persamaan Arrhenius (R = 8,314 J/(mol·K))."
+    ],
+    "sumber": [
+      {"label": "OpenStax Chemistry 2e — Collision Theory & Arrhenius Equation", "url": "https://openstax.org/details/books/chemistry-2e"},
+      {"label": "MIT OCW 5.111 — Principles of Chemical Science", "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"},
+      {"label": "Khan Academy — Arrhenius Equation & Reaction Rate", "url": "https://www.khanacademy.org/science/chemistry"}
+    ]
+  },
+  {
+    "id": "kimia-2-3.1",
+    "subject": "Kimia 2",
+    "semester": 2,
+    "bab": 3,
+    "babTitle": "Kesetimbangan Kimia",
+    "code": "3.1",
+    "title": "Tetapan Kesetimbangan Kc & Kp",
+    "ringkasan": "Banyak reaksi tidak berjalan tuntas sampai reaktan habis, melainkan mencapai kesetimbangan dinamis. 'Dinamis' berarti reaksi maju dan reaksi balik tetap berlangsung terus, tetapi dengan LAJU YANG SAMA, sehingga konsentrasi seluruh zat tampak tetap dan tidak berubah lagi secara makroskopis. Kondisi ini ditandai panah bolak-balik, misalnya N2(g) + 3H2(g) <=> 2NH3(g). Penting dipahami: 'tetap' bukan berarti 'berhenti' dan bukan berarti konsentrasi reaktan = konsentrasi produk — melainkan rasionya yang konstan.\n\nUntuk reaksi umum aA + bB <=> cC + dD, tetapan kesetimbangan berdasarkan konsentrasi didefinisikan Kc = ([C]^c·[D]^d) / ([A]^a·[B]^b). Produk selalu di pembilang, reaktan di penyebut, dan koefisien menjadi PANGKAT. Aturan penting: zat berfase padat murni (s) dan cairan murni (l) TIDAK dimasukkan karena 'konsentrasi'/aktivitasnya dianggap tetap (= 1). Jadi untuk CaCO3(s) <=> CaO(s) + CO2(g), Kc = [CO2] saja. Nilai Kc memberi tahu posisi kesetimbangan: Kc >> 1 berarti condong ke produk (reaksi berlangsung hampir sempurna); Kc << 1 berarti condong ke reaktan (reaksi sedikit sekali). Kc hanya berubah jika SUHU berubah — bukan oleh konsentrasi, tekanan, atau katalis.\n\nUntuk reaksi yang melibatkan gas, lebih praktis memakai tekanan parsial: Kp = (P_C^c·P_D^d) / (P_A^a·P_B^b). Hubungan Kp dan Kc adalah Kp = Kc·(R·T)^Δn, dengan Δn = (jumlah mol gas produk) − (jumlah mol gas reaktan), R = 0,0821 L·atm/(mol·K), dan T dalam kelvin. Bila Δn = 0 (jumlah mol gas kedua sisi sama), maka Kp = Kc. Hanya zat berfase gas yang dihitung dalam Δn.\n\nSelain Kc, ada kuosien reaksi Q yang bentuknya sama persis dengan Kc tetapi memakai konsentrasi pada saat SEMBARANG (belum tentu setimbang). Membandingkan Q dengan Kc memberi tahu arah reaksi: jika Q < Kc, reaksi bergeser ke KANAN (membentuk produk) untuk mencapai setimbang; jika Q > Kc, bergeser ke KIRI; jika Q = Kc, sistem sudah setimbang. Ini alat prediksi yang sangat berguna.\n\nUntuk menghitung Kc dari data awal, kita memakai tabel ICE (Initial–Change–Equilibrium): baris Initial (mula-mula), Change (perubahan, mengikuti perbandingan koefisien dengan variabel x), dan Equilibrium (setimbang = mula-mula ± perubahan). Setelah nilai setimbang diperoleh (dalam mol), bagi dengan volume untuk mendapat konsentrasi, lalu masukkan ke rumus Kc. Kesalahan umum: (1) memasukkan padatan/cairan murni ke Kc; (2) memakai mol langsung tanpa membaginya dengan volume; (3) salah memasukkan koefisien sebagai pengali x pada tabel ICE; (4) lupa mengubah suhu ke kelvin saat memakai Kp = Kc(RT)^Δn; (5) menghitung Δn dengan memasukkan zat non-gas. Prinsip ini menopang proses industri seperti Haber-Bosch (amonia) dan kontak (asam sulfat).",
+    "rumus": [
+      "Kc (aA + bB <=> cC + dD) = ([C]^c·[D]^d) / ([A]^a·[B]^b)",
+      "Kp = (P_C^c·P_D^d) / (P_A^a·P_B^b)",
+      "Hubungan: Kp = Kc·(R·T)^Δn",
+      "Δn = mol gas produk − mol gas reaktan (hanya gas yang dihitung)",
+      "Kuosien reaksi Q: bentuk sama Kc tapi konsentrasi sembarang",
+      "Q < Kc -> geser ke kanan ; Q > Kc -> geser ke kiri ; Q = Kc -> setimbang",
+      "R = 0,0821 L·atm/(mol·K) ; T (K) = t(°C) + 273",
+      "Zat padat (s) dan cair murni (l) TIDAK dimasukkan ke Kc/Kp",
+      "Tabel ICE: setimbang = mula-mula ± (koefisien × x)",
+      "Kc balik = 1 / Kc maju ; Kc dikali n -> (Kc)^n"
+    ],
+    "contoh": "Contoh 1 (dasar — Kc dari konsentrasi setimbang)\nSoal: Pada 2SO2(g) + O2(g) <=> 2SO3(g), saat setimbang dalam wadah 1 L: [SO2]=0,20 M, [O2]=0,10 M, [SO3]=0,40 M. Hitung Kc.\n\nDiketahui: konsentrasi setimbang di atas.\nDitanya: Kc.\nJawab:\nKc = [SO3]^2 / ([SO2]^2·[O2]) = (0,40)^2 / ((0,20)^2 × 0,10) = 0,16 / (0,040 × 0,10) = 0,16 / 0,0040 = 40.\nJadi Kc = 40 (>> 1, condong ke produk SO3).\n\nContoh 2 (menengah — tabel ICE)\nSoal: Dalam wadah 2,0 L dimasukkan 1,0 mol N2 dan 3,0 mol H2, terjadi N2 + 3H2 <=> 2NH3. Saat setimbang terbentuk 0,60 mol NH3. Tentukan Kc.\n\nDiketahui: V = 2,0 L; awal N2 = 1,0, H2 = 3,0, NH3 = 0; setimbang NH3 = 0,60 mol.\nDitanya: Kc.\nJawab:\nLangkah 1 — Tabel ICE (mol): NH3 terbentuk 0,60 -> x (untuk N2) = 0,60/2 = 0,30; H2 berubah = 3×0,30 = 0,90.\n            N2      3H2     2NH3\nMula:     1,0     3,0     0\nUbah:    −0,30   −0,90   +0,60\nSetim:   0,70    2,10    0,60\nLangkah 2 — Konsentrasi (÷2,0 L): [N2]=0,35; [H2]=1,05; [NH3]=0,30.\nLangkah 3 — Kc = [NH3]^2/([N2][H2]^3) = (0,30)^2 / (0,35 × (1,05)^3) = 0,090 / (0,35 × 1,158) = 0,090 / 0,4052 ≈ 0,22.\nJadi Kc ≈ 0,22.\n\nContoh 3 (lanjut — hubungan Kp dan Kc)\nSoal: Reaksi PCl5(g) <=> PCl3(g) + Cl2(g) memiliki Kc = 0,040 pada 250 °C. Tentukan Kp. (R = 0,0821)\n\nDiketahui: Kc = 0,040; T = 250 + 273 = 523 K.\nDitanya: Kp.\nJawab:\nLangkah 1 — Δn = mol gas produk − reaktan = (1 + 1) − 1 = +1.\nLangkah 2 — Kp = Kc·(R·T)^Δn = 0,040 × (0,0821 × 523)^1.\nLangkah 3 — R·T = 0,0821 × 523 = 42,94.\nLangkah 4 — Kp = 0,040 × 42,94 = 1,72.\nJadi Kp ≈ 1,72 (berbeda dari Kc karena Δn ≠ 0).",
+    "latihan": [
+      "Pada reaksi 2SO2(g) + O2(g) <=> 2SO3(g), saat setimbang dalam wadah 1 L terdapat [SO2] = 0,20 M, [O2] = 0,10 M, dan [SO3] = 0,40 M. Hitung Kc.",
+      "Untuk reaksi H2(g) + I2(g) <=> 2HI(g), diketahui Kc = 50 pada suhu tertentu. Tanpa menghitung numerik penuh, jelaskan apakah kesetimbangan condong ke reaktan atau produk, dan tentukan hubungan Kp dengan Kc untuk reaksi ini.",
+      "Diketahui reaksi PCl5(g) <=> PCl3(g) + Cl2(g) memiliki Kc = 0,040 pada 250 °C. Tentukan Kp reaksi tersebut (R = 0,0821 L·atm/(mol·K)).",
+      "Dalam wadah 1 L dimasukkan 2,0 mol HI, lalu 2HI(g) <=> H2(g) + I2(g). Saat setimbang tersisa 1,6 mol HI. Susun tabel ICE dan hitung Kc.",
+      "Suatu campuran berisi [N2]=0,50 M, [H2]=0,50 M, [NH3]=0,10 M pada reaksi N2 + 3H2 <=> 2NH3 dengan Kc = 0,50. Hitung Q dan tentukan ke arah mana reaksi bergeser.",
+      "Reaksi 2NO2(g) <=> N2O4(g) memiliki Kp = 6,0 pada suhu tertentu. Tentukan Kc reaksi tersebut jika T = 298 K (R = 0,0821)."
+    ],
+    "sumber": [
+      {"label": "OpenStax Chemistry 2e — Fundamental Equilibrium Concepts", "url": "https://openstax.org/details/books/chemistry-2e"},
+      {"label": "MIT OCW 5.111 — Principles of Chemical Science", "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"},
+      {"label": "Khan Academy — Chemical Equilibrium", "url": "https://www.khanacademy.org/science/chemistry"}
+    ]
+  },
+  {
+    "id": "kimia-2-3.2",
+    "subject": "Kimia 2",
+    "semester": 2,
+    "bab": 3,
+    "babTitle": "Kesetimbangan Kimia",
+    "code": "3.2",
+    "title": "Asas Le Chatelier & Pergeseran Kesetimbangan",
+    "ringkasan": "Asas Le Chatelier adalah kunci untuk memprediksi bagaimana kesetimbangan bereaksi terhadap gangguan. Bunyinya: bila sistem yang sedang setimbang diberi gangguan (perubahan konsentrasi, tekanan/volume, atau suhu), sistem akan BERGESER ke arah yang MELAWAN/mengurangi gangguan tersebut hingga tercapai kesetimbangan baru. Bayangkan sistem seperti timbangan yang selalu ingin kembali seimbang: kalau kita 'menambah beban' di satu sisi, sistem menggeser ke sisi lain. Prinsip ini dipakai industri untuk memaksimalkan hasil produk dengan mengatur kondisi reaksi.\n\nPengaruh konsentrasi: menambah reaktan (atau mengurangi produk) menggeser kesetimbangan ke KANAN (ke arah produk); menambah produk (atau mengurangi reaktan) menggeser ke KIRI. Logikanya: sistem 'membuang kelebihan' zat yang ditambahkan dengan mengonsumsinya. Perlu dicatat: mengubah konsentrasi TIDAK mengubah nilai K — hanya menggeser posisi agar Q kembali sama dengan K. Menambah zat padat murni tidak menggeser kesetimbangan karena tidak masuk ekspresi K.\n\nPengaruh tekanan/volume (hanya berlaku untuk GAS): menaikkan tekanan dengan memperkecil volume menggeser kesetimbangan ke sisi dengan JUMLAH MOL GAS LEBIH SEDIKIT (untuk mengurangi tekanan); menurunkan tekanan (memperbesar volume) menggeser ke sisi mol gas lebih BANYAK. Bila jumlah mol gas kedua sisi sama (Δn = 0), perubahan tekanan/volume TIDAK menggeser kesetimbangan. Perhatikan juga: menambah gas inert pada volume tetap tidak menggeser kesetimbangan (tekanan parsial masing-masing gas tak berubah), berbeda dari mengubah volume.\n\nPengaruh suhu: inilah SATU-SATUNYA faktor yang benar-benar MENGUBAH nilai K. Perlakukan kalor sebagai 'zat': untuk reaksi eksoterm (ΔH < 0, kalor sebagai 'produk'), menaikkan suhu = menambah kalor = menggeser ke KIRI, dan K MENGECIL; sebaliknya menurunkan suhu menggeser ke kanan (K membesar). Untuk reaksi endoterm (ΔH > 0, kalor sebagai 'reaktan'), menaikkan suhu menggeser ke KANAN dan K MEMBESAR. Katalis TIDAK menggeser kesetimbangan sama sekali — ia mempercepat laju maju dan balik dengan besaran sama, sehingga kesetimbangan tercapai lebih cepat tetapi posisinya dan K tetap.\n\nContoh klasik penerapannya adalah proses Haber-Bosch untuk sintesis amonia: N2(g) + 3H2(g) <=> 2NH3(g), ΔH = −92 kJ (eksoterm), dengan 4 mol gas di kiri dan 2 mol di kanan. Untuk memaksimalkan NH3: gunakan TEKANAN TINGGI (geser ke sisi mol gas lebih sedikit = kanan) dan SUHU RENDAH (eksoterm, geser ke kanan). Namun suhu terlalu rendah membuat reaksi lambat, maka dipilih suhu SEDANG (~400–500 °C) sebagai kompromi kinetika-kesetimbangan, ditambah katalis besi untuk mempercepat. Kesalahan umum: (1) menerapkan aturan tekanan pada zat non-gas; (2) mengira katalis menggeser kesetimbangan atau mengubah K; (3) tertukar arah eksoterm/endoterm terhadap suhu; (4) mengira perubahan konsentrasi mengubah nilai K. Prinsip ini juga relevan di tambang untuk mengatur kondisi reaksi ekstraksi.",
+    "rumus": [
+      "Asas Le Chatelier: gangguan -> sistem bergeser MELAWAN gangguan",
+      "Tambah reaktan / kurangi produk -> geser ke KANAN (produk)",
+      "Tambah produk / kurangi reaktan -> geser ke KIRI (reaktan)",
+      "Tekanan NAIK (volume turun) -> geser ke sisi jumlah mol gas lebih SEDIKIT",
+      "Tekanan TURUN (volume naik) -> geser ke sisi jumlah mol gas lebih BANYAK",
+      "Δn gas = 0 -> tekanan/volume tidak menggeser kesetimbangan",
+      "Gas inert pada volume tetap -> tidak menggeser kesetimbangan",
+      "Suhu NAIK, reaksi eksoterm (ΔH<0) -> geser ke KIRI, K turun",
+      "Suhu NAIK, reaksi endoterm (ΔH>0) -> geser ke KANAN, K naik",
+      "Katalis: mempercepat tercapainya setimbang, TIDAK menggeser (K tetap)"
+    ],
+    "contoh": "Contoh 1 (dasar — sintesis amonia)\nSoal: N2(g) + 3H2(g) <=> 2NH3(g), ΔH = −92 kJ (eksoterm). Tentukan arah pergeseran & pengaruh pada hasil NH3 bila: (a) tekanan dinaikkan, (b) suhu dinaikkan, (c) ditambah katalis.\n\nDiketahui: kiri = 4 mol gas, kanan = 2 mol gas; eksoterm.\nDitanya: arah geser & hasil NH3 untuk (a),(b),(c).\nJawab:\n(a) Tekanan naik -> geser ke sisi mol gas lebih sedikit -> KANAN (2<4). Hasil NH3 BERTAMBAH.\n(b) Suhu naik pada eksoterm -> geser ke KIRI. Hasil NH3 BERKURANG, K mengecil.\n(c) Katalis -> TIDAK menggeser. Hasil NH3 saat setimbang tetap, hanya lebih cepat tercapai.\nKesimpulan Haber: pakai tekanan tinggi + suhu sedang (kompromi laju) + katalis besi.\n\nContoh 2 (menengah — banyak gangguan)\nSoal: 2SO2(g) + O2(g) <=> 2SO3(g), ΔH = −198 kJ. Tentukan arah pergeseran bila (a) volume diperbesar, (b) suhu diturunkan, (c) gas O2 ditambahkan.\n\nDiketahui: kiri = 3 mol gas, kanan = 2 mol gas; eksoterm.\nDitanya: arah geser (a),(b),(c).\nJawab:\n(a) Volume diperbesar (tekanan turun) -> geser ke sisi mol gas lebih BANYAK -> KIRI (3>2). Hasil SO3 berkurang.\n(b) Suhu diturunkan pada eksoterm -> geser ke KANAN. Hasil SO3 bertambah, K membesar.\n(c) O2 ditambah (reaktan) -> geser ke KANAN. Hasil SO3 bertambah.\n\nContoh 3 (lanjut — kesetimbangan dengan padatan & Δn=0)\nSoal: (i) Untuk CaCO3(s) <=> CaO(s) + CO2(g), ΔH > 0 (endoterm), bagaimana pengaruh menaikkan suhu dan memperbesar tekanan? (ii) Untuk H2(g) + I2(g) <=> 2HI(g), mengapa perubahan tekanan tidak menggeser kesetimbangan?\n\nJawab:\n(i) CaCO3: menaikkan suhu (endoterm) -> geser ke KANAN, lebih banyak CO2 terbentuk, K naik. Memperbesar tekanan (memperkecil volume) -> geser ke sisi mol gas lebih sedikit; kiri punya 0 mol gas, kanan 1 mol gas -> geser ke KIRI (CO2 berkurang). Padatan CaCO3 dan CaO tidak dihitung dalam Δn gas.\n(ii) HI: kiri = 1 + 1 = 2 mol gas, kanan = 2 mol gas, jadi Δn = 0. Karena jumlah mol gas kedua sisi sama, perubahan tekanan/volume tidak mengubah Q relatif terhadap K -> tidak ada pergeseran. Yang masih bisa menggesernya: perubahan konsentrasi H2/I2/HI, atau perubahan suhu.",
+    "latihan": [
+      "Untuk kesetimbangan 2SO2(g) + O2(g) <=> 2SO3(g) ΔH = −198 kJ, tentukan arah pergeseran bila (a) volume diperbesar, (b) suhu diturunkan, (c) gas O2 ditambahkan.",
+      "Pada reaksi CaCO3(s) <=> CaO(s) + CO2(g) ΔH > 0 (endoterm), jelaskan pengaruh menaikkan suhu dan pengaruh memperbesar tekanan terhadap posisi kesetimbangan.",
+      "Kesetimbangan H2(g) + I2(g) <=> 2HI(g) memiliki jumlah mol gas sama di kedua sisi. Jelaskan mengapa perubahan tekanan tidak menggeser kesetimbangan ini, dan sebutkan gangguan apa yang tetap bisa menggesernya.",
+      "Pada N2O4(g) <=> 2NO2(g) ΔH > 0 (endoterm, tak berwarna -> cokelat), jelaskan perubahan warna yang terjadi bila campuran dipanaskan dan bila tekanan dinaikkan.",
+      "Jelaskan mengapa menambahkan gas argon (inert) ke wadah bervolume tetap yang berisi kesetimbangan gas tidak menggeser posisi kesetimbangan.",
+      "Untuk industri sintesis SO3 (kontak, eksoterm), sebutkan tiga kondisi operasi (suhu, tekanan, katalis) yang dipilih dan jelaskan alasan kesetimbangan/kinetika di baliknya."
+    ],
+    "sumber": [
+      {"label": "OpenStax Chemistry 2e — Shifting Equilibria: Le Chatelier's Principle", "url": "https://openstax.org/details/books/chemistry-2e"},
+      {"label": "MIT OCW 5.111 — Principles of Chemical Science", "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"},
+      {"label": "Khan Academy — Le Chatelier's Principle", "url": "https://www.khanacademy.org/science/chemistry"}
+    ]
+  },
+  {
+    "id": "kimia-2-4.1",
+    "subject": "Kimia 2",
+    "semester": 2,
+    "bab": 4,
+    "babTitle": "Asam-Basa",
+    "code": "4.1",
+    "title": "Teori Asam-Basa, pH & pOH",
+    "ringkasan": "Konsep asam-basa berkembang lewat tiga teori yang saling melengkapi. (1) Arrhenius: asam adalah zat yang melepas ion H+ dalam air (mis. HCl -> H+ + Cl-), basa melepas OH- (mis. NaOH -> Na+ + OH-). Teori ini paling sederhana tetapi terbatas pada larutan air. (2) Bronsted-Lowry: asam adalah DONOR proton (H+), basa adalah AKSEPTOR proton. Teori ini memunculkan konsep pasangan asam-basa konjugasi: ketika asam melepas H+ ia menjadi basa konjugasinya (HCl -> Cl-), dan ketika basa menerima H+ ia menjadi asam konjugasinya (NH3 + H+ -> NH4+). Air bisa berperan sebagai asam maupun basa (amfoter). (3) Lewis: asam adalah AKSEPTOR pasangan elektron, basa adalah DONOR pasangan elektron — teori paling luas, mencakup reaksi tanpa H+ sekalipun (mis. BF3 sebagai asam Lewis). Untuk perhitungan pH sehari-hari, kita paling sering memakai kerangka Arrhenius/Bronsted.\n\nAir sendiri sedikit mengalami autoionisasi (swaionisasi): 2H2O <=> H3O+ + OH-, sering disederhanakan H2O <=> H+ + OH-. Tetapan kesetimbangannya adalah tetapan kesetimbangan air: Kw = [H+]·[OH-] = 1,0×10^-14 pada 25 °C. Dari sini, dalam air murni [H+] = [OH-] = √(1,0×10^-14) = 1,0×10^-7 M, itulah kondisi netral. Larutan asam memiliki [H+] > 10^-7 (dan [OH-] < 10^-7); larutan basa sebaliknya. Kw naik seiring suhu (autoionisasi endoterm), maka netral pada suhu tinggi punya pH < 7 — tetapi untuk soal standar kita pakai 25 °C.\n\nKarena nilai [H+] rentangnya sangat lebar (dari 1 sampai 10^-14 M), digunakan skala logaritma agar praktis: pH = −log[H+] dan pOH = −log[OH-]. Karena Kw = [H+][OH-] = 1,0×10^-14, dengan mengambil −log kedua ruas diperoleh pH + pOH = 14 (pada 25 °C). Jadi larutan netral pH = 7; asam pH < 7; basa pH > 7. Sebaliknya, [H+] = 10^(−pH) dan [OH-] = 10^(−pOH). Ingat: skala logaritma berarti tiap turun 1 satuan pH, [H+] naik 10 kali; pH 3 seratus kali lebih asam daripada pH 5.\n\nUntuk asam KUAT dan basa KUAT yang terionisasi sempurna, perhitungannya langsung. Asam kuat valensi 1 (HCl, HNO3): [H+] = M asam. Basa kuat valensi 1 (NaOH, KOH): [OH-] = M basa. Untuk valensi 2 (H2SO4, Ca(OH)2), kalikan 2: [H+] = 2 × M asam atau [OH-] = 2 × M basa (dengan asumsi ionisasi sempurna). Untuk asam/basa lemah, ionisasi hanya sebagian dan dibahas pada topik Ka/Kb.\n\nKesalahan umum: (1) lupa mengubah pH ke pOH atau sebaliknya (pH + pOH = 14); (2) lupa faktor valensi pada asam/basa kuat divalen; (3) memperlakukan asam lemah seperti asam kuat (langsung [H+] = M) — padahal lemah harus pakai Ka; (4) salah log, mis. −log(4,0×10^-2) yang harus dihitung 2 − log 4; (5) mengira pH selalu antara 0–14 (larutan sangat pekat bisa di luar rentang itu). Penguasaan pH penting di banyak bidang, termasuk mengontrol keasaman air asam tambang (acid mine drainage) agar aman bagi lingkungan.",
+    "rumus": [
+      "Autoionisasi air: Kw = [H+]·[OH-] = 1,0×10^-14 (25 °C)",
+      "pH = −log[H+]",
+      "pOH = −log[OH-]",
+      "pH + pOH = 14 (pada 25 °C)",
+      "[H+] = 10^(−pH) ; [OH-] = 10^(−pOH)",
+      "Asam kuat valensi 1: [H+] = M asam (HCl, HNO3)",
+      "Basa kuat valensi 1: [OH-] = M basa (NaOH, KOH)",
+      "Asam kuat valensi 2: [H+] = 2 × M (mis. H2SO4)",
+      "Basa kuat valensi 2: [OH-] = 2 × M (mis. Ca(OH)2)",
+      "Pasangan konjugasi: asam - H+ -> basa konjugasi ; basa + H+ -> asam konjugasi"
+    ],
+    "contoh": "Contoh 1 (dasar — asam kuat)\nSoal: Tentukan pH larutan HCl 0,010 M (asam kuat, valensi 1).\n\nDiketahui: [HCl] = 0,010 M; terionisasi sempurna.\nDitanya: pH.\nJawab:\nLangkah 1 — HCl -> H+ + Cl-, maka [H+] = 0,010 M = 1,0×10^-2 M.\nLangkah 2 — pH = −log(1,0×10^-2) = 2.\nJadi pH = 2.\n\nContoh 2 (menengah — basa kuat dari massa)\nSoal: 0,80 g NaOH (Mr = 40) dilarutkan dalam air hingga 500 mL. Tentukan pH (NaOH basa kuat valensi 1).\n\nDiketahui: massa = 0,80 g; Mr = 40; V = 0,500 L; Kw = 1,0×10^-14.\nDitanya: pH.\nJawab:\nLangkah 1 — mol NaOH = 0,80 / 40 = 0,020 mol.\nLangkah 2 — M = 0,020 / 0,500 = 0,040 M.\nLangkah 3 — NaOH -> Na+ + OH-, [OH-] = 0,040 = 4,0×10^-2 M.\nLangkah 4 — pOH = −log(4,0×10^-2) = 2 − log 4 = 2 − 0,602 = 1,40.\nLangkah 5 — pH = 14 − pOH = 14 − 1,40 = 12,60.\nJadi pH ≈ 12,60 (basa kuat).\n\nContoh 3 (lanjut — basa kuat divalen)\nSoal: Larutan Ca(OH)2 (basa kuat valensi 2) 0,0050 M. Tentukan [OH-], pOH, dan pH.\n\nDiketahui: [Ca(OH)2] = 0,0050 M = 5,0×10^-3 M; valensi 2.\nDitanya: [OH-], pOH, pH.\nJawab:\nLangkah 1 — Ca(OH)2 -> Ca2+ + 2OH-, tiap 1 mol menghasilkan 2 mol OH-.\n[OH-] = 2 × 5,0×10^-3 = 1,0×10^-2 M.\nLangkah 2 — pOH = −log(1,0×10^-2) = 2.\nLangkah 3 — pH = 14 − 2 = 12.\nJadi [OH-] = 1,0×10^-2 M, pOH = 2, pH = 12.",
+    "latihan": [
+      "Tentukan pH larutan HCl 0,010 M (asam kuat, terionisasi sempurna).",
+      "Sebanyak 0,365 g HCl (Mr = 36,5) dilarutkan dalam air hingga 250 mL. Tentukan [H+], pH, dan pOH larutan.",
+      "Larutan Ca(OH)2 (basa kuat valensi 2) memiliki konsentrasi 0,0050 M. Tentukan [OH-], pOH, dan pH larutan tersebut.",
+      "Tentukan pH larutan H2SO4 0,0050 M (anggap terionisasi sempurna menjadi 2 H+ per molekul).",
+      "Suatu larutan memiliki pH = 3,0. Tentukan [H+], [OH-], dan pOH larutan tersebut (25 °C).",
+      "Untuk reaksi NH3 + H2O <=> NH4+ + OH-, tentukan pasangan asam-basa konjugasi menurut teori Bronsted-Lowry dan jelaskan peran air di sini."
+    ],
+    "sumber": [
+      {"label": "OpenStax Chemistry 2e — Acid-Base Equilibria", "url": "https://openstax.org/details/books/chemistry-2e"},
+      {"label": "MIT OCW 5.111 — Principles of Chemical Science", "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"},
+      {"label": "Khan Academy — Acids and Bases (pH, pOH)", "url": "https://www.khanacademy.org/science/chemistry"}
+    ]
+  },
+  {
+    "id": "kimia-2-4.2",
+    "subject": "Kimia 2",
+    "semester": 2,
+    "bab": 4,
+    "babTitle": "Asam-Basa",
+    "code": "4.2",
+    "title": "Ka/Kb Asam-Basa Lemah",
+    "ringkasan": "Berbeda dari asam/basa kuat yang terionisasi 100%, asam lemah dan basa lemah hanya terionisasi SEBAGIAN dan mencapai kesetimbangan ionisasi dengan molekul yang tidak terionisasi. Contoh asam lemah: asam asetat (CH3COOH), asam format (HCOOH), asam karbonat (H2CO3); contoh basa lemah: amonia (NH3), banyak amina. Karena hanya sebagian yang menghasilkan H+ atau OH-, larutan asam/basa lemah memiliki pH yang tidak seekstrem asam/basa kuat pada konsentrasi sama.\n\nKekuatan asam lemah dinyatakan dengan tetapan ionisasi asam (Ka). Untuk HA <=> H+ + A-, maka Ka = ([H+]·[A-]) / [HA]. Semakin BESAR Ka, semakin banyak yang terionisasi, semakin KUAT asamnya. Analog untuk basa lemah B + H2O <=> BH+ + OH-, tetapan ionisasi basa Kb = ([BH+]·[OH-]) / [B]. Nilai Ka dan Kb adalah tetapan kesetimbangan, jadi hanya bergantung suhu, bukan konsentrasi.\n\nUntuk menghitung [H+] asam lemah dengan konsentrasi awal M, kita bisa memakai pendekatan praktis [H+] = √(Ka·M). Pendekatan ini berasal dari tabel ICE: HA mula-mula M, terionisasi x, sehingga [H+] = [A-] = x dan [HA] = M − x; maka Ka = x^2/(M − x). Bila x kecil dibanding M (yaitu ionisasi sedikit), M − x ≈ M, sehingga x = √(Ka·M). Syarat pendekatan ini valid: umumnya M/Ka > 100 (atau derajat ionisasi < ~5%). Jika tidak memenuhi, kita harus memakai rumus kuadrat lengkap. Analog untuk basa lemah: [OH-] = √(Kb·M), lalu pOH dan pH dihitung seperti biasa.\n\nDerajat ionisasi (α) menyatakan fraksi zat yang terionisasi: α = (jumlah terionisasi)/(jumlah mula-mula). Untuk asam lemah, α = √(Ka/M), dan hubungannya dengan konsentrasi ion: [H+] = α·M. Perhatikan konsekuensi menarik: semakin ENCER larutan (M kecil), α justru semakin BESAR (hukum pengenceran Ostwald) — asam lemah terionisasi lebih tuntas saat encer, walaupun [H+] absolutnya tetap turun. Hubungan penting lain adalah pasangan konjugasi: Ka·Kb = Kw untuk pasangan asam-basa konjugasi (mis. Ka CH3COOH × Kb CH3COO- = 1,0×10^-14). Ini memungkinkan menghitung Kb basa konjugasi dari Ka asamnya.\n\nUntuk memudahkan, sering digunakan pKa = −log Ka dan pKb = −log Kb; asam makin kuat bila pKa makin kecil. Kesalahan umum: (1) memperlakukan asam lemah seperti asam kuat ([H+] = M) sehingga pH salah; (2) memakai pendekatan √(Ka·M) padahal syarat M/Ka > 100 tidak terpenuhi; (3) tertukar Ka dengan Kb; (4) lupa bahwa untuk basa lemah kita dapat [OH-] dulu, bukan [H+]. Konsep Ka/Kb ini menjadi fondasi untuk memahami larutan penyangga dan hidrolisis garam pada topik berikutnya.",
+    "rumus": [
+      "Asam lemah (HA <=> H+ + A-): Ka = ([H+]·[A-]) / [HA]",
+      "Basa lemah (B + H2O <=> BH+ + OH-): Kb = ([BH+]·[OH-]) / [B]",
+      "Pendekatan asam lemah: [H+] = √(Ka · M) (syarat M/Ka > 100)",
+      "Pendekatan basa lemah: [OH-] = √(Kb · M)",
+      "Derajat ionisasi asam lemah: α = √(Ka / M)",
+      "Hubungan: [H+] = α · M ; α = [H+]/M",
+      "Hukum pengenceran Ostwald: Ka = α^2·M/(1−α) ≈ α^2·M (α kecil)",
+      "Hubungan konjugasi: Ka · Kb = Kw = 1,0×10^-14",
+      "pKa = −log Ka ; pKb = −log Kb ; pKa + pKb = 14"
+    ],
+    "contoh": "Contoh 1 (dasar — pH asam lemah & α)\nSoal: Hitung pH larutan CH3COOH 0,10 M (Ka = 1,8×10^-5) dan derajat ionisasinya.\n\nDiketahui: M = 0,10 M; Ka = 1,8×10^-5; monoprotik.\nDitanya: pH dan α.\nJawab:\nLangkah 1 — Cek pendekatan: M/Ka = 0,10 / 1,8×10^-5 ≈ 5.556 > 100, pendekatan boleh.\nLangkah 2 — [H+] = √(Ka·M) = √(1,8×10^-5 × 0,10) = √(1,8×10^-6) = 1,342×10^-3 M.\nLangkah 3 — pH = −log(1,342×10^-3) = 3 − log 1,342 = 3 − 0,128 = 2,87.\nLangkah 4 — α = [H+]/M = 1,342×10^-3 / 0,10 = 0,0134 ≈ 1,34%.\nJadi pH ≈ 2,87 dengan α ≈ 1,34%.\n\nContoh 2 (menengah — basa lemah)\nSoal: Larutan NH3 0,050 M (Kb = 1,8×10^-5). Tentukan [OH-], pOH, dan pH.\n\nDiketahui: M = 0,050 M; Kb = 1,8×10^-5.\nDitanya: [OH-], pOH, pH.\nJawab:\nLangkah 1 — M/Kb = 0,050 / 1,8×10^-5 ≈ 2.778 > 100, pendekatan boleh.\nLangkah 2 — [OH-] = √(Kb·M) = √(1,8×10^-5 × 0,050) = √(9,0×10^-7) = 9,49×10^-4 M.\nLangkah 3 — pOH = −log(9,49×10^-4) = 4 − log 9,49 = 4 − 0,977 = 3,02.\nLangkah 4 — pH = 14 − 3,02 = 10,98.\nJadi [OH-] ≈ 9,49×10^-4 M, pOH ≈ 3,02, pH ≈ 10,98.\n\nContoh 3 (lanjut — cari Ka dari α)\nSoal: Asam lemah HA 0,10 M memiliki derajat ionisasi 2,0%. Tentukan [H+], pH, dan nilai Ka.\n\nDiketahui: M = 0,10 M; α = 0,020.\nDitanya: [H+], pH, Ka.\nJawab:\nLangkah 1 — [H+] = α·M = 0,020 × 0,10 = 2,0×10^-3 M.\nLangkah 2 — pH = −log(2,0×10^-3) = 3 − log 2 = 3 − 0,301 = 2,70.\nLangkah 3 — Ka = α^2·M = (0,020)^2 × 0,10 = 4,0×10^-4 × 0,10 = 4,0×10^-5.\n(atau Ka = [H+]^2/(M−[H+]) ≈ (2,0×10^-3)^2 / 0,098 = 4,08×10^-5, konsisten)\nJadi [H+] = 2,0×10^-3 M, pH ≈ 2,70, Ka ≈ 4,0×10^-5.",
+    "latihan": [
+      "Hitung pH larutan asam format (HCOOH) 0,20 M bila Ka = 1,8×10^-4.",
+      "Larutan amonia (NH3) 0,050 M memiliki Kb = 1,8×10^-5. Tentukan [OH-], pOH, dan pH larutan.",
+      "Suatu asam lemah HA 0,10 M memiliki derajat ionisasi 2%. Tentukan [H+], pH, dan nilai Ka asam tersebut.",
+      "Diketahui Ka asam asetat = 1,8×10^-5. Tentukan Kb basa konjugasinya (ion asetat, CH3COO-) menggunakan hubungan Ka·Kb = Kw.",
+      "Sebuah asam lemah HX 0,20 M memiliki pH = 3,0. Tentukan [H+], derajat ionisasi α, dan nilai Ka asam tersebut.",
+      "Jelaskan menggunakan hukum pengenceran Ostwald mengapa derajat ionisasi asam lemah bertambah ketika larutan diencerkan, meski [H+] absolutnya menurun."
+    ],
+    "sumber": [
+      {"label": "OpenStax Chemistry 2e — Relative Strengths of Acids and Bases", "url": "https://openstax.org/details/books/chemistry-2e"},
+      {"label": "MIT OCW 5.111 — Principles of Chemical Science", "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"},
+      {"label": "Khan Academy — Weak Acids and Bases (Ka, Kb)", "url": "https://www.khanacademy.org/science/chemistry"}
+    ]
+  },
+  {
+    "id": "kimia-2-4.3",
+    "subject": "Kimia 2",
+    "semester": 2,
+    "bab": 4,
+    "babTitle": "Asam-Basa",
+    "code": "4.3",
+    "title": "Larutan Penyangga (Buffer) & Hidrolisis Garam",
+    "ringkasan": "Larutan penyangga (buffer) adalah larutan yang mampu MEMPERTAHANKAN pH relatif tetap meskipun ditambah sedikit asam kuat, sedikit basa kuat, atau diencerkan. Kemampuan ini muncul karena buffer mengandung dua komponen yang saling melengkapi: asam lemah dengan basa konjugasinya (mis. CH3COOH dengan CH3COONa), atau basa lemah dengan asam konjugasinya (mis. NH3 dengan NH4Cl). Ketika asam kuat (H+) masuk, komponen basa (CH3COO- atau NH3) menetralkannya; ketika basa kuat (OH-) masuk, komponen asam (CH3COOH atau NH4+) menetralkannya. Karena kedua komponen tersedia dalam jumlah cukup, pH nyaris tak berubah.\n\npH buffer dihitung dengan persamaan Henderson-Hasselbalch. Untuk buffer asam: pH = pKa + log([garam]/[asam]), atau dalam bentuk konsentrasi H+: [H+] = Ka·(mol asam/mol garam). Karena yang menentukan adalah RASIO mol asam terhadap garam (bukan jumlah absolutnya), rasio mol bisa dipakai langsung selama kedua komponen dalam volume larutan yang sama. Untuk buffer basa: pOH = pKb + log([garam]/[basa]), lalu pH = 14 − pOH. Buffer paling EFEKTIF (kapasitas terbesar) ketika [asam] ≈ [garam], yaitu saat pH ≈ pKa (log 1 = 0). Rentang buffer efektif biasanya pH = pKa ± 1. Contoh nyata: darah manusia dijaga pada pH ~7,4 oleh buffer H2CO3/HCO3-; buffer juga penting dalam proses industri dan pengendalian keasaman di tambang.\n\nHidrolisis garam adalah reaksi ion-ion dari garam dengan air yang memengaruhi pH larutan. Tidak semua garam netral! Aturannya bergantung pada 'asal' garam: (1) Garam dari asam KUAT + basa KUAT (mis. NaCl, KNO3): tidak terhidrolisis, larutan NETRAL (pH = 7). (2) Garam dari asam LEMAH + basa KUAT (mis. CH3COONa): anion lemah (CH3COO-) terhidrolisis menghasilkan OH-, larutan bersifat BASA (pH > 7), dengan [OH-] = √((Kw/Ka)·M). (3) Garam dari asam KUAT + basa LEMAH (mis. NH4Cl): kation lemah (NH4+) terhidrolisis menghasilkan H+, larutan bersifat ASAM (pH < 7), dengan [H+] = √((Kw/Kb)·M). (4) Garam dari asam LEMAH + basa LEMAH: sifatnya bergantung perbandingan Ka dan Kb (Ka > Kb -> asam; Kb > Ka -> basa; Ka = Kb -> netral).\n\nInti mengingat hidrolisis: ion yang berasal dari 'yang lemah'-lah yang terhidrolisis dan menentukan sifat larutan, sedangkan ion dari 'yang kuat' bersifat netral (tidak terhidrolisis). Rumus Kw/Ka atau Kw/Kb sebenarnya adalah tetapan hidrolisis (Kh = Kw/Ka untuk anion basa konjugasi, atau Kh = Kw/Kb untuk kation asam konjugasi), yang tak lain adalah Kb atau Ka dari ion konjugasi tersebut.\n\nKesalahan umum: (1) menganggap semua garam netral; (2) tertukar rumus √(Kw/Ka·M) dengan √(Kw/Kb·M); (3) pada buffer, memakai rumus asam lemah biasa √(Ka·M) padahal ada garam yang menggeser kesetimbangan; (4) lupa menghitung mol sebelum mencampur bila volume berbeda; (5) lupa mengubah pOH ke pH pada buffer basa. Memahami buffer dan hidrolisis membuat Davi bisa memprediksi dan mengendalikan pH larutan secara tepat.",
+    "rumus": [
+      "Buffer asam (bentuk H+): [H+] = Ka · (mol asam / mol garam)",
+      "Buffer asam (Henderson-Hasselbalch): pH = pKa + log([garam]/[asam])",
+      "Buffer basa (bentuk OH-): [OH-] = Kb · (mol basa / mol garam)",
+      "Buffer basa (Henderson-Hasselbalch): pOH = pKb + log([garam]/[basa]) ; pH = 14 − pOH",
+      "Buffer paling efektif saat [asam] ≈ [garam] -> pH ≈ pKa",
+      "Garam asam lemah + basa kuat (bersifat BASA): [OH-] = √((Kw/Ka)·M)",
+      "Garam asam kuat + basa lemah (bersifat ASAM): [H+] = √((Kw/Kb)·M)",
+      "Garam asam kuat + basa kuat: NETRAL (pH = 7)",
+      "Tetapan hidrolisis: Kh = Kw/Ka (anion) atau Kw/Kb (kation)",
+      "Kw = 1,0×10^-14 (25 °C)"
+    ],
+    "contoh": "Contoh 1 (dasar — buffer asam rasio 1:1)\nSoal: 100 mL CH3COOH 0,20 M dicampur 100 mL CH3COONa 0,20 M (Ka = 1,8×10^-5). Tentukan pH buffer.\n\nDiketahui: mol asam = mol garam; Ka = 1,8×10^-5.\nDitanya: pH.\nJawab:\nLangkah 1 — mol CH3COOH = 0,100 × 0,20 = 0,020 mol; mol CH3COONa = 0,100 × 0,20 = 0,020 mol.\nLangkah 2 — [H+] = Ka·(mol asam/mol garam) = 1,8×10^-5 × (0,020/0,020) = 1,8×10^-5 M.\nLangkah 3 — pH = −log(1,8×10^-5) = 5 − log 1,8 = 5 − 0,255 = 4,74.\nCek: pKa = 4,74; pH = pKa + log(1) = 4,74. Jadi pH ≈ 4,74.\n\nContoh 2 (menengah — buffer basa rasio ≠ 1)\nSoal: 0,10 mol NH3 dan 0,20 mol NH4Cl dilarutkan hingga 1 L (Kb NH3 = 1,8×10^-5). Tentukan pOH dan pH.\n\nDiketahui: mol basa NH3 = 0,10; mol garam NH4Cl = 0,20; Kb = 1,8×10^-5.\nDitanya: pOH, pH.\nJawab:\nLangkah 1 — [OH-] = Kb·(mol basa/mol garam) = 1,8×10^-5 × (0,10/0,20) = 1,8×10^-5 × 0,5 = 9,0×10^-6 M.\nLangkah 2 — pOH = −log(9,0×10^-6) = 6 − log 9 = 6 − 0,954 = 5,05.\nLangkah 3 — pH = 14 − 5,05 = 8,95.\nJadi pOH ≈ 5,05 dan pH ≈ 8,95 (sedikit basa).\n\nContoh 3 (lanjut — hidrolisis garam)\nSoal: Tentukan sifat dan pH larutan: (a) CH3COONa 0,10 M (Ka CH3COOH = 1,8×10^-5); (b) NH4Cl 0,10 M (Kb NH3 = 1,8×10^-5). Kw = 1,0×10^-14.\n\nJawab (a) — CH3COONa dari asam lemah + basa kuat -> BASA:\n[OH-] = √((Kw/Ka)·M) = √((1,0×10^-14 / 1,8×10^-5) × 0,10) = √(5,56×10^-10 × 0,10) = √(5,56×10^-11) = 7,45×10^-6 M.\npOH = −log(7,45×10^-6) = 6 − 0,872 = 5,13; pH = 14 − 5,13 = 8,87 (basa, pH > 7).\nJawab (b) — NH4Cl dari asam kuat + basa lemah -> ASAM:\n[H+] = √((Kw/Kb)·M) = √((1,0×10^-14 / 1,8×10^-5) × 0,10) = √(5,56×10^-11) = 7,45×10^-6 M.\npH = −log(7,45×10^-6) = 6 − 0,872 = 5,13 (asam, pH < 7).\nJadi CH3COONa pH ≈ 8,87 (basa) dan NH4Cl pH ≈ 5,13 (asam) — keduanya kebetulan simetris karena Ka = Kb.",
+    "latihan": [
+      "Sebanyak 0,10 mol NH3 dan 0,20 mol NH4Cl dilarutkan dalam air hingga 1 L. Jika Kb NH3 = 1,8×10^-5, tentukan pOH dan pH larutan penyangga.",
+      "Tentukan sifat (asam/basa/netral) dan hitung pH larutan CH3COONa 0,10 M jika Ka CH3COOH = 1,8×10^-5.",
+      "Larutan NH4Cl 0,10 M dibuat dari asam kuat dan basa lemah (Kb NH3 = 1,8×10^-5). Tentukan sifat larutan dan hitung pH-nya.",
+      "Sebanyak 50 mL CH3COOH 0,20 M dicampur dengan 50 mL NaOH 0,10 M (Ka = 1,8×10^-5). Tunjukkan bahwa campuran ini membentuk buffer dan hitung pH-nya.",
+      "Jelaskan mengapa larutan NaCl bersifat netral sedangkan larutan Na2CO3 bersifat basa, dari sudut pandang asal asam-basa pembentuk garamnya.",
+      "Suatu buffer dibuat agar pH = 5,0 menggunakan asam asetat (pKa = 4,74) dan natrium asetat. Tentukan rasio [garam]/[asam] yang diperlukan menggunakan persamaan Henderson-Hasselbalch."
+    ],
+    "sumber": [
+      {"label": "OpenStax Chemistry 2e — Buffers & Salt Hydrolysis", "url": "https://openstax.org/details/books/chemistry-2e"},
+      {"label": "MIT OCW 5.111 — Principles of Chemical Science", "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"},
+      {"label": "Khan Academy — Buffers, Titrations, and Solubility Equilibria", "url": "https://www.khanacademy.org/science/chemistry"}
+    ]
+  },
+  {
+    "id": "kimia-2-5.1",
+    "subject": "Kimia 2",
+    "semester": 2,
+    "bab": 5,
+    "babTitle": "Kesetimbangan Kelarutan",
+    "code": "5.1",
+    "title": "Hasil Kali Kelarutan (Ksp) & Pengaruh Ion Senama",
+    "ringkasan": "Banyak garam yang kita anggap 'tidak larut' sebenarnya larut sedikit sekali. Untuk garam yang sukar larut, di dalam larutan jenuh terjadi kesetimbangan dinamis antara padatan dan ion-ionnya yang terlarut. Misalnya AgCl(s) <=> Ag+(aq) + Cl-(aq): laju padatan melarut sama dengan laju ion mengendap kembali. Tetapan kesetimbangan untuk proses pelarutan ini disebut hasil kali kelarutan (Ksp): Ksp = [Ag+]·[Cl-]. Karena AgCl berupa padatan murni (aktivitas = 1), ia TIDAK masuk ke ekspresi Ksp — hanya konsentrasi ion terlarut yang dihitung. Nilai Ksp bergantung pada suhu, mirip tetapan kesetimbangan lain.\n\nKelarutan (s) adalah jumlah mol garam yang dapat larut per liter larutan jenuh (satuan mol/L). Ada hubungan langsung antara s dan Ksp, dan bentuknya BERGANTUNG pada rumus garam serta jumlah ion yang dihasilkan. Kuncinya: setiap 1 mol garam yang larut menghasilkan ion sesuai koefisien, dan koefisien itu menjadi (a) faktor pengali konsentrasi ion dan (b) pangkat dalam Ksp. Untuk garam tipe AB (mis. AgCl, BaSO4): larut menjadi 1 kation + 1 anion, [A+] = [B-] = s, maka Ksp = s·s = s^2, sehingga s = √Ksp. Untuk tipe AB2 atau A2B (mis. Mg(OH)2, Ag2CrO4): satu menghasilkan ion 's' dan yang lain '2s', maka Ksp = s·(2s)^2 = 4s^3, sehingga s = akar pangkat 3 dari (Ksp/4). Untuk tipe AB3 (mis. Fe(OH)3): Ksp = s·(3s)^3 = 27s^4. Menyusun ekspresi ini dengan benar adalah keterampilan inti bab ini.\n\nSelain menghitung s dari Ksp (atau sebaliknya), Ksp dipakai untuk MEMPREDIKSI PENGENDAPAN dengan membandingkan kuosien ion Qsp (bentuk sama Ksp tapi konsentrasi sembarang) terhadap Ksp: jika Qsp < Ksp larutan belum jenuh (tidak ada endapan); jika Qsp = Ksp tepat jenuh; jika Qsp > Ksp larutan lewat jenuh sehingga TERBENTUK ENDAPAN. Ini dasar untuk mengendapkan ion logam berat dari air limbah tambang secara terkontrol.\n\nPengaruh ion senama (common ion effect): kelarutan suatu garam BERKURANG bila dalam larutan sudah ada ion yang SAMA dengan salah satu ion garam tersebut. Sesuai asas Le Chatelier, penambahan ion senama menggeser kesetimbangan pelarutan ke arah PADATAN (ke kiri), sehingga lebih sedikit garam yang larut. Contohnya, AgCl jauh lebih sukar larut dalam larutan NaCl daripada dalam air murni, karena ion Cl- dari NaCl menekan kelarutan AgCl. Dalam perhitungan, konsentrasi ion senama dari sumber luar biasanya jauh lebih besar sehingga mendominasi, dan kelarutan baru dihitung dengan memasukkan konsentrasi ion senama itu ke ekspresi Ksp.\n\nKesalahan umum: (1) memasukkan padatan ke ekspresi Ksp; (2) lupa faktor koefisien — mis. menulis Ksp Mg(OH)2 = s^2 padahal seharusnya 4s^3; (3) lupa memangkatkan konsentrasi ion sesuai koefisien; (4) pada ion senama, tetap memakai '2s' untuk ion yang sudah didominasi sumber luar; (5) tertukar antara kelarutan (mol/L) dan Ksp (tak bersatuan sederhana). Ksp berguna memprediksi kapan logam mengendap — misalnya pengendapan hidroksida logam berat pada pengolahan air asam tambang.",
+    "rumus": [
+      "AgCl(s) <=> Ag+ + Cl- : Ksp = [Ag+]·[Cl-]",
+      "Garam AB: Ksp = s^2 -> s = √Ksp",
+      "Garam AB2 / A2B: Ksp = 4s^3 -> s = akar pangkat 3 dari (Ksp/4)",
+      "Garam AB3 / A3B: Ksp = 27s^4",
+      "Umum AxBy -> xA + yB: Ksp = (x·s)^x · (y·s)^y",
+      "Kelarutan s satuannya mol/L (dalam larutan jenuh)",
+      "Prediksi endapan: Qsp < Ksp (larut), Qsp = Ksp (jenuh), Qsp > Ksp (mengendap)",
+      "Pengaruh ion senama: kelarutan TURUN (kesetimbangan bergeser ke padatan)",
+      "Ksp bergantung suhu"
+    ],
+    "contoh": "Contoh 1 (dasar — Ksp dari kelarutan, tipe AB)\nSoal: Kelarutan AgCl dalam air murni = 1,3×10^-5 mol/L. Hitung Ksp AgCl.\n\nDiketahui: s = 1,3×10^-5 mol/L; AgCl -> Ag+ + Cl-.\nDitanya: Ksp.\nJawab:\nLangkah 1 — [Ag+] = s = 1,3×10^-5; [Cl-] = s = 1,3×10^-5.\nLangkah 2 — Ksp = [Ag+]·[Cl-] = s^2 = (1,3×10^-5)^2 = 1,69×10^-10.\nJadi Ksp AgCl ≈ 1,7×10^-10.\n\nContoh 2 (menengah — kelarutan dari Ksp, tipe A2B)\nSoal: Ksp Ag2CrO4 = 1,1×10^-12. Tentukan kelarutan (s) dalam air murni.\n\nDiketahui: Ksp = 1,1×10^-12; Ag2CrO4 -> 2Ag+ + CrO4^2-.\nDitanya: s.\nJawab:\nLangkah 1 — [Ag+] = 2s; [CrO4^2-] = s.\nLangkah 2 — Ksp = [Ag+]^2·[CrO4^2-] = (2s)^2·s = 4s^3.\nLangkah 3 — 1,1×10^-12 = 4s^3 -> s^3 = 2,75×10^-13.\nLangkah 4 — s = akar pangkat 3 dari (2,75×10^-13) ≈ 6,5×10^-5 mol/L.\nJadi kelarutan Ag2CrO4 ≈ 6,5×10^-5 mol/L.\n\nContoh 3 (lanjut — pengaruh ion senama)\nSoal: Kelarutan Mg(OH)2 dalam air = 1,0×10^-4 mol/L. (a) Tentukan Ksp. (b) Tentukan kelarutannya dalam NaOH 0,10 M.\n\nDiketahui: s(air) = 1,0×10^-4; Mg(OH)2 -> Mg2+ + 2OH-.\nDitanya: (a) Ksp; (b) s' dalam NaOH 0,10 M.\nJawab:\nLangkah 1 — (a) [Mg2+] = s = 1,0×10^-4; [OH-] = 2s = 2,0×10^-4.\nKsp = [Mg2+]·[OH-]^2 = s·(2s)^2 = 4s^3 = 4×(1,0×10^-4)^3 = 4×1,0×10^-12 = 4,0×10^-12.\nLangkah 2 — (b) Dalam NaOH 0,10 M, [OH-] didominasi NaOH ≈ 0,10 M. Misal kelarutan baru = s', maka [Mg2+] = s'.\nKsp = [Mg2+]·[OH-]^2 = s'·(0,10)^2 = s'·0,010.\nLangkah 3 — 4,0×10^-12 = s'·0,010 -> s' = 4,0×10^-12 / 0,010 = 4,0×10^-10 mol/L.\nJadi Ksp = 4,0×10^-12; kelarutan turun drastis dari 1,0×10^-4 menjadi 4,0×10^-10 mol/L akibat ion senama OH-.",
+    "latihan": [
+      "Kelarutan AgCl dalam air murni adalah 1,3×10^-5 mol/L. Hitung Ksp AgCl.",
+      "Diketahui Ksp Ag2CrO4 = 1,1×10^-12. Tentukan kelarutan (s) Ag2CrO4 dalam air murni.",
+      "Diketahui Ksp CaF2 = 4,0×10^-11. Tentukan kelarutan CaF2 dalam air murni, lalu bandingkan dengan kelarutannya dalam larutan NaF 0,010 M (jelaskan arah perubahannya).",
+      "Ksp BaSO4 = 1,1×10^-10. Tentukan kelarutan BaSO4 dalam air murni dan dalam larutan Na2SO4 0,010 M.",
+      "Larutan mengandung [Ca2+] = 1,0×10^-3 M dicampur hingga [F-] = 2,0×10^-3 M. Jika Ksp CaF2 = 4,0×10^-11, tentukan apakah terbentuk endapan CaF2 (bandingkan Qsp dengan Ksp).",
+      "Ksp Fe(OH)3 = 2,7×10^-39. Tuliskan ekspresi Ksp yang benar dalam bentuk s, dan tentukan kelarutan Fe(OH)3 dalam air murni."
+    ],
+    "sumber": [
+      {"label": "OpenStax Chemistry 2e — Equilibria of Other Reaction Classes (Ksp)", "url": "https://openstax.org/details/books/chemistry-2e"},
+      {"label": "MIT OCW 5.111 — Principles of Chemical Science", "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"},
+      {"label": "Khan Academy — Solubility Equilibria (Ksp)", "url": "https://www.khanacademy.org/science/chemistry"}
+    ]
+  },
+  {
+    "id": "kimia-2-6.1",
+    "subject": "Kimia 2",
+    "semester": 2,
+    "bab": 6,
+    "babTitle": "Termodinamika Kimia & Elektrokimia",
+    "code": "6.1",
+    "title": "Entropi (ΔS) & Energi Bebas Gibbs (ΔG)",
+    "ringkasan": "Termodinamika kimia menjawab pertanyaan mendasar: apakah suatu reaksi DAPAT berlangsung spontan? Perhatikan, 'spontan' di sini berarti reaksi punya kecenderungan berlangsung tanpa dorongan energi terus-menerus dari luar — TIDAK berarti cepat. Reaksi spontan bisa saja sangat lambat (itu urusan kinetika). Untuk menilai spontanitas, kita butuh dua besaran: entalpi (ΔH, kalor reaksi yang sudah kamu kenal di Kimia 1) dan entropi (S).\n\nEntropi (S) adalah ukuran ketidakteraturan atau, lebih tepat, jumlah cara energi dan partikel dapat tersusun (mikrostate). Alam cenderung menuju keadaan dengan entropi lebih tinggi (lebih 'acak'). Beberapa pola membantu memperkirakan tanda ΔS: gas punya S° jauh lebih besar daripada cairan, dan cairan lebih besar daripada padatan; reaksi yang menambah jumlah mol gas umumnya ΔS > 0; melarutkan padatan, menguapkan cairan, dan memuai gas menaikkan entropi. Perubahan entropi reaksi dihitung dari data entropi standar: ΔS = ΣS°(produk) − ΣS°(reaktan). Perhatikan S° zat murni bernilai POSITIF (berbeda dari ΔHf° yang bisa nol untuk unsur).\n\nSpontanitas sesungguhnya ditentukan gabungan ΔH dan ΔS lewat energi bebas Gibbs: ΔG = ΔH − T·ΔS, dengan T dalam kelvin. Aturan pentingnya: ΔG < 0 -> reaksi SPONTAN (dapat berlangsung sendiri); ΔG > 0 -> TIDAK spontan (butuh energi dari luar, tapi reaksi kebalikannya spontan); ΔG = 0 -> sistem SETIMBANG. Karena ada faktor T·ΔS, suhu berperan besar. Ada empat kombinasi: (a) ΔH < 0 & ΔS > 0 -> selalu spontan di semua suhu; (b) ΔH > 0 & ΔS < 0 -> tak pernah spontan; (c) ΔH < 0 & ΔS < 0 -> spontan hanya pada suhu RENDAH; (d) ΔH > 0 & ΔS > 0 -> spontan hanya pada suhu TINGGI. Kasus (d) menjelaskan mengapa beberapa reaksi endoterm (mis. penguapan, dekomposisi) menjadi spontan saat dipanaskan.\n\nSuhu batas tempat reaksi berbalik spontanitasnya dicari dari ΔG = 0, yaitu T = ΔH/ΔS. Di atas atau di bawah suhu ini, tanda ΔG berubah. Selain itu, ada hubungan sangat penting antara energi bebas standar dan tetapan kesetimbangan: ΔG° = −R·T·ln K. Bila ΔG° negatif, maka K > 1 (produk dominan pada kesetimbangan); bila ΔG° positif, K < 1 (reaktan dominan); bila ΔG° = 0, K = 1. Rumus ini menjembatani termodinamika dengan kesetimbangan yang sudah dipelajari sebelumnya.\n\nKesalahan umum: (1) mencampur satuan — ΔH biasanya kJ tetapi ΔS dalam J, harus disamakan (ubah ΔS ke kJ atau ΔH ke J) sebelum ΔG = ΔH − TΔS; (2) lupa mengubah suhu ke kelvin; (3) mengira spontan berarti cepat; (4) memakai R = 0,0821 pada ΔG° = −RT ln K (harus R = 8,314 J/(mol·K)); (5) salah tanda ΔS bila mol gas berkurang. Termodinamika ini menjadi dasar elektrokimia: reaksi redoks spontan (ΔG < 0) dapat menghasilkan listrik pada sel volta. Di dunia tambang, prinsip ini menjelaskan mengapa ekstraksi/reduksi logam tertentu memerlukan suhu tinggi atau input energi.",
+    "rumus": [
+      "Perubahan entropi: ΔS = ΣS°(produk) − ΣS°(reaktan)",
+      "Energi bebas Gibbs: ΔG = ΔH − T·ΔS",
+      "T dalam kelvin: T (K) = t(°C) + 273",
+      "ΔG < 0 -> spontan ; ΔG > 0 -> tidak spontan ; ΔG = 0 -> setimbang",
+      "Suhu batas spontanitas: T = ΔH / ΔS (saat ΔG = 0)",
+      "ΔG° dari data pembentukan: ΔG° = ΣΔGf°(produk) − ΣΔGf°(reaktan)",
+      "Hubungan dengan K: ΔG° = −R·T·ln K",
+      "ΔG° < 0 -> K > 1 (produk dominan) ; ΔG° > 0 -> K < 1 (reaktan dominan)",
+      "R = 8,314 J/(mol·K)",
+      "Ingat satuan: samakan ΔH (kJ) dan ΔS (J) sebelum menghitung ΔG"
+    ],
+    "contoh": "Contoh 1 (dasar — hitung ΔG & spontanitas)\nSoal: Suatu reaksi memiliki ΔH = −92 kJ/mol dan ΔS = −199 J/(mol·K). Hitung ΔG pada 25 °C dan tentukan spontanitasnya.\n\nDiketahui: ΔH = −92.000 J/mol; ΔS = −199 J/(mol·K); T = 298 K.\nDitanya: ΔG dan spontanitas.\nJawab:\nLangkah 1 — samakan satuan (joule). T·ΔS = 298 × (−199) = −59.302 J/mol.\nLangkah 2 — ΔG = ΔH − T·ΔS = −92.000 − (−59.302) = −92.000 + 59.302 = −32.698 J/mol ≈ −32,7 kJ/mol.\nLangkah 3 — ΔG < 0 -> reaksi SPONTAN pada 25 °C.\nJadi ΔG ≈ −32,7 kJ/mol, spontan.\n\nContoh 2 (menengah — cari suhu balik & interpretasi)\nSoal: Reaksi punya ΔH = +178 kJ/mol dan ΔS = +160 J/(mol·K). (a) ΔG pada 25 °C? (b) Pada suhu berapa reaksi mulai spontan?\n\nDiketahui: ΔH = +178.000 J/mol; ΔS = +160 J/(mol·K); T awal = 298 K.\nDitanya: (a) ΔG(298 K); (b) suhu saat mulai spontan.\nJawab:\nLangkah 1 — (a) ΔG = 178.000 − (298 × 160) = 178.000 − 47.680 = 130.320 J/mol ≈ +130,3 kJ/mol -> TIDAK spontan pada 25 °C.\nLangkah 2 — (b) Reaksi mulai spontan saat ΔG = 0: T = ΔH/ΔS = 178.000 / 160 = 1.112,5 K.\nLangkah 3 — Interpretasi: pada T > 1.112,5 K, ΔG < 0 -> spontan. Ini reaksi endoterm yang menjadi spontan pada suhu tinggi karena ΔS positif.\nJadi (a) ΔG ≈ +130,3 kJ/mol (tak spontan); (b) spontan di atas ~1.113 K.\n\nContoh 3 (lanjut — ΔG° dan tetapan K)\nSoal: Suatu reaksi memiliki ΔG° = −22,8 kJ/mol pada 298 K. Tentukan tetapan kesetimbangan K. (R = 8,314)\n\nDiketahui: ΔG° = −22.800 J/mol; T = 298 K.\nDitanya: K.\nJawab:\nLangkah 1 — ΔG° = −R·T·ln K -> ln K = −ΔG°/(R·T).\nLangkah 2 — ln K = −(−22.800) / (8,314 × 298) = 22.800 / 2477,6 = 9,203.\nLangkah 3 — K = e^9,203 ≈ 9,9×10^3.\nJadi K ≈ 1,0×10^4 (>> 1, konsisten dengan ΔG° negatif -> produk dominan).",
+    "latihan": [
+      "Reaksi pembentukan memiliki ΔH = −92 kJ/mol dan ΔS = −199 J/(mol·K). Hitung ΔG pada 25 °C dan tentukan apakah reaksi spontan.",
+      "Suatu reaksi memiliki ΔG° = −22,8 kJ/mol pada 298 K. Tentukan nilai tetapan kesetimbangan K reaksi tersebut (R = 8,314 J/(mol·K)).",
+      "Diketahui ΔH = +30,9 kJ/mol dan ΔS = +93,0 J/(mol·K) untuk penguapan bromin. Tentukan suhu (K) di mana ΔG = 0 dan jelaskan artinya secara fisis.",
+      "Tentukan tanda ΔS (positif/negatif) yang diharapkan untuk: (a) 2H2(g) + O2(g) -> 2H2O(l); (b) CaCO3(s) -> CaO(s) + CO2(g); (c) pelarutan gula dalam air. Jelaskan alasannya.",
+      "Suatu reaksi memiliki ΔH = −40 kJ/mol dan ΔS = −120 J/(mol·K). Tentukan pada rentang suhu mana reaksi ini spontan.",
+      "Reaksi memiliki K = 5,0×10^-3 pada 298 K. Tentukan ΔG° reaksi (R = 8,314 J/(mol·K)) dan simpulkan apakah reaktan atau produk yang dominan saat setimbang."
+    ],
+    "sumber": [
+      {"label": "OpenStax Chemistry 2e — Thermodynamics (Entropy & Gibbs Free Energy)", "url": "https://openstax.org/details/books/chemistry-2e"},
+      {"label": "MIT OCW 5.111 — Principles of Chemical Science", "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"},
+      {"label": "Khan Academy — Free Energy & Spontaneity", "url": "https://www.khanacademy.org/science/chemistry"}
+    ]
+  },
+  {
+    "id": "kimia-2-6.2",
+    "subject": "Kimia 2",
+    "semester": 2,
+    "bab": 6,
+    "babTitle": "Termodinamika Kimia & Elektrokimia",
+    "code": "6.2",
+    "title": "Reaksi Redoks & Sel Volta (Galvani)",
+    "ringkasan": "Elektrokimia mempelajari hubungan dua arah antara reaksi kimia dan energi listrik. Fondasinya adalah reaksi redoks (reduksi-oksidasi), yaitu reaksi yang melibatkan perpindahan elektron. OKSIDASI adalah pelepasan elektron, ditandai naiknya bilangan oksidasi (biloks); REDUKSI adalah penangkapan elektron, ditandai turunnya biloks. Jembatan keledai: 'OKSIDASI Naik, REDUKSI Turun' (biloksnya). Zat yang mengalami oksidasi disebut REDUKTOR (ia memberi elektron/mereduksi zat lain), sedangkan zat yang mengalami reduksi disebut OKSIDATOR (ia menerima elektron/mengoksidasi zat lain). Oksidasi dan reduksi selalu terjadi berpasangan — elektron yang dilepas satu zat pasti diterima zat lain.\n\nUntuk menentukan biloks, ada aturan baku: unsur bebas biloks 0 (mis. O2, Zn); ion monoatomik = muatannya (Na+ = +1); O umumnya −2 (kecuali peroksida −1); H umumnya +1 (kecuali hidrida logam −1); jumlah biloks dalam senyawa netral = 0, dan dalam ion = muatan ion. Menyetarakan persamaan redoks dilakukan dengan menyamakan jumlah elektron yang dilepas dan diterima (metode setengah-reaksi atau biloks).\n\nSel volta (sel Galvani) mengubah energi reaksi redoks SPONTAN menjadi energi listrik — inilah prinsip baterai. Sel terdiri dari dua setengah-sel (masing-masing sebuah elektroda dalam larutan elektrolitnya) yang dihubungkan kawat luar dan sebuah jembatan garam (menjaga kenetralan muatan). Oksidasi terjadi di ANODA, reduksi di KATODA. Pada sel volta, anoda adalah kutub NEGATIF dan katoda kutub POSITIF. Elektron mengalir dari anoda ke katoda melalui kawat luar (dari negatif ke positif di luar sel). Contoh sel Daniell dituliskan Zn | Zn2+ || Cu2+ | Cu: Zn teroksidasi di anoda (Zn -> Zn2+ + 2e-), Cu2+ tereduksi di katoda (Cu2+ + 2e- -> Cu), reaksi total Zn + Cu2+ -> Zn2+ + Cu.\n\nPotensial sel standar (E°sel, gaya gerak listrik) dihitung dari data potensial reduksi standar (E°) tiap setengah-sel: E°sel = E°katoda − E°anoda, dengan katoda = elektroda yang E°-nya LEBIH BESAR (lebih mudah tereduksi). Bila E°sel > 0, reaksi berlangsung spontan (konsisten dengan ΔG < 0). Hubungan kuantitatifnya: ΔG° = −n·F·E°sel, dengan n = jumlah mol elektron yang dipindahkan dan F = 96500 C/mol (tetapan Faraday). Jadi E°sel positif ekuivalen dengan ΔG° negatif.\n\nDeret Volta (deret keaktifan logam, urutan berdasarkan E°) membantu memprediksi: logam di kiri (E° lebih negatif, mis. K, Ca, Na, Mg, Al, Zn, Fe) lebih mudah teroksidasi (reduktor lebih kuat) dan dapat mendesak ion logam di kanannya dari larutan. Ini penting untuk memahami korosi (besi berkarat karena teroksidasi) dan cara mencegahnya, mis. proteksi katodik dengan anoda korban (logam lebih reaktif seperti Zn/Mg dikorbankan agar besi terlindungi) — teknik yang lazim melindungi pipa dan struktur logam di tambang. Kesalahan umum: (1) tertukar kutub anoda/katoda antara sel volta dan elektrolisis; (2) salah rumus E°sel = E°katoda − E°anoda (bukan dibalik); (3) menyesuaikan nilai E° dengan koefisien (E° tidak dikalikan koefisien!); (4) salah menentukan n; (5) lupa mengubah kJ/J pada ΔG°.",
+    "rumus": [
+      "Oksidasi: kehilangan elektron (biloks NAIK), terjadi di ANODA",
+      "Reduksi: menangkap elektron (biloks TURUN), terjadi di KATODA",
+      "Reduktor = zat yang teroksidasi ; Oksidator = zat yang tereduksi",
+      "E°sel = E°katoda − E°anoda (katoda = E° lebih besar)",
+      "Sel volta spontan bila E°sel > 0",
+      "Hubungan energi: ΔG° = −n·F·E°sel",
+      "F = 96500 C/mol ; n = jumlah mol elektron yang dipindahkan",
+      "E° TIDAK dikalikan koefisien reaksi (sifat intensif)",
+      "Notasi sel: anoda | ion anoda || ion katoda | katoda",
+      "Sel volta: anoda = kutub (−), katoda = kutub (+)"
+    ],
+    "contoh": "Contoh 1 (dasar — biloks & jenis reaksi)\nSoal: Tentukan biloks Mn dalam KMnO4 dan dalam MnO2, lalu tentukan apakah perubahan KMnO4 -> MnO2 adalah oksidasi atau reduksi.\n\nDiketahui: KMnO4 dan MnO2.\nDitanya: biloks Mn di keduanya & jenis reaksi.\nJawab:\nLangkah 1 — KMnO4: K = +1, O = −2 (×4 = −8). Netral: +1 + Mn + (−8) = 0 -> Mn = +7.\nLangkah 2 — MnO2: O = −2 (×2 = −4). Netral: Mn + (−4) = 0 -> Mn = +4.\nLangkah 3 — Biloks Mn turun dari +7 ke +4 -> REDUKSI (Mn menangkap elektron).\nJadi Mn: +7 -> +4, mengalami reduksi.\n\nContoh 2 (menengah — E°sel Zn-Cu & ΔG°)\nSoal: E°(Zn2+/Zn) = −0,76 V; E°(Cu2+/Cu) = +0,34 V. (a) Tentukan E°sel & reaksi sel Zn-Cu. (b) Hitung ΔG° (n = 2, F = 96500).\n\nDiketahui: kedua E° di atas; n = 2.\nDitanya: (a) E°sel & reaksi; (b) ΔG°.\nJawab:\nLangkah 1 — E° Cu lebih besar -> Cu katoda (reduksi); Zn anoda (oksidasi).\nAnoda: Zn -> Zn2+ + 2e- ; Katoda: Cu2+ + 2e- -> Cu ; Total: Zn + Cu2+ -> Zn2+ + Cu.\nLangkah 2 — (a) E°sel = E°katoda − E°anoda = 0,34 − (−0,76) = +1,10 V (> 0, spontan).\nLangkah 3 — (b) ΔG° = −n·F·E°sel = −(2)(96500)(1,10) = −212.300 J = −212,3 kJ.\nJadi E°sel = +1,10 V, ΔG° ≈ −212,3 kJ.\n\nContoh 3 (lanjut — penyetaraan elektron beda n)\nSoal: E°(Mg2+/Mg) = −2,37 V; E°(Ag+/Ag) = +0,80 V. Tentukan katoda, anoda, reaksi sel setara, dan E°sel untuk sel Mg-Ag.\n\nDiketahui: kedua E° di atas.\nDitanya: katoda/anoda, reaksi setara, E°sel.\nJawab:\nLangkah 1 — E° Ag lebih besar -> Ag katoda; Mg anoda.\nLangkah 2 — Setengah-reaksi:\nAnoda: Mg -> Mg2+ + 2e-\nKatoda: Ag+ + e- -> Ag (kalikan 2 agar elektron setara): 2Ag+ + 2e- -> 2Ag\nReaksi sel: Mg + 2Ag+ -> Mg2+ + 2Ag.\nLangkah 3 — E°sel = E°katoda − E°anoda = 0,80 − (−2,37) = +3,17 V.\nPenting: walau setengah-reaksi Ag dikalikan 2, nilai E° TIDAK dikalikan (E° bersifat intensif). E°sel = +3,17 V (spontan).",
+    "latihan": [
+      "Tentukan bilangan oksidasi mangan (Mn) dalam KMnO4 dan dalam MnO2, lalu tentukan mana yang mengalami reduksi bila KMnO4 berubah menjadi MnO2.",
+      "Diketahui E°(Mg2+/Mg) = −2,37 V dan E°(Ag+/Ag) = +0,80 V. Tentukan katoda, anoda, reaksi sel, dan E°sel untuk sel volta Mg-Ag (perhatikan penyetaraan elektron).",
+      "Suatu sel volta memiliki E°sel = +0,46 V dengan n = 2. Hitung ΔG° reaksi (F = 96500 C/mol) dan simpulkan spontanitasnya.",
+      "Berdasarkan deret Volta, jelaskan apakah logam seng (Zn) dapat mendesak ion tembaga (Cu2+) dari larutan CuSO4, dan tuliskan reaksinya bila terjadi.",
+      "Tuliskan notasi sel dan tentukan E°sel untuk sel yang tersusun dari elektroda Fe (E° = −0,44 V) dan elektroda Cu (E° = +0,34 V).",
+      "Jelaskan prinsip proteksi katodik (anoda korban) untuk mencegah korosi pipa besi di area tambang, dan sebutkan mengapa logam seperti Mg atau Zn cocok sebagai anoda korban berdasarkan nilai E°-nya."
+    ],
+    "sumber": [
+      {"label": "OpenStax Chemistry 2e — Electrochemistry (Galvanic Cells)", "url": "https://openstax.org/details/books/chemistry-2e"},
+      {"label": "MIT OCW 5.111 — Principles of Chemical Science", "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"},
+      {"label": "Khan Academy — Electrochemistry (Redox & Galvanic Cells)", "url": "https://www.khanacademy.org/science/chemistry"}
+    ]
+  },
+  {
+    "id": "kimia-2-6.3",
+    "subject": "Kimia 2",
+    "semester": 2,
+    "bab": 6,
+    "babTitle": "Termodinamika Kimia & Elektrokimia",
+    "code": "6.3",
+    "title": "Elektrolisis & Hukum Faraday",
+    "ringkasan": "Kebalikan dari sel volta, sel elektrolisis menggunakan energi listrik dari sumber luar (baterai/aki) untuk MEMAKSA reaksi redoks yang TIDAK spontan (ΔG > 0, E°sel < 0) berlangsung. Ini adalah 'jantung' banyak proses metalurgi dan tambang: pemurnian tembaga (electrorefining), pelapisan logam (electroplating), produksi aluminium dari alumina (proses Hall-Héroult), serta produksi klor dan NaOH. Pada sel elektrolisis, katoda adalah kutub NEGATIF (tempat reduksi karena elektron dipompa masuk) dan anoda adalah kutub POSITIF (tempat oksidasi). PERHATIKAN: kutub katoda/anoda BERLAWANAN dengan sel volta, tetapi definisi bakunya tetap sama — KATODA selalu tempat REDUKSI dan ANODA selalu tempat OKSIDASI. Yang berbeda hanyalah tanda kutubnya.\n\nDi katoda terjadi reduksi; kation logam (mis. Cu2+, Ag+) atau air direduksi. Aturan praktis: ion logam aktif (golongan IA, IIA, Al) sulit direduksi dalam larutan air sehingga AIR yang tereduksi (2H2O + 2e- -> H2 + 2OH-); ion logam kurang aktif (Cu2+, Ag+, Ni2+) direduksi menjadi logamnya. Di anoda terjadi oksidasi: bila anoda inert (Pt, C) maka anion (mis. Cl-) atau air yang teroksidasi; bila anoda aktif (mis. Cu pada pemurnian), logam anodanya sendiri yang teroksidasi dan larut.\n\nHukum Faraday I menyatakan: massa zat yang dihasilkan/diendapkan di elektroda SEBANDING dengan jumlah muatan listrik (Q) yang dialirkan. Muatan Q = i·t, dengan i arus dalam ampere (A) dan t waktu dalam DETIK (s). Jumlah mol elektron = Q/F, dengan F = 96500 C/mol. Karena tiap ion memerlukan sejumlah elektron sesuai muatannya (Cu2+ butuh 2e-, Ag+ butuh 1e-, Al3+ butuh 3e-), massa zat dihitung: m = (Q × Ar)/(n × F) = (i·t·Ar)/(n·96500), dengan n = jumlah elektron per ion. Rumus ini memungkinkan menghitung berapa gram logam mengendap untuk arus dan waktu tertentu.\n\nHukum Faraday II menyatakan: bila arus yang SAMA dialirkan ke beberapa sel elektrolisis yang disusun SERI (muatan Q sama), massa zat yang dihasilkan di tiap sel sebanding dengan massa ekuivalennya (ME = Ar/n). Dengan kata lain m1/m2 = (Ar1/n1)/(Ar2/n2). Ini memungkinkan membandingkan jumlah logam berbeda yang mengendap dengan muatan sama — mis. bila di sel CuSO4 mengendap sejumlah Cu, kita bisa hitung berapa Ag yang mengendap di sel AgNO3 yang terhubung seri.\n\nKesalahan umum: (1) lupa mengubah waktu ke detik (menit × 60, jam × 3600); (2) salah nilai n (mis. memakai n = 1 untuk Cu2+ padahal n = 2); (3) tertukar kutub katoda/anoda dibanding sel volta; (4) tidak mempertimbangkan bahwa air bisa tereduksi/teroksidasi menggantikan ion logam/anion tertentu dalam larutan; (5) salah menghitung mol logam (harus dibagi n dari mol elektron). Menguasai perhitungan Faraday adalah keterampilan praktis dalam pemrosesan mineral: kita bisa memperkirakan arus dan waktu yang dibutuhkan untuk mengendapkan sejumlah logam tertentu, atau efisiensi proses electrowinning/electrorefining.",
+    "rumus": [
+      "Muatan listrik: Q = i · t (Q coulomb, i ampere, t DETIK)",
+      "Konversi waktu: 1 menit = 60 s ; 1 jam = 3600 s",
+      "Mol elektron: mol e- = Q / F = (i·t) / 96500",
+      "Hukum Faraday I: m = (Q × Ar)/(n × F) = (i · t · Ar)/(n × 96500)",
+      "mol logam = mol e- / n",
+      "n = jumlah elektron per ion (Cu2+ -> n=2, Ag+ -> n=1, Al3+ -> n=3)",
+      "F = 96500 C/mol",
+      "Massa ekuivalen: ME = Ar / n",
+      "Hukum Faraday II (seri): m1/m2 = (Ar1/n1)/(Ar2/n2)",
+      "Katoda (reduksi) kutub (−) ; Anoda (oksidasi) kutub (+) pada elektrolisis"
+    ],
+    "contoh": "Contoh 1 (dasar — massa Cu mengendap)\nSoal: Larutan CuSO4 dielektrolisis dengan arus 5,0 A selama 30 menit. Tentukan massa Cu (Ar = 63,5) yang mengendap di katoda. (Cu2+ + 2e- -> Cu)\n\nDiketahui: i = 5,0 A; t = 30 menit = 1.800 s; Ar = 63,5; n = 2; F = 96500.\nDitanya: massa Cu.\nJawab:\nLangkah 1 — Q = i·t = 5,0 × 1.800 = 9.000 C.\nLangkah 2 — mol e- = Q/F = 9.000/96500 = 0,0933 mol.\nLangkah 3 — mol Cu = mol e-/n = 0,0933/2 = 0,04663 mol.\nLangkah 4 — m = mol Cu × Ar = 0,04663 × 63,5 = 2,96 g.\n(langsung: m = (5,0×1.800×63,5)/(2×96500) = 571.500/193.000 = 2,96 g)\nJadi massa Cu ≈ 2,96 g.\n\nContoh 2 (menengah — cari waktu)\nSoal: Berapa waktu (menit) untuk mengendapkan 1,08 g Al (Ar = 27) dari lelehan Al2O3 dengan arus 10 A? (Al3+ + 3e- -> Al)\n\nDiketahui: massa Al = 1,08 g; Ar = 27; n = 3; i = 10 A; F = 96500.\nDitanya: t (menit).\nJawab:\nLangkah 1 — mol Al = 1,08/27 = 0,040 mol.\nLangkah 2 — mol e- = mol Al × n = 0,040 × 3 = 0,120 mol.\nLangkah 3 — Q = mol e- × F = 0,120 × 96500 = 11.580 C.\nLangkah 4 — t = Q/i = 11.580/10 = 1.158 s = 1.158/60 = 19,3 menit.\nJadi diperlukan ≈ 19,3 menit.\n\nContoh 3 (lanjut — Hukum Faraday II, sel seri)\nSoal: Arus sama dialirkan seri ke larutan CuSO4 dan AgNO3. Bila di sel CuSO4 mengendap 6,35 g Cu (Ar = 63,5, n = 2), tentukan massa Ag (Ar = 108, n = 1) yang mengendap di sel AgNO3.\n\nDiketahui: m(Cu) = 6,35 g; Ar Cu = 63,5, n = 2; Ar Ag = 108, n = 1 (muatan sama, seri).\nDitanya: m(Ag).\nJawab:\nLangkah 1 — Hukum Faraday II: m(Cu)/m(Ag) = (Ar Cu/n Cu)/(Ar Ag/n Ag).\nME Cu = 63,5/2 = 31,75 ; ME Ag = 108/1 = 108.\nLangkah 2 — 6,35/m(Ag) = 31,75/108.\nLangkah 3 — m(Ag) = 6,35 × 108/31,75 = 6,35 × 3,402 = 21,6 g.\n(cek: mol e- = 6,35/31,75 = 0,20 mol; m Ag = 0,20 × 108 = 21,6 g)\nJadi massa Ag yang mengendap ≈ 21,6 g.",
+    "latihan": [
+      "Larutan AgNO3 dielektrolisis dengan arus 2,0 A selama 1 jam. Tentukan massa perak (Ag, Ar = 108) yang mengendap di katoda (Ag+ + e- -> Ag).",
+      "Berapa waktu (dalam menit) yang diperlukan untuk mengendapkan 1,08 g aluminium (Ar = 27) dari lelehan Al2O3 dengan arus 10 A? (Al3+ + 3e- -> Al).",
+      "Arus yang sama dialirkan seri ke larutan CuSO4 dan AgNO3. Bila di sel CuSO4 mengendap 6,35 g Cu (Ar = 63,5, n = 2), tentukan massa Ag (Ar = 108, n = 1) yang mengendap di sel AgNO3.",
+      "Sebuah sel elektrolisis larutan NiSO4 dialiri arus 3,0 A selama 40 menit. Tentukan massa Ni (Ar = 59, Ni2+ + 2e- -> Ni) yang mengendap di katoda.",
+      "Tentukan volume gas H2 (STP, 22,4 L/mol) yang dihasilkan di katoda pada elektrolisis larutan Na2SO4 dengan arus 5,0 A selama 965 detik (2H2O + 2e- -> H2 + 2OH-).",
+      "Pada elektrolisis larutan CuSO4 dengan elektroda inert, tuliskan reaksi yang terjadi di katoda dan anoda, lalu jelaskan mengapa di anoda yang teroksidasi adalah air (menghasilkan O2) bukan ion SO4^2-."
+    ],
+    "sumber": [
+      {"label": "OpenStax Chemistry 2e — Electrolysis", "url": "https://openstax.org/details/books/chemistry-2e"},
+      {"label": "MIT OCW 5.111 — Principles of Chemical Science", "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"},
+      {"label": "Khan Academy — Electrolysis & Faraday's Laws", "url": "https://www.khanacademy.org/science/chemistry"}
+    ]
+  }
+]

@@ -1,0 +1,624 @@
+[
+  {
+    "id": "fisika-1-1.1",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 1,
+    "babTitle": "Pengukuran, Besaran & Vektor",
+    "code": "1.1",
+    "title": "Besaran, Satuan SI & Angka Penting",
+    "ringkasan": "Selamat datang di Fisika kuliah, Davi! Di SMA kamu sudah mengenal besaran dan satuan, tetapi di Teknik Pertambangan ketelitian pengukuran adalah urusan yang sangat serius: salah membaca kedalaman lubang bor, tonase material, atau volume cadangan bijih bisa berujung pada kerugian miliaran rupiah. Karena itu kita mulai dari fondasi yang sama seperti di SMA, lalu kita perkuat sampai ke tingkat yang dipakai di dunia rekayasa. Inti bab ini bukan sekadar menghafal satuan, melainkan membangun kebiasaan berpikir: setiap angka harus punya satuan, setiap hasil harus punya tingkat ketelitian yang jujur.\n\nBesaran fisika dibagi dua kelompok. Besaran pokok adalah tujuh besaran dasar dalam Sistem Internasional (SI) yang tidak diturunkan dari besaran lain: panjang (meter, m), massa (kilogram, kg), waktu (sekon, s), arus listrik (ampere, A), suhu termodinamika (kelvin, K), jumlah zat (mol), dan intensitas cahaya (kandela, cd). Semua besaran lain adalah besaran turunan, yaitu kombinasi dari besaran pokok. Contohnya kecepatan (m/s), percepatan (m/s^2), gaya (N = kg·m/s^2), energi (J = kg·m^2/s^2), dan daya (W = kg·m^2/s^3). Menuliskan satuan turunan dalam bentuk satuan pokok sangat membantu ketika kamu ragu apakah sebuah rumus benar.\n\nDi sinilah analisis dimensi menjadi senjata ampuh. Setiap besaran punya dimensi yang ditulis dengan lambang: panjang [L], massa [M], waktu [T]. Kecepatan berdimensi [L·T^-1], gaya berdimensi [M·L·T^-2]. Aturannya: sebuah persamaan fisika hanya boleh benar jika dimensi ruas kiri sama persis dengan dimensi ruas kanan. Jadi sebelum menghitung angka, cek dulu dimensinya — kalau tidak cocok, pasti ada rumus yang salah tulis. Analisis dimensi juga bisa dipakai untuk menebak bentuk rumus atau mengubah satuan dengan aman. Yang perlu diingat: dimensi yang cocok adalah syarat perlu, bukan syarat cukup — persamaan bisa berdimensi benar tetapi tetap salah pada faktor angka seperti ½ atau 2π.\n\nAngka penting (significant figures) menyatakan seberapa teliti sebuah hasil ukur. Aturan intinya: semua angka bukan nol itu penting; nol di antara angka penting juga penting (misalnya 305 punya 3 angka penting); nol di depan hanya penanda tempat dan tidak penting (0,0034 punya 2 angka penting); sedangkan nol di belakang setelah tanda koma bersifat penting (2,300 punya 4 angka penting). Saat menjumlah atau mengurang, hasil mengikuti jumlah angka desimal paling sedikit. Saat mengali atau membagi, hasil mengikuti jumlah angka penting paling sedikit. Aturan ini menjaga agar kamu tidak mengklaim ketelitian yang sebenarnya tidak dimiliki alat ukurmu.\n\nNotasi ilmiah menuliskan bilangan sebagai a × 10^n dengan 1 ≤ a < 10, sehingga angka sangat besar atau sangat kecil menjadi ringkas dan jumlah angka pentingnya jelas. Contoh: massa Bumi ≈ 5,97 × 10^24 kg, dan ukuran atom ≈ 1 × 10^-10 m. Ketelitian alat sering dinyatakan dengan ketidakpastian, misalnya panjang (12,5 ± 0,1) cm, dan persen kesalahan membandingkan nilai ukur terhadap nilai acuan.\n\nKesalahan yang paling sering dilakukan mahasiswa baru: (1) lupa menuliskan satuan sehingga jawaban dianggap belum selesai; (2) mencampur satuan dalam satu perhitungan, misalnya cm dan m tanpa mengonversi; (3) menuliskan hasil kalkulator apa adanya seperti 42,857142 padahal datanya hanya 3 angka penting; dan (4) mengira dimensi yang cocok otomatis menjamin rumus benar. Biasakan: konversi semua ke SI dulu, hitung, lalu bulatkan sesuai angka penting di akhir.",
+    "rumus": [
+      "Dimensi besaran pokok: [panjang]=L, [massa]=M, [waktu]=T",
+      "Kecepatan: [v] = L·T^-1 (satuan m/s)",
+      "Percepatan: [a] = L·T^-2 (satuan m/s^2)",
+      "Gaya: [F] = M·L·T^-2 (satuan N = kg·m/s^2)",
+      "Energi/usaha: [E] = M·L^2·T^-2 (satuan J = kg·m^2/s^2)",
+      "Notasi ilmiah: N = a × 10^n, dengan 1 ≤ a < 10",
+      "Persen kesalahan = |nilai ukur − nilai acuan| / nilai acuan × 100%",
+      "Massa jenis: ρ = m / V (satuan kg/m^3)"
+    ],
+    "contoh": "Contoh 1 — Aturan angka penting pada perkalian.\nSebuah pelat baja hasil pengukuran memiliki panjang p = 12,5 cm dan lebar l = 3,42 cm. Tentukan luasnya sesuai aturan angka penting.\n\nDiketahui:\n- p = 12,5 cm (3 angka penting)\n- l = 3,42 cm (3 angka penting)\n\nDitanya: Luas A = ?\n\nJawab:\nLangkah 1 — Hitung luas apa adanya:\nA = p × l = 12,5 cm × 3,42 cm = 42,75 cm^2\nLangkah 2 — Tentukan jumlah angka penting hasil:\nOperasi perkalian mengikuti faktor dengan angka penting paling sedikit. Keduanya 3 angka penting, jadi hasil dibulatkan ke 3 angka penting.\nLangkah 3 — Bulatkan: A ≈ 42,8 cm^2\nLangkah 4 — Konversi ke SI: 1 cm^2 = 10^-4 m^2, sehingga A = 42,8 × 10^-4 m^2 = 4,28 × 10^-3 m^2.\nJadi luas pelat ≈ 42,8 cm^2 = 4,28 × 10^-3 m^2.\n\nContoh 2 — Massa jenis dengan konversi satuan dan angka penting.\nSebuah kubus bijih memiliki rusuk a = 4,2 cm dan massa m = 780 g. Tentukan massa jenisnya dalam kg/m^3.\n\nDiketahui:\n- a = 4,2 cm = 0,042 m (2 angka penting)\n- m = 780 g = 0,780 kg\n\nDitanya: massa jenis ρ = ?\n\nJawab:\nLangkah 1 — Hitung volume: V = a^3 = (0,042 m)^3 = 7,41 × 10^-5 m^3\nLangkah 2 — Hitung massa jenis: ρ = m / V = 0,780 / (7,41 × 10^-5) = 10526 kg/m^3\nLangkah 3 — Sesuaikan angka penting: rusuk hanya 2 angka penting, jadi hasil dibulatkan ke 2 angka penting.\nρ ≈ 1,1 × 10^4 kg/m^3.\nJadi massa jenis bijih ≈ 1,1 × 10^4 kg/m^3.\n\nContoh 3 — Cek rumus dengan analisis dimensi.\nPeriksa apakah persamaan v = √(2·g·h) benar secara satuan, dengan g dalam m/s^2 dan h dalam m.\n\nDiketahui: g berdimensi [L·T^-2], h berdimensi [L].\n\nDitanya: apakah dimensi ruas kanan = dimensi kecepatan [L·T^-1]?\n\nJawab:\nLangkah 1 — Faktor 2 tak berdimensi, abaikan.\nLangkah 2 — Dimensi dalam akar: [g·h] = [L·T^-2]·[L] = [L^2·T^-2]\nLangkah 3 — Ambil akar: √([L^2·T^-2]) = [L·T^-1]\nLangkah 4 — Bandingkan: [L·T^-1] = dimensi kecepatan (m/s). Cocok.\nJadi persamaan v = √(2·g·h) konsisten secara dimensi (satuan hasilnya m/s).",
+    "latihan": [
+      "Nyatakan angka-angka berikut dalam notasi ilmiah dan sebutkan jumlah angka pentingnya: (a) 0,000512 kg, (b) 340000 m, (c) 6,022 × 10^23, (d) 0,03050 s.",
+      "Hasil pengukuran panjang tiga sisi: 2,3 m; 12,45 m; 0,678 m. Hitung jumlah ketiganya sesuai aturan angka penting pada penjumlahan.",
+      "Sebuah kubus bijih memiliki rusuk 4,2 cm dan massa 780 g. Hitung massa jenisnya dalam kg/m^3 dengan aturan angka penting yang benar.",
+      "Gunakan analisis dimensi untuk mengecek apakah persamaan E = ½·m·v^2 benar secara satuan (E dalam joule).",
+      "Konversikan kelajuan 72 km/jam menjadi m/s, lalu nyatakan dalam notasi ilmiah dengan 2 angka penting.",
+      "Sebuah alat mengukur suatu percepatan gravitasi lokal sebesar 9,79 m/s^2, sedangkan nilai acuan 9,80 m/s^2. Hitung persen kesalahannya."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Units and Measurement",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "HyperPhysics — Units and Measurement",
+        "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-1.2",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 1,
+    "babTitle": "Pengukuran, Besaran & Vektor",
+    "code": "1.2",
+    "title": "Vektor: Penjumlahan & Komponen",
+    "ringkasan": "Banyak besaran fisika bukan sekadar angka, melainkan angka yang punya arah: perpindahan, kecepatan, percepatan, gaya, dan medan. Besaran berarah disebut vektor; besaran yang cukup dinyatakan dengan nilai saja (massa, waktu, suhu, energi) disebut skalar. Membedakan keduanya penting karena aturan penjumlahannya berbeda: skalar dijumlah biasa, sedangkan vektor harus memperhitungkan arah. Di pertambangan, arah gaya pada dinding terowongan, arah resultan tegangan pada kabel derek, atau arah aliran fluida menentukan aman-tidaknya sebuah rancangan — jadi menguasai vektor adalah wajib.\n\nSebuah vektor dua dimensi dapat diuraikan menjadi komponen sepanjang sumbu-x dan sumbu-y. Jika vektor A membentuk sudut θ terhadap sumbu-x positif, maka komponennya A_x = A·cos θ dan A_y = A·sin θ, dengan A adalah besar (magnitudo) vektor. Proses ini disebut penguraian (resolusi). Sebaliknya, dari kedua komponen kita dapat merekonstruksi besar vektor dengan A = √(A_x^2 + A_y^2) dan arahnya dengan θ = arctan(A_y / A_x). Hati-hati menentukan kuadran: rumus arctan memberi sudut dasar, kamu harus menambah 180° bila vektor berada di kuadran II atau III agar arahnya benar.\n\nUntuk menjumlahkan beberapa vektor, cara paling andal adalah metode komponen. Uraikan setiap vektor ke komponennya, lalu jumlahkan semua komponen-x menjadi R_x = ΣA_x dan semua komponen-y menjadi R_y = ΣA_y. Besar resultan R = √(R_x^2 + R_y^2) dan arahnya θ = arctan(R_y / R_x). Metode ini jauh lebih teliti daripada menggambar (metode poligon atau jajargenjang) dan tidak terbatas hanya untuk dua vektor. Metode grafis tetap berguna untuk memperkirakan hasil secara kasar dan memeriksa kewajaran jawaban.\n\nUntuk kasus khusus dua vektor A dan B yang membentuk sudut apit α, besar resultan bisa dihitung langsung dengan aturan kosinus: R = √(A^2 + B^2 + 2·A·B·cos α). Perhatikan kasus batas: bila kedua vektor searah (α = 0°, cos 0° = 1) maka R = A + B (maksimum); bila berlawanan arah (α = 180°, cos 180° = −1) maka R = |A − B| (minimum); dan bila saling tegak lurus (α = 90°) maka R = √(A^2 + B^2). Memahami kasus batas ini membantumu mengecek apakah hasil hitunganmu masuk akal.\n\nSelain penjumlahan, ada dua jenis perkalian vektor yang akan sering muncul di bab-bab berikut. Perkalian titik (dot product) A·B = A·B·cos α menghasilkan skalar dan dipakai untuk menghitung usaha (W = F·s·cos θ). Perkalian silang (cross product) A×B menghasilkan vektor yang besarnya A·B·sin α dan arahnya tegak lurus bidang A-B (mengikuti aturan tangan kanan); ini dipakai untuk torsi dan momentum sudut. Kamu belum perlu menghitungnya rinci sekarang, tetapi kenali perbedaannya: dot memberi skalar, cross memberi vektor.\n\nKesalahan umum: (1) menjumlahkan besar vektor secara langsung tanpa memperhatikan arah, misalnya mengira 6 N + 8 N selalu 14 N; (2) tertukar sin dan cos saat menguraikan komponen — ingat, komponen yang searah sumbu acuan sudut memakai cos; (3) salah kuadran saat memakai arctan; dan (4) lupa bahwa sudut harus konsisten diukur dari acuan yang sama (biasanya sumbu-x positif, berlawanan arah jarum jam).",
+    "rumus": [
+      "Komponen: A_x = A·cos θ, A_y = A·sin θ",
+      "Besar (magnitudo): A = √(A_x^2 + A_y^2)",
+      "Arah: θ = arctan(A_y / A_x) (perhatikan kuadran)",
+      "Resultan metode komponen: R_x = ΣA_x, R_y = ΣA_y, R = √(R_x^2 + R_y^2)",
+      "Aturan kosinus (2 vektor, sudut apit α): R = √(A^2 + B^2 + 2·A·B·cos α)",
+      "Kasus khusus tegak lurus (α = 90°): R = √(A^2 + B^2)",
+      "Dot product (skalar): A·B = A·B·cos α",
+      "Cross product (besar vektor): |A×B| = A·B·sin α"
+    ],
+    "contoh": "Contoh 1 — Menjumlah dua gaya dengan metode komponen.\nDua gaya bekerja pada satu titik: F1 = 6 N ke timur (sumbu-x positif) dan F2 = 8 N pada sudut 60° terhadap sumbu-x positif. Tentukan besar dan arah resultan.\n\nDiketahui: F1 = 6 N (θ1 = 0°); F2 = 8 N (θ2 = 60°).\nDitanya: besar R dan arah θ.\n\nJawab:\nLangkah 1 — Uraikan komponen:\nF1_x = 6·cos 0° = 6 N; F1_y = 6·sin 0° = 0 N\nF2_x = 8·cos 60° = 4 N; F2_y = 8·sin 60° = 6,93 N\nLangkah 2 — Jumlahkan: R_x = 6 + 4 = 10 N; R_y = 0 + 6,93 = 6,93 N\nLangkah 3 — Besar: R = √(10^2 + 6,93^2) = √(100 + 48,0) = √148,0 ≈ 12,2 N\nLangkah 4 — Arah: θ = arctan(6,93 / 10) ≈ 34,7°\nJadi resultan ≈ 12,2 N pada arah ≈ 34,7° di atas sumbu-x positif.\n\nContoh 2 — Perpindahan berurutan (utara lalu timur).\nSeorang surveyor berjalan 40 m ke utara lalu 30 m ke timur. Tentukan besar dan arah perpindahan total dari titik awal.\n\nDiketahui: perpindahan utara = 40 m (sumbu-y +); timur = 30 m (sumbu-x +).\nDitanya: besar R dan arah.\n\nJawab:\nLangkah 1 — Komponen total: R_x = 30 m; R_y = 40 m\nLangkah 2 — Besar: R = √(30^2 + 40^2) = √(900 + 1600) = √2500 = 50 m\nLangkah 3 — Arah dari timur (sumbu-x +): θ = arctan(40 / 30) = arctan(1,333) ≈ 53,1°\nJadi perpindahan total 50 m pada arah 53,1° dari timur menuju utara (arah timur-laut).\n\nContoh 3 — Aturan kosinus untuk sudut apit.\nDua vektor gaya A = 5 N dan B = 7 N membentuk sudut apit 120°. Hitung besar resultannya.\n\nDiketahui: A = 5 N; B = 7 N; α = 120° (cos 120° = −0,5).\nDitanya: besar R.\n\nJawab:\nLangkah 1 — Terapkan aturan kosinus:\nR = √(A^2 + B^2 + 2·A·B·cos α)\nLangkah 2 — Substitusi: R = √(5^2 + 7^2 + 2·5·7·(−0,5))\nLangkah 3 — Hitung: R = √(25 + 49 − 35) = √39 ≈ 6,24 N\nJadi besar resultan ≈ 6,24 N (lebih kecil dari 7 N karena kedua gaya sebagian saling melawan).",
+    "latihan": [
+      "Sebuah perpindahan terdiri dari 40 m ke utara lalu 30 m ke timur. Tentukan besar dan arah perpindahan totalnya dari titik awal.",
+      "Vektor A = 5 satuan pada arah 30° dan vektor B = 7 satuan pada arah 120° (dari sumbu-x positif). Hitung A + B dengan metode komponen.",
+      "Tiga gaya bekerja pada sebuah baut: 10 N pada 0°, 15 N pada 90°, dan 12 N pada 210°. Tentukan gaya resultan dan apakah baut dalam keadaan setimbang.",
+      "Dua gaya 12 N dan 16 N bekerja pada satu titik dengan sudut apit 90°. Hitung besar dan arah resultannya.",
+      "Sebuah vektor perpindahan memiliki komponen R_x = −8 m dan R_y = 6 m. Tentukan besar dan arahnya (sebutkan kuadrannya).",
+      "Sebuah pesawat terbang 200 km ke arah 30° timur laut, lalu 150 km lurus ke utara. Tentukan perpindahan totalnya dari bandara asal."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Vectors",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "MIT OCW 8.01SC — Classical Mechanics",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-2.1",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 2,
+    "babTitle": "Kinematika Gerak Lurus",
+    "code": "2.1",
+    "title": "GLB & GLBB (Kinematika 1D)",
+    "ringkasan": "Kinematika mempelajari gerak tanpa mempersoalkan penyebabnya; pertanyaan 'mengapa benda bergerak' (yaitu gaya) baru dibahas di bab Dinamika. Untuk gerak satu dimensi (sepanjang satu garis lurus), besaran kuncinya adalah posisi x, perpindahan Δx = x − x_0, kecepatan v, dan percepatan a. Sangat penting membedakan besaran vektor dari skalar di sini: kecepatan (vektor, punya arah dan tanda) berbeda dari kelajuan (skalar, selalu positif); perpindahan Δx (jarak berarah antara titik awal dan akhir) berbeda dari jarak tempuh (panjang lintasan total). Sebuah benda yang bergerak maju lalu kembali bisa punya perpindahan nol tetapi jarak tempuh besar.\n\nGerak Lurus Beraturan (GLB) adalah gerak dengan kecepatan konstan, artinya percepatannya nol (a = 0). Posisinya berubah linear terhadap waktu: x = x_0 + v·t. Pada grafik x–t, GLB berupa garis lurus miring yang kemiringannya (gradien) sama dengan kecepatan; pada grafik v–t berupa garis mendatar, dan luas di bawahnya sama dengan perpindahan. Membaca grafik adalah keterampilan penting: kemiringan grafik x–t memberi kecepatan, kemiringan grafik v–t memberi percepatan, dan luas di bawah grafik v–t memberi perpindahan.\n\nGerak Lurus Berubah Beraturan (GLBB) adalah gerak dengan percepatan konstan (a tetap, tak nol). Kecepatannya berubah linear terhadap waktu. Di kuliah, tiga persamaan GLBB akan menjadi sahabatmu: v = v_0 + a·t (kecepatan sebagai fungsi waktu); x = x_0 + v_0·t + ½·a·t^2 (posisi sebagai fungsi waktu); dan v^2 = v_0^2 + 2·a·Δx (menghubungkan kecepatan dan posisi tanpa waktu). Persamaan ketiga sangat berguna ketika waktu tidak diketahui dan tidak ditanyakan. Ada pula bentuk keempat yang praktis: Δx = ½·(v_0 + v)·t, memakai kecepatan rata-rata.\n\nInilah lompatan besar dari SMA ke kuliah: kinematika sesungguhnya adalah bahasa kalkulus. Kecepatan sesaat adalah turunan posisi terhadap waktu, v = dx/dt (kemiringan garis singgung pada grafik x–t), dan percepatan sesaat adalah turunan kecepatan, a = dv/dt. Sebaliknya, posisi diperoleh dengan mengintegralkan kecepatan terhadap waktu, dan kecepatan dengan mengintegralkan percepatan. Untuk kasus a konstan, integrasi ini menghasilkan tepat ketiga rumus GLBB di atas — jadi rumus-rumus itu bukan hafalan buta, melainkan konsekuensi kalkulus.\n\nManfaat pendekatan kalkulus adalah kamu bisa menangani gerak dengan percepatan yang berubah-ubah, bukan hanya percepatan konstan. Jika diberi fungsi posisi x(t), turunkan sekali untuk mendapat v(t), turunkan lagi untuk mendapat a(t). Titik di mana v(t) = 0 adalah saat benda berhenti sesaat (misalnya di titik balik). Sebaliknya jika diberi a(t) dan syarat awal, integrasikan untuk membangun v(t) dan x(t).\n\nKesalahan umum: (1) memakai rumus GLBB pada gerak yang percepatannya tidak konstan; (2) mengabaikan tanda — percepatan yang melawan arah gerak (perlambatan) harus bertanda negatif relatif terhadap arah acuan; (3) menukar jarak dengan perpindahan; dan (4) memasukkan waktu total padahal rumus menuntut selang waktu tertentu. Selalu tetapkan arah positif di awal soal dan patuhi konsistensinya sampai akhir.",
+    "rumus": [
+      "GLB (a = 0): x = x_0 + v·t",
+      "GLBB: v = v_0 + a·t",
+      "GLBB: x = x_0 + v_0·t + ½·a·t^2",
+      "GLBB: v^2 = v_0^2 + 2·a·Δx",
+      "Kecepatan rata-rata: v_rata = Δx / Δt = ½·(v_0 + v)",
+      "Kalkulus: v = dx/dt, a = dv/dt",
+      "Kalkulus (balik): x = ∫v·dt, v = ∫a·dt",
+      "Percepatan rata-rata: a_rata = Δv / Δt"
+    ],
+    "contoh": "Contoh 1 — Pengereman (GLBB tanpa waktu).\nSebuah truk pengangkut bijih bergerak 20 m/s lalu mengerem dengan perlambatan tetap 2,5 m/s^2 hingga berhenti. Berapa jarak pengereman dan berapa lama waktunya?\n\nDiketahui: v_0 = 20 m/s; a = −2,5 m/s^2 (perlambatan); v = 0.\nDitanya: jarak Δx dan waktu t.\n\nJawab:\nLangkah 1 — Jarak dengan rumus tanpa waktu: v^2 = v_0^2 + 2·a·Δx → 0 = 400 − 5·Δx → Δx = 80 m\nLangkah 2 — Waktu dengan v = v_0 + a·t: 0 = 20 − 2,5·t → t = 8 s\nJadi truk menempuh 80 m selama 8 sekon sebelum berhenti.\n\nContoh 2 — Dua benda berpapasan.\nDua kereta tambang bergerak berlawanan arah pada rel lurus: A dari kiri dengan 4 m/s dan B dari kanan dengan 6 m/s, terpisah 200 m dan bergerak dengan kecepatan tetap (GLB). Kapan dan di mana mereka berpapasan?\n\nDiketahui: v_A = 4 m/s (ke kanan +); v_B = 6 m/s (ke kiri, jadi −6 m/s); jarak awal 200 m; posisi awal A di x=0, B di x=200 m.\nDitanya: waktu t dan posisi berpapasan.\n\nJawab:\nLangkah 1 — Posisi A: x_A = 4·t. Posisi B: x_B = 200 − 6·t.\nLangkah 2 — Berpapasan saat x_A = x_B: 4·t = 200 − 6·t → 10·t = 200 → t = 20 s\nLangkah 3 — Posisi: x_A = 4·20 = 80 m dari titik A.\nJadi mereka berpapasan setelah 20 s, pada jarak 80 m dari posisi awal A.\n\nContoh 3 — Kinematika dengan kalkulus.\nSebuah benda memiliki fungsi posisi x(t) = 5 + 3t − t^2 (meter, t dalam sekon). Tentukan v(t), a(t), dan kapan benda berhenti sesaat.\n\nDiketahui: x(t) = 5 + 3t − t^2.\nDitanya: v(t), a(t), dan t saat v = 0.\n\nJawab:\nLangkah 1 — Kecepatan: v = dx/dt = 3 − 2t (m/s)\nLangkah 2 — Percepatan: a = dv/dt = −2 m/s^2 (konstan)\nLangkah 3 — Berhenti sesaat saat v = 0: 3 − 2t = 0 → t = 1,5 s\nJadi v(t) = 3 − 2t, a(t) = −2 m/s^2, dan benda berhenti sesaat pada t = 1,5 s (titik balik).",
+    "latihan": [
+      "Sebuah mobil dari keadaan diam dipercepat 3 m/s^2 selama 6 sekon. Hitung kecepatan akhirnya dan jarak yang ditempuh.",
+      "Dua kereta tambang bergerak berlawanan arah pada rel lurus: A dari kiri dengan 4 m/s dan B dari kanan dengan 6 m/s, terpisah 200 m. Kapan dan di mana mereka berpapasan?",
+      "Sebuah benda memiliki fungsi posisi x(t) = 5 + 3t − t^2 (meter, t dalam sekon). Tentukan kecepatan dan percepatannya sebagai fungsi waktu, lalu kapan benda berhenti sesaat.",
+      "Sebuah motor bergerak 25 m/s lalu direm hingga 10 m/s dalam jarak 70 m. Hitung perlambatannya dan waktu yang dibutuhkan.",
+      "Diberikan a(t) = 4t (m/s^2) dengan syarat awal v_0 = 2 m/s dan x_0 = 0. Tentukan v(t) dan x(t) dengan integrasi.",
+      "Sebuah benda menempuh 20 m pada 4 sekon pertama dan 60 m pada 4 sekon berikutnya dengan percepatan tetap. Hitung percepatan dan kecepatan awalnya."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Motion Along a Straight Line",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "HyperPhysics — Motion",
+        "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-2.2",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 2,
+    "babTitle": "Kinematika Gerak Lurus",
+    "code": "2.2",
+    "title": "Gerak Jatuh Bebas",
+    "ringkasan": "Gerak jatuh bebas adalah kasus khusus GLBB di mana satu-satunya percepatan yang bekerja adalah percepatan gravitasi g, yang selalu mengarah ke bawah (menuju pusat Bumi). Nilai baku di permukaan Bumi adalah g = 9,8 m/s^2; untuk perhitungan cepat sering dipakai g ≈ 10 m/s^2. Syarat 'bebas' berarti gesekan udara diabaikan, sehingga satu-satunya pengaruh adalah gravitasi. Karena percepatannya konstan, semua rumus GLBB berlaku — cukup ganti a dengan g dan pilih arah acuan positif secara konsisten.\n\nFakta paling menarik dan sering mengejutkan: percepatan jatuh bebas tidak bergantung pada massa benda. Dalam kondisi hampa udara, bulu dan batu jatuh dengan percepatan yang sama dan menyentuh tanah bersamaan. Alasannya akan jelas di bab Dinamika (gaya berat sebanding massa, tetapi percepatan berbanding terbalik dengan massa, sehingga massa saling meniadakan). Di dunia nyata, hambatan udara membuat bulu jatuh lebih lambat; namun untuk benda padat yang cukup berat dan jarak jatuh yang tidak terlalu jauh, pengabaian hambatan udara memberi hasil yang akurat.\n\nKonvensi tanda sangat menentukan kebenaran jawaban. Pilihan yang lazim: untuk benda yang dijatuhkan, ambil arah ke bawah sebagai positif sehingga g bertanda positif dan v_0 = 0. Untuk benda yang dilempar ke atas, lebih nyaman mengambil arah ke atas sebagai positif sehingga g bertanda negatif (−9,8 m/s^2), kecepatan awal positif, dan benda melambat saat naik. Apa pun pilihanmu, yang penting adalah konsisten dalam satu soal. Kesalahan tanda adalah sumber kekeliruan nomor satu di topik ini.\n\nUntuk jatuh bebas murni (v_0 = 0), dua hasil penting: kecepatan saat menyentuh tanah v = √(2·g·h) dan waktu jatuh t = √(2·h / g), dengan h ketinggian awal. Perhatikan bahwa kecepatan bertambah seiring akar kuadrat ketinggian, sedangkan waktu juga demikian — melipatduakan ketinggian tidak melipatduakan waktu, melainkan menaikkannya dengan faktor √2 ≈ 1,41.\n\nUntuk gerak vertikal ke atas, benda melambat karena g melawan geraknya, berhenti sesaat di titik tertinggi (v = 0), lalu jatuh kembali dengan pola yang simetris. Ketinggian maksimum h_maks = v_0^2 / (2·g), waktu naik t_naik = v_0 / g. Karena simetri, waktu turun sama dengan waktu naik (jika kembali ke ketinggian awal yang sama), dan kelajuan saat kembali ke titik lempar sama besar dengan kelajuan awal. Konsep ini adalah jembatan langsung menuju gerak parabola di bab berikutnya, di mana gerak vertikal ini digabung dengan gerak horizontal beraturan.\n\nKesalahan umum: (1) mencampur tanda g positif dan negatif dalam satu soal; (2) mengira massa memengaruhi waktu jatuh; (3) lupa bahwa di titik puncak kecepatan nol tetapi percepatan tetap g (bukan nol); dan (4) memakai h sebagai jarak total padahal untuk gerak naik-turun perlu memisahkan fase naik dan fase turun.",
+    "rumus": [
+      "Jatuh bebas (v_0 = 0): v = g·t",
+      "Jatuh bebas (v_0 = 0): h = ½·g·t^2",
+      "Kecepatan saat menyentuh tanah: v = √(2·g·h)",
+      "Waktu jatuh: t = √(2·h / g)",
+      "Lempar ke atas — tinggi maks: h_maks = v_0^2 / (2·g)",
+      "Lempar ke atas — waktu naik: t_naik = v_0 / g",
+      "Lempar ke atas — waktu total (kembali ke titik lempar): t_total = 2·v_0 / g",
+      "Umum (arah ke atas positif): v = v_0 − g·t, y = v_0·t − ½·g·t^2"
+    ],
+    "contoh": "Contoh 1 — Batu dijatuhkan ke sumur.\nSebuah batu dijatuhkan tanpa kecepatan awal ke sumur tambang; terdengar batu menyentuh dasar 3 sekon kemudian. Abaikan waktu perambatan suara dan gesekan udara (g = 9,8 m/s^2). Berapa kedalaman sumur dan kelajuan batu saat menyentuh dasar?\n\nDiketahui: v_0 = 0; t = 3 s; g = 9,8 m/s^2.\nDitanya: kedalaman h dan kelajuan akhir v.\n\nJawab:\nLangkah 1 — Kedalaman: h = ½·g·t^2 = ½·9,8·9 = 44,1 m\nLangkah 2 — Kelajuan: v = g·t = 9,8·3 = 29,4 m/s\nLangkah 3 — Verifikasi: v = √(2·9,8·44,1) = √864,4 ≈ 29,4 m/s (cocok)\nJadi kedalaman ≈ 44,1 m dan kelajuan menyentuh dasar ≈ 29,4 m/s.\n\nContoh 2 — Bola dilempar ke atas.\nSebuah bola dilempar lurus ke atas dengan kecepatan awal 15 m/s (g = 10 m/s^2). Hitung ketinggian maksimum dan total waktu bola di udara sampai kembali ke titik lempar.\n\nDiketahui: v_0 = 15 m/s (ke atas +); g = 10 m/s^2.\nDitanya: h_maks dan t_total.\n\nJawab:\nLangkah 1 — Tinggi maks: h_maks = v_0^2 / (2·g) = 225 / 20 = 11,25 m\nLangkah 2 — Waktu naik: t_naik = v_0 / g = 15 / 10 = 1,5 s\nLangkah 3 — Waktu total (naik + turun): t_total = 2·t_naik = 3 s\nJadi ketinggian maksimum 11,25 m dan bola melayang selama 3 sekon.\n\nContoh 3 — Selisih jarak dua batu.\nDua batu dijatuhkan dari ketinggian sama; batu kedua dilepas 1 sekon setelah batu pertama (g = 10 m/s^2). Berapa jarak antar keduanya saat batu pertama sudah jatuh 3 sekon?\n\nDiketahui: batu-1 jatuh t1 = 3 s; batu-2 jatuh t2 = 3 − 1 = 2 s; g = 10 m/s^2; v_0 = 0.\nDitanya: selisih jarak Δh.\n\nJawab:\nLangkah 1 — Jarak batu-1: h1 = ½·10·3^2 = 45 m\nLangkah 2 — Jarak batu-2: h2 = ½·10·2^2 = 20 m\nLangkah 3 — Selisih: Δh = 45 − 20 = 25 m\nJadi kedua batu terpisah sejauh 25 m pada saat itu.",
+    "latihan": [
+      "Sebuah bola dilempar lurus ke atas dengan kecepatan awal 15 m/s (g = 10 m/s^2). Hitung ketinggian maksimum dan total waktu bola di udara sampai kembali ke titik lempar.",
+      "Sebuah benda dijatuhkan dari gedung setinggi 80 m. Hitung waktu jatuh dan kecepatan saat menyentuh tanah (g = 10 m/s^2).",
+      "Dua batu dijatuhkan dari ketinggian sama, batu kedua dilepas 1 sekon setelah batu pertama. Berapa jarak antar keduanya setelah batu pertama jatuh selama 3 sekon?",
+      "Sebuah bola dilempar ke atas dari atap setinggi 25 m dengan kecepatan 20 m/s. Hitung waktu sampai bola mencapai tanah (g = 10 m/s^2).",
+      "Sebuah benda jatuh bebas menempuh setengah dari total ketinggiannya pada 1 sekon terakhir sebelum menyentuh tanah. Tentukan total waktu dan ketinggian jatuhnya (g = 10 m/s^2).",
+      "Sebuah batu dilempar ke bawah dengan kecepatan awal 5 m/s dari ketinggian 45 m. Hitung waktu jatuh dan kelajuan saat menyentuh tanah (g = 10 m/s^2)."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Free Fall",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "MIT OCW 8.01SC — Kinematics",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-3.1",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 3,
+    "babTitle": "Gerak Dua Dimensi",
+    "code": "3.1",
+    "title": "Gerak Parabola (Peluru)",
+    "ringkasan": "Gerak parabola (gerak peluru) adalah gerak dua dimensi di dekat permukaan Bumi yang bisa dipecah menjadi dua gerak sederhana yang saling bebas: gerak horizontal sepanjang sumbu-x yang berupa GLB (kecepatan konstan karena tak ada gaya horizontal), dan gerak vertikal sepanjang sumbu-y yang berupa GLBB/jatuh bebas dengan percepatan g ke bawah. Prinsip kebebasan (independensi) gerak inilah kunci penyelesaiannya: kedua sumbu diperlakukan sebagai dua soal kinematika satu dimensi yang terpisah, dihubungkan hanya oleh satu variabel bersama, yaitu waktu t. Waktu yang sama berlaku di kedua sumbu.\n\nJika sebuah benda dilempar dengan kecepatan awal v_0 pada sudut elevasi θ terhadap horizontal, komponen kecepatan awalnya adalah v_0x = v_0·cos θ dan v_0y = v_0·sin θ. Komponen horizontal v_0x tetap konstan sepanjang gerak (a_x = 0), sedangkan komponen vertikal berubah karena gravitasi. Persamaan geraknya: pada sumbu-x, x = v_0·cos θ · t; pada sumbu-y, y = v_0·sin θ · t − ½·g·t^2 dan v_y = v_0·sin θ − g·t. Perhatikan bahwa kecepatan sesaat di titik mana pun adalah resultan v_x dan v_y, dan arah geraknya (kemiringan lintasan) terus berubah walaupun v_x tetap.\n\nDi titik tertinggi lintasan, komponen kecepatan vertikal menjadi nol (v_y = 0), tetapi komponen horizontal v_x tetap ada — jadi benda tidak benar-benar berhenti, hanya berhenti naik. Dari syarat v_y = 0 diperoleh waktu mencapai puncak t_puncak = v_0·sin θ / g, dan ketinggian maksimum h_maks = (v_0·sin θ)^2 / (2·g). Karena lintasan simetris (untuk pendaratan pada ketinggian sama dengan titik lempar), waktu total di udara adalah dua kali waktu puncak.\n\nJarak mendatar yang ditempuh sampai kembali ke ketinggian awal disebut jangkauan (range): R = v_0^2·sin(2θ) / g. Dari bentuk sin(2θ) ini muncul dua fakta penting. Pertama, jangkauan maksimum terjadi saat 2θ = 90°, yaitu θ = 45°. Kedua, dua sudut yang saling berkomplemen (misalnya 30° dan 60°, atau 20° dan 70°) menghasilkan jangkauan yang sama, karena sin(2·30°) = sin 60° = sin 120° = sin(2·60°). Ini berguna untuk memeriksa kewajaran hasil dan memahami mengapa ada dua sudut tembak untuk mencapai sasaran yang sama.\n\nKonsep ini terpakai nyata di pertambangan dan rekayasa: memperkirakan lintasan jatuh material dari ujung ban berjalan (conveyor), jangkauan semburan air atau lumpur, serta desain corong dan chute. Selalu ingat bahwa lintasan melengkung itu murni akibat kombinasi gerak-x seragam dan gerak-y dipercepat — tidak ada 'gaya melengkung' apa pun; satu-satunya gaya (mengabaikan udara) adalah gravitasi ke bawah.\n\nKesalahan umum: (1) memberi percepatan pada sumbu-x padahal a_x = 0; (2) mengira v = 0 di titik puncak (yang nol hanya v_y); (3) memakai rumus jangkauan R = v_0^2·sin(2θ)/g padahal titik pendaratan tidak setinggi titik lempar (untuk kasus itu harus lewat persamaan gerak lengkap); dan (4) tertukar sin dan cos pada komponen awal.",
+    "rumus": [
+      "Komponen awal: v_0x = v_0·cos θ, v_0y = v_0·sin θ",
+      "Posisi-x (GLB): x = v_0·cos θ · t",
+      "Posisi-y (GLBB): y = v_0·sin θ · t − ½·g·t^2",
+      "Kecepatan-x: v_x = v_0·cos θ (konstan)",
+      "Kecepatan-y: v_y = v_0·sin θ − g·t",
+      "Waktu ke puncak: t_puncak = v_0·sin θ / g",
+      "Tinggi maksimum: h_maks = (v_0·sin θ)^2 / (2·g)",
+      "Jangkauan (pendaratan setinggi lemparan): R = v_0^2·sin(2θ) / g",
+      "Jangkauan maksimum: pada θ = 45°"
+    ],
+    "contoh": "Contoh 1 — Lemparan dari tanah.\nSebuah bola dilempar dari tanah dengan v_0 = 20 m/s pada sudut 30° (g = 10 m/s^2). Tentukan ketinggian maksimum, waktu ke puncak, dan jangkauan mendatar.\n\nDiketahui: v_0 = 20 m/s; θ = 30°; g = 10 m/s^2.\nDitanya: h_maks, t_puncak, R.\n\nJawab:\nLangkah 1 — Komponen awal: v_0x = 20·cos 30° = 17,3 m/s; v_0y = 20·sin 30° = 10 m/s\nLangkah 2 — Waktu puncak: t_puncak = v_0y / g = 10/10 = 1 s\nLangkah 3 — Tinggi maks: h_maks = v_0y^2 / (2g) = 100/20 = 5 m\nLangkah 4 — Jangkauan (t_total = 2 s): R = v_0x·t_total = 17,3·2 = 34,6 m\n(cek: R = v_0^2·sin 60°/g = 400·0,866/10 = 34,6 m, cocok)\nJadi h_maks = 5 m, t_puncak = 1 s, R ≈ 34,6 m.\n\nContoh 2 — Lemparan horizontal dari meja.\nSebuah bola dilempar horizontal (θ = 0°) dari tepi meja setinggi 1,25 m dengan kelajuan 4 m/s (g = 10 m/s^2). Berapa jauh dari kaki meja bola mendarat?\n\nDiketahui: h = 1,25 m; v_0x = 4 m/s; v_0y = 0; g = 10 m/s^2.\nDitanya: jarak horizontal x.\n\nJawab:\nLangkah 1 — Waktu jatuh (gerak vertikal, jatuh bebas): h = ½·g·t^2 → 1,25 = 5·t^2 → t^2 = 0,25 → t = 0,5 s\nLangkah 2 — Jarak horizontal (GLB): x = v_0x·t = 4·0,5 = 2 m\nJadi bola mendarat 2 m dari kaki meja.\n\nContoh 3 — Tembakan bersudut.\nSebuah peluru ditembakkan dengan v_0 = 50 m/s pada sudut 53° (g = 10 m/s^2, sin 53° ≈ 0,8; cos 53° ≈ 0,6). Hitung ketinggian maksimum dan jangkauan mendatar.\n\nDiketahui: v_0 = 50 m/s; θ = 53°; g = 10 m/s^2.\nDitanya: h_maks dan R.\n\nJawab:\nLangkah 1 — Komponen: v_0x = 50·0,6 = 30 m/s; v_0y = 50·0,8 = 40 m/s\nLangkah 2 — Tinggi maks: h_maks = v_0y^2/(2g) = 1600/20 = 80 m\nLangkah 3 — Waktu total: t = 2·v_0y/g = 80/10 = 8 s\nLangkah 4 — Jangkauan: R = v_0x·t = 30·8 = 240 m\nJadi ketinggian maksimum 80 m dan jangkauan 240 m.",
+    "latihan": [
+      "Sebuah peluru ditembakkan dengan kecepatan 50 m/s pada sudut 53° terhadap horizontal (g = 10 m/s^2). Hitung ketinggian maksimum dan jangkauan mendatarnya.",
+      "Sebuah bola dilempar horizontal (θ = 0°) dari tepi meja setinggi 1,25 m dengan kelajuan 4 m/s. Berapa jauh dari kaki meja bola mendarat? (g = 10 m/s^2)",
+      "Buktikan bahwa untuk kecepatan awal tetap, jangkauan pada sudut 30° sama dengan jangkauan pada sudut 60°. Jelaskan alasannya menggunakan rumus jangkauan.",
+      "Sebuah bola dilempar dengan v_0 = 25 m/s pada sudut 37°. Tentukan posisi (x, y) bola pada t = 2 s (g = 10 m/s^2, sin 37° ≈ 0,6; cos 37° ≈ 0,8).",
+      "Material terlempar horizontal dari ujung conveyor setinggi 3,2 m dengan kelajuan 6 m/s. Hitung jarak jatuhnya dari kaki conveyor dan kelajuan saat menyentuh tanah (g = 10 m/s^2).",
+      "Sebuah peluru mencapai jangkauan maksimum 500 m. Tentukan kecepatan awal tembakannya (g = 10 m/s^2)."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Projectile Motion",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "HyperPhysics — Trajectory",
+        "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-3.2",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 3,
+    "babTitle": "Gerak Dua Dimensi",
+    "code": "3.2",
+    "title": "Gerak Melingkar Beraturan",
+    "ringkasan": "Gerak melingkar beraturan (GMB) adalah gerak sebuah benda pada lintasan lingkaran dengan kelajuan tetap. Walaupun kelajuan (besar kecepatan) konstan, kecepatan sebagai vektor selalu berubah karena arahnya terus-menerus berputar mengikuti lingkaran. Karena percepatan adalah laju perubahan kecepatan (termasuk arahnya), maka benda dalam GMB selalu dipercepat meski lajunya tetap. Percepatan ini disebut percepatan sentripetal, dan arahnya selalu menuju pusat lingkaran, tegak lurus terhadap kecepatan. Inilah gagasan yang sering membingungkan: 'bergerak dengan laju tetap' tidak sama dengan 'tanpa percepatan'.\n\nUntuk menggambarkan gerak melingkar dipakai besaran sudut. Periode T adalah waktu untuk satu putaran penuh (satuan sekon); frekuensi f = 1/T adalah jumlah putaran per sekon (satuan hertz, Hz); dan kecepatan sudut ω = 2π/T = 2π·f menyatakan sudut yang disapu per satuan waktu (satuan rad/s). Satu putaran penuh setara dengan 2π radian atau 360°. Kelajuan linear titik yang berputar terhubung dengan kecepatan sudut lewat v = ω·R, dengan R jari-jari lintasan. Konsekuensinya: pada benda tegar yang berputar (semua titik punya ω sama), titik yang lebih jauh dari pusat bergerak lebih cepat secara linear.\n\nBesar percepatan sentripetal adalah a_s = v^2 / R = ω^2·R, selalu menunjuk ke pusat. Bentuk v^2/R menunjukkan bahwa makin cepat benda atau makin kecil jari-jari, makin besar percepatan yang dibutuhkan. Menurut Hukum II Newton, percepatan ini menuntut adanya gaya total yang mengarah ke pusat, disebut gaya sentripetal: F_s = m·a_s = m·v^2 / R = m·ω^2·R. Satuannya newton (N).\n\nPoin konseptual paling penting: gaya sentripetal BUKAN jenis gaya baru. Ia adalah nama peran, bukan nama gaya. Gaya nyata apa pun bisa berperan sebagai gaya sentripetal: tegangan tali pada bandul yang diputar, gaya gesek ban terhadap aspal saat mobil menikung, gaya normal dinding pada mobil di tikungan miring, atau gaya gravitasi yang menahan satelit di orbit. Ketika kamu menganalisis GMB, tugasmu adalah mengidentifikasi gaya nyata mana yang menyediakan m·v^2/R itu.\n\nKesalahpahaman klasik adalah 'gaya sentrifugal' yang seolah melempar benda keluar. Sebenarnya, ketika mobil menikung, tubuhmu cenderung terus bergerak lurus karena inersia (Hukum I Newton), sementara pintu mobil mendorongmu ke dalam mengikuti tikungan. Sensasi 'terlempar keluar' hanyalah kelembaman, bukan gaya nyata yang mengarah keluar. Memahami hal ini penting untuk analisis nyata: kestabilan kendaraan di tikungan jalan tambang, kecepatan aman berkendara, serta desain mesin dan cakram berputar agar tidak melebihi batas gaya yang mampu ditahan bahannya.\n\nKesalahan umum: (1) mengira tak ada percepatan karena laju tetap; (2) menganggap gaya sentrifugal sebagai gaya nyata; (3) tertukar antara rpm (putaran per menit) dan rad/s saat menghitung ω — ingat 1 rpm = 2π/60 rad/s; dan (4) lupa bahwa gaya sentripetal adalah resultan gaya-gaya nyata, bukan gaya tambahan yang berdiri sendiri.",
+    "rumus": [
+      "Periode & frekuensi: f = 1/T (satuan Hz)",
+      "Kecepatan sudut: ω = 2π/T = 2π·f (satuan rad/s)",
+      "Konversi rpm: ω = (rpm × 2π) / 60 rad/s",
+      "Kelajuan linear: v = ω·R",
+      "Percepatan sentripetal: a_s = v^2 / R = ω^2·R (menuju pusat)",
+      "Gaya sentripetal: F_s = m·v^2 / R = m·ω^2·R",
+      "Sudut tempuh: θ = ω·t (rad)"
+    ],
+    "contoh": "Contoh 1 — Batu diputar dengan tali.\nSebuah batu 0,5 kg diputar horizontal dengan tali 1,2 m dan menempuh 2 putaran per sekon. Anggap tali horizontal sehingga tegangan tali seluruhnya menyediakan gaya sentripetal. Tentukan kelajuan linear dan tegangan tali.\n\nDiketahui: m = 0,5 kg; R = 1,2 m; f = 2 Hz.\nDitanya: kelajuan v dan tegangan T.\n\nJawab:\nLangkah 1 — Kecepatan sudut: ω = 2π·f = 4π ≈ 12,57 rad/s\nLangkah 2 — Kelajuan linear: v = ω·R = 12,57·1,2 ≈ 15,1 m/s\nLangkah 3 — Percepatan sentripetal: a_s = v^2/R = 15,1^2/1,2 ≈ 190 m/s^2\nLangkah 4 — Tegangan (= gaya sentripetal): T = m·a_s = 0,5·190 = 95 N\nJadi kelajuan ≈ 15,1 m/s dan tegangan tali ≈ 95 N.\n\nContoh 2 — Mobil menikung pada jalan datar.\nSebuah mobil 1200 kg menikung pada jalan datar berjari-jari 50 m dengan kelajuan 15 m/s. Berapa gaya gesek yang diperlukan agar tidak tergelincir?\n\nDiketahui: m = 1200 kg; R = 50 m; v = 15 m/s.\nDitanya: gaya gesek f (berperan sebagai gaya sentripetal).\n\nJawab:\nLangkah 1 — Gaya sentripetal yang dibutuhkan: F_s = m·v^2/R\nLangkah 2 — Substitusi: F_s = 1200·15^2/50 = 1200·225/50 = 5400 N\nLangkah 3 — Gaya gesek harus menyediakan gaya ini: f = 5400 N\nJadi gaya gesek minimum yang diperlukan 5400 N ke arah pusat tikungan.\n\nContoh 3 — Konversi rpm dan perbandingan dua titik.\nSebuah roda gerinda berputar 300 rpm. Hitung ω dalam rad/s dan kelajuan linear titik di tepi bila jari-jarinya 0,15 m.\n\nDiketahui: 300 rpm; R = 0,15 m.\nDitanya: ω dan v.\n\nJawab:\nLangkah 1 — Konversi: ω = 300·2π/60 = 10π ≈ 31,4 rad/s\nLangkah 2 — Kelajuan tepi: v = ω·R = 31,4·0,15 ≈ 4,71 m/s\nJadi kecepatan sudut ≈ 31,4 rad/s dan kelajuan tepi ≈ 4,71 m/s.",
+    "latihan": [
+      "Sebuah roda gerinda berputar 300 rpm. Hitung kecepatan sudutnya dalam rad/s dan kelajuan linear titik di tepi bila jari-jarinya 0,15 m.",
+      "Sebuah mobil 1200 kg menikung pada jalan datar berjari-jari 50 m dengan kelajuan 15 m/s. Berapa gaya gesek yang diperlukan agar mobil tidak tergelincir keluar?",
+      "Dua titik pada sebuah cakram berputar berada di jari-jari 10 cm dan 25 cm dari pusat. Bandingkan kecepatan sudut dan kelajuan linear kedua titik tersebut.",
+      "Sebuah bandul konis (tali membentuk sudut dengan vertikal) bermassa 0,3 kg berputar horizontal berjari-jari 0,4 m dengan periode 1,5 s. Hitung kelajuan dan percepatan sentripetalnya.",
+      "Sebuah satelit mengelilingi Bumi pada jari-jari orbit 7,0 × 10^6 m dengan kelajuan 7500 m/s. Hitung percepatan sentripetalnya.",
+      "Sebuah ember air diputar vertikal dengan tali 1 m. Berapa kelajuan minimum di titik tertinggi agar air tidak tumpah? (g = 10 m/s^2)"
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Motion in Two Dimensions",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "HyperPhysics — Circular Motion",
+        "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-4.1",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 4,
+    "babTitle": "Dinamika: Hukum Newton",
+    "code": "4.1",
+    "title": "Tiga Hukum Newton & Jenis Gaya",
+    "ringkasan": "Kalau kinematika menjawab pertanyaan 'bagaimana benda bergerak', maka dinamika menjawab 'mengapa benda bergerak atau berhenti begitu'. Jawaban lengkapnya terangkum dalam tiga Hukum Newton, fondasi seluruh mekanika klasik. Hukum-hukum ini menghubungkan gaya (penyebab) dengan perubahan gerak (akibat), dan menjadi alat utama untuk merancang segala hal dari lift tambang sampai penyangga terowongan.\n\nHukum I Newton (hukum kelembaman atau inersia) menyatakan: sebuah benda akan tetap diam atau tetap bergerak lurus beraturan selama resultan gaya yang bekerja padanya nol (ΣF = 0). Dengan kata lain, benda 'malas' mengubah keadaan geraknya; perubahan hanya terjadi bila ada gaya total. Inilah yang menjelaskan mengapa penumpang terdorong ke depan saat mobil direm mendadak — tubuh cenderung mempertahankan geraknya. Inersia adalah sifat bawaan materi yang berkaitan langsung dengan massanya.\n\nHukum II Newton adalah inti kuantitatif dinamika: ΣF = m·a. Percepatan sebuah benda berbanding lurus dengan resultan gaya dan berbanding terbalik dengan massanya, serta searah dengan resultan gaya. Karena gaya dan percepatan adalah vektor, dalam praktik persamaan ini dipecah per sumbu: ΣF_x = m·a_x dan ΣF_y = m·a_y. Satuan gaya adalah newton, dengan 1 N = 1 kg·m/s^2, yaitu gaya yang memberi percepatan 1 m/s^2 pada massa 1 kg. Dari sini juga jelas mengapa massa besar butuh gaya besar untuk percepatan yang sama.\n\nHukum III Newton (aksi-reaksi) menyatakan: jika benda A mengerjakan gaya pada benda B, maka benda B mengerjakan gaya yang sama besar tetapi berlawanan arah pada benda A. Hal kritis yang sering keliru dipahami: pasangan gaya aksi-reaksi bekerja pada dua benda yang BERBEDA, sehingga tidak pernah saling meniadakan pada satu benda. Kaki mendorong tanah ke belakang (aksi), tanah mendorong kaki ke depan (reaksi) — itulah cara kita berjalan. Roket menyemburkan gas ke belakang, gas mendorong roket ke depan.\n\nAgar Hukum Newton bisa diterapkan, kamu harus mengenali jenis-jenis gaya. Gaya berat w = m·g selalu mengarah ke bawah (ke pusat Bumi). Gaya normal N adalah gaya kontak yang dikerjakan permukaan tegak lurus terhadap dirinya; besarnya menyesuaikan agar benda tidak menembus permukaan, dan tidak selalu sama dengan berat. Gaya gesek f melawan gerak atau kecenderungan gerak: gesekan statis f_s ≤ μ_s·N mencegah benda mulai bergerak (nilainya menyesuaikan sampai batas maksimum μ_s·N), sedangkan gesekan kinetis f_k = μ_k·N bekerja saat benda sudah bergerak (biasanya μ_k < μ_s). Ada pula tegangan tali T yang selalu menarik sepanjang tali.\n\nAlat andalan untuk menyelesaikan soal dinamika adalah diagram gaya bebas (free body diagram, FBD): gambar benda sebagai satu titik, lalu tarik semua gaya yang bekerja PADANYA (bukan gaya yang dikerjakan olehnya). Tetapkan sumbu koordinat, uraikan gaya miring ke komponen, lalu terapkan ΣF_x = m·a_x dan ΣF_y = m·a_y. Kesalahan umum: (1) memasukkan gaya reaksi yang bekerja pada benda lain ke dalam FBD; (2) mengira gaya normal selalu sama dengan berat; (3) memakai f = μ·N untuk gesekan statis padahal itu hanya nilai maksimum; dan (4) lupa bahwa ΣF adalah resultan, bukan salah satu gaya saja.",
+    "rumus": [
+      "Hukum I: ΣF = 0 → a = 0 (benda diam atau GLB)",
+      "Hukum II: ΣF = m·a",
+      "Hukum II per sumbu: ΣF_x = m·a_x, ΣF_y = m·a_y",
+      "Hukum III: F_aksi = −F_reaksi (bekerja pada benda berbeda)",
+      "Gaya berat: w = m·g (satuan N)",
+      "Gaya gesek statis maksimum: f_s(maks) = μ_s·N",
+      "Gaya gesek kinetis: f_k = μ_k·N",
+      "Gaya normal (bidang datar tanpa gaya vertikal lain): N = m·g"
+    ],
+    "contoh": "Contoh 1 — Balok ditarik dengan gesekan.\nSebuah balok bijih 10 kg di lantai datar ditarik gaya horizontal 40 N; μ_k = 0,25 (g = 9,8 m/s^2). Tentukan percepatan balok.\n\nDiketahui: m = 10 kg; F = 40 N; μ_k = 0,25; g = 9,8 m/s^2.\nDitanya: percepatan a.\n\nJawab:\nLangkah 1 — Sumbu vertikal: N − w = 0 → N = m·g = 98 N\nLangkah 2 — Gaya gesek: f_k = μ_k·N = 0,25·98 = 24,5 N\nLangkah 3 — Hukum II horizontal: F − f_k = m·a → 40 − 24,5 = 10·a → 15,5 = 10·a\nLangkah 4 — Percepatan: a = 1,55 m/s^2\nJadi balok dipercepat 1,55 m/s^2 searah gaya tarik.\n\nContoh 2 — Gaya minimum untuk mulai bergerak.\nSebuah balok 8 kg diam di lantai dengan μ_s = 0,4 (g = 10 m/s^2). Berapa gaya horizontal minimum agar balok tepat mulai bergerak?\n\nDiketahui: m = 8 kg; μ_s = 0,4; g = 10 m/s^2.\nDitanya: gaya minimum F_min.\n\nJawab:\nLangkah 1 — Gaya normal: N = m·g = 80 N\nLangkah 2 — Gesekan statis maksimum: f_s(maks) = μ_s·N = 0,4·80 = 32 N\nLangkah 3 — Agar tepat bergerak, gaya harus menyamai gesekan statis maksimum: F_min = 32 N\nJadi diperlukan gaya minimal 32 N.\n\nContoh 3 — Dorongan bersudut ke bawah.\nSebuah peti 20 kg didorong gaya 100 N yang membentuk 30° di bawah horizontal; μ_k = 0,3 (g = 10 m/s^2). Hitung percepatan peti.\n\nDiketahui: m = 20 kg; F = 100 N; θ = 30° di bawah horizontal; μ_k = 0,3; g = 10 m/s^2.\nDitanya: percepatan a.\n\nJawab:\nLangkah 1 — Komponen gaya: F_x = 100·cos 30° = 86,6 N; F_y = 100·sin 30° = 50 N (ke bawah)\nLangkah 2 — Sumbu vertikal: N = m·g + F_y = 200 + 50 = 250 N (dorongan menekan ke bawah menambah N)\nLangkah 3 — Gesekan: f_k = μ_k·N = 0,3·250 = 75 N\nLangkah 4 — Hukum II horizontal: F_x − f_k = m·a → 86,6 − 75 = 20·a → 11,6 = 20·a → a = 0,58 m/s^2\nJadi percepatan peti ≈ 0,58 m/s^2.",
+    "latihan": [
+      "Sebuah benda 5 kg didorong pada lantai licin (tanpa gesekan) dengan gaya 20 N horizontal. Hitung percepatannya dan gaya normal dari lantai (g = 10 m/s^2).",
+      "Sebuah balok 8 kg diam di lantai dengan μ_s = 0,4. Berapa gaya horizontal minimum agar balok tepat mulai bergerak? (g = 10 m/s^2)",
+      "Sebuah peti 20 kg didorong dengan gaya 100 N yang membentuk sudut 30° di bawah horizontal. Jika μ_k = 0,3, hitung percepatan peti. (g = 10 m/s^2)",
+      "Sebuah lift bermassa 500 kg dipercepat ke atas 2 m/s^2. Hitung tegangan kabel penariknya (g = 10 m/s^2).",
+      "Sebuah balok 6 kg ditarik gaya 40 N pada sudut 37° di atas horizontal di lantai dengan μ_k = 0,2. Hitung gaya normal dan percepatan balok (g = 10 m/s^2).",
+      "Jelaskan dengan Hukum III Newton mengapa seseorang bisa mendorong perahu menjauh dari dermaga hanya dengan mendorong dermaga."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Newton's Laws of Motion",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "MIT OCW 8.01SC — Newton's Laws",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-4.2",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 4,
+    "babTitle": "Dinamika: Hukum Newton",
+    "code": "4.2",
+    "title": "Bidang Miring & Sistem Tegangan Tali",
+    "ringkasan": "Banyak persoalan di pertambangan dan rekayasa melibatkan bidang miring: material meluncur di talang (chute) miring, lori pada rel menanjak, atau bongkahan pada lereng. Trik kunci menyelesaikan soal bidang miring adalah memilih sistem koordinat yang dimiringkan mengikuti bidang — sumbu-x sejajar permukaan miring dan sumbu-y tegak lurus permukaan. Dengan pilihan ini, percepatan benda (yang meluncur sepanjang bidang) hanya muncul di sumbu-x, sedangkan pada sumbu-y benda setimbang (a_y = 0). Ini jauh menyederhanakan persamaan dibanding memakai sumbu horizontal-vertikal biasa.\n\nPada bidang miring bersudut θ terhadap horizontal, satu-satunya gaya yang miring terhadap sumbu baru adalah gaya berat w = m·g (yang tetap vertikal ke bawah). Berat diuraikan menjadi dua komponen: komponen sejajar bidang (menarik benda menuruni lereng) sebesar w·sin θ = m·g·sin θ, dan komponen tegak lurus bidang (menekan benda ke permukaan) sebesar w·cos θ = m·g·cos θ. Perhatikan pola pentingnya: komponen sepanjang lereng memakai sin θ, komponen tegak lurus memakai cos θ. Gaya normal menyeimbangkan komponen tegak lurus, sehingga N = m·g·cos θ (jika tidak ada gaya lain tegak lurus bidang). Untuk balok meluncur tanpa gesekan, satu-satunya gaya sepanjang bidang adalah m·g·sin θ, sehingga percepatannya a = g·sin θ — perhatikan massa lenyap, seperti pada jatuh bebas.\n\nBila ada gesekan, gaya gesek bekerja sepanjang bidang melawan arah gerak, besarnya f = μ·N = μ·m·g·cos θ. Untuk balok yang meluncur turun, percepatannya berkurang: a = g·(sin θ − μ·cos θ). Ada kasus penting: jika sin θ ≤ μ_s·cos θ, yang setara dengan tan θ ≤ μ_s, maka komponen berat sepanjang lereng tidak cukup mengalahkan gesekan statis, sehingga benda tetap diam betapapun. Sudut θ yang membuat tan θ = μ_s disebut sudut kritis atau sudut kelongsoran — konsep yang mendasari analisis kestabilan lereng tambang dan timbunan material.\n\nSistem katrol dan tegangan tali menghubungkan dua benda atau lebih sehingga geraknya saling terkait. Untuk tali ideal (tak bermassa dan tak mulur) yang melewati katrol licin (tanpa gesekan dan tak bermassa), tegangan tali sama besar di seluruh bagian tali, dan benda-benda yang terhubung memiliki percepatan dengan besar yang sama (karena tali tak mulur). Teknik penyelesaiannya sistematis: (1) buat diagram gaya bebas untuk tiap benda secara terpisah; (2) tetapkan satu arah gerak sebagai positif dan patuhi untuk semua benda sesuai keterhubungannya; (3) tulis Hukum II untuk masing-masing benda; (4) selesaikan sistem persamaan simultan untuk mendapat a dan T.\n\nContoh khas adalah mesin Atwood (dua massa tergantung di dua sisi katrol) dan sistem balok-di-meja yang menarik balok tergantung. Strategi praktis: tulis persamaan untuk benda yang cenderung 'turun' dengan berat sebagai penggerak dan tegangan sebagai penahan, dan untuk benda yang 'ditarik' dengan tegangan sebagai penggerak. Selalu cek kewajaran: percepatan harus lebih kecil dari g, dan tegangan harus berada di antara berat kedua benda.\n\nKesalahan umum: (1) tertukar sin dan cos pada komponen berat di bidang miring; (2) mengira N = m·g pada bidang miring (padahal N = m·g·cos θ); (3) memberi percepatan berbeda pada benda-benda yang terhubung tali tak mulur; dan (4) tidak konsisten menentukan arah positif untuk sistem multi-benda.",
+    "rumus": [
+      "Komponen berat sejajar bidang: w_sejajar = m·g·sin θ",
+      "Komponen berat tegak lurus bidang: w_tegak = m·g·cos θ",
+      "Gaya normal di bidang miring: N = m·g·cos θ",
+      "Luncur tanpa gesekan: a = g·sin θ",
+      "Luncur dengan gesekan (turun): a = g·(sin θ − μ_k·cos θ)",
+      "Syarat benda tetap diam (sudut kritis): tan θ ≤ μ_s",
+      "Mesin Atwood (dua massa gantung): a = (m2 − m1)·g / (m1 + m2)",
+      "Tegangan mesin Atwood: T = 2·m1·m2·g / (m1 + m2)"
+    ],
+    "contoh": "Contoh 1 — Balok di meja menarik balok gantung.\nBalok m1 = 3 kg di meja licin dihubungkan tali via katrol licin ke balok m2 = 2 kg yang tergantung (g = 10 m/s^2). Tentukan percepatan sistem dan tegangan tali.\n\nDiketahui: m1 = 3 kg (meja licin); m2 = 2 kg (gantung); g = 10 m/s^2.\nDitanya: a dan T.\n\nJawab:\nLangkah 1 — FBD m2 (arah turun positif): m2·g − T = m2·a → 20 − T = 2a\nLangkah 2 — FBD m1 (ditarik T): T = m1·a → T = 3a\nLangkah 3 — Substitusi: 20 − 3a = 2a → 20 = 5a → a = 4 m/s^2\nLangkah 4 — Tegangan: T = 3·4 = 12 N (cek: 20 − 12 = 8 = 2·4 ✓)\nJadi percepatan 4 m/s^2 dan tegangan 12 N.\n\nContoh 2 — Meluncur di bidang miring dengan gesekan.\nSebuah balok 6 kg meluncur menuruni bidang miring 37° dengan μ_k = 0,2 (g = 10 m/s^2, sin 37° = 0,6; cos 37° = 0,8). Tentukan percepatannya.\n\nDiketahui: m = 6 kg; θ = 37°; μ_k = 0,2; g = 10 m/s^2.\nDitanya: percepatan a.\n\nJawab:\nLangkah 1 — Percepatan luncur dengan gesekan: a = g·(sin θ − μ_k·cos θ)\nLangkah 2 — Substitusi: a = 10·(0,6 − 0,2·0,8) = 10·(0,6 − 0,16) = 10·0,44\nLangkah 3 — Hasil: a = 4,4 m/s^2\nJadi balok meluncur turun dengan percepatan 4,4 m/s^2.\n\nContoh 3 — Mesin Atwood.\nDua balok 5 kg dan 3 kg digantung pada dua sisi katrol licin (g = 10 m/s^2). Hitung percepatan sistem dan tegangan tali.\n\nDiketahui: m1 = 5 kg; m2 = 3 kg; g = 10 m/s^2.\nDitanya: a dan T.\n\nJawab:\nLangkah 1 — Percepatan: a = (m1 − m2)·g/(m1 + m2) = (5 − 3)·10/8 = 20/8 = 2,5 m/s^2\nLangkah 2 — Tegangan: T = 2·m1·m2·g/(m1 + m2) = 2·5·3·10/8 = 300/8 = 37,5 N\nLangkah 3 — Cek pada m1 (turun): m1·g − T = 50 − 37,5 = 12,5 = 5·2,5 ✓\nJadi percepatan sistem 2,5 m/s^2 dan tegangan tali 37,5 N.",
+    "latihan": [
+      "Sebuah balok 4 kg meluncur menuruni bidang miring 30° yang licin. Hitung percepatannya dan gaya normal yang bekerja (g = 10 m/s^2).",
+      "Sebuah balok 6 kg diletakkan pada bidang miring 37° dengan μ_k = 0,2. Tentukan percepatan balok saat meluncur turun (g = 10 m/s^2).",
+      "Dua balok 5 kg dan 3 kg digantung pada dua sisi katrol licin (mesin Atwood). Hitung percepatan sistem dan tegangan tali (g = 10 m/s^2).",
+      "Sebuah balok berada pada bidang miring yang sudut kemiringannya dinaikkan perlahan. Balok mulai meluncur saat sudut 27°. Tentukan koefisien gesek statis antara balok dan bidang.",
+      "Balok m1 = 4 kg pada bidang miring 30° kasar (μ_k = 0,25) dihubungkan tali via katrol ke balok m2 = 3 kg yang tergantung. Tentukan arah gerak dan percepatan sistem (g = 10 m/s^2).",
+      "Sebuah peti 10 kg didorong ke atas bidang miring 20° dengan gaya 80 N sejajar bidang; μ_k = 0,15. Hitung percepatannya (g = 10 m/s^2)."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Applications of Newton's Laws",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "HyperPhysics — Inclined Plane & Pulley",
+        "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-5.1",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 5,
+    "babTitle": "Usaha & Energi",
+    "code": "5.1",
+    "title": "Usaha, Energi & Teorema Usaha-Energi",
+    "ringkasan": "Kata 'usaha' dalam fisika punya makna yang jauh lebih spesifik daripada dalam bahasa sehari-hari. Dalam fisika, usaha (work) dilakukan hanya ketika sebuah gaya menyebabkan perpindahan pada benda. Untuk gaya konstan F yang membentuk sudut θ terhadap arah perpindahan s, usaha didefinisikan sebagai W = F·s·cos θ (satuan joule, 1 J = 1 N·m). Faktor cos θ sangat menentukan: hanya komponen gaya yang searah perpindahan yang melakukan usaha. Jika gaya tegak lurus perpindahan (θ = 90°, cos 90° = 0), usahanya nol — inilah alasan gaya sentripetal dan gaya normal umumnya tidak melakukan usaha, dan mengapa membawa tas berjalan mendatar (gaya angkat vertikal, gerak horizontal) secara fisika tidak melakukan usaha pada tas.\n\nUsaha bisa bertanda positif, negatif, atau nol. Usaha positif terjadi bila komponen gaya searah perpindahan (menambah energi benda); usaha negatif bila berlawanan (menguras energi), seperti gaya gesek yang selalu melakukan usaha negatif pada benda yang bergerak; usaha nol bila gaya tegak lurus perpindahan atau tak ada perpindahan sama sekali. Untuk gaya yang tidak konstan (berubah terhadap posisi), definisi umum usaha adalah integral W = ∫F·dx, yaitu luas di bawah grafik gaya terhadap posisi. Contoh klasik: usaha untuk meregangkan pegas dengan gaya F = k·x adalah W = ∫k·x·dx = ½·k·x^2.\n\nEnergi kinetik adalah energi yang dimiliki benda karena geraknya: EK = ½·m·v^2 (satuan joule). Energi kinetik selalu positif dan bergantung pada kuadrat kelajuan — menggandakan kelajuan melipatempatkan energi kinetik, fakta penting untuk memahami mengapa tabrakan berkecepatan tinggi jauh lebih merusak. Teorema usaha-energi menghubungkan usaha total dengan perubahan energi kinetik: W_total = ΔEK = ½·m·v^2 − ½·m·v_0^2, dengan W_total adalah usaha oleh resultan semua gaya. Teorema ini adalah konsekuensi langsung Hukum II Newton yang diintegralkan terhadap jarak, dan sering menjadi jalan pintas ampuh: kalau lewat Hukum Newton dan kinematika soal jadi berbelit, cukup bandingkan keadaan awal dan akhir lewat energi.\n\nEnergi potensial adalah energi yang tersimpan karena posisi atau konfigurasi benda. Energi potensial gravitasi EP = m·g·h menyatakan energi tersimpan akibat ketinggian h terhadap suatu titik acuan yang boleh kita pilih bebas (yang penting konsisten; hanya selisih EP yang bermakna fisis). Energi potensial pegas EP = ½·k·x^2 menyatakan energi tersimpan akibat pegas ditekan/diregangkan sejauh x dari posisi setimbang.\n\nGaya dibedakan menjadi konservatif dan non-konservatif. Gaya konservatif (gravitasi, gaya pegas) memiliki sifat: usaha yang dilakukannya tidak bergantung pada lintasan, hanya pada titik awal dan akhir, dan usaha pada lintasan tertutup adalah nol. Untuk gaya semacam ini kita bisa mendefinisikan energi potensial. Gaya non-konservatif (gaya gesek, hambatan udara) tidak demikian: usahanya bergantung lintasan dan selalu menguras energi mekanik menjadi bentuk lain seperti kalor. Pembedaan ini menjadi fondasi hukum kekekalan energi mekanik di topik berikutnya.\n\nKesalahan umum: (1) lupa faktor cos θ dan mengalikan gaya penuh dengan jarak walau gaya miring; (2) memberi tanda salah pada usaha gesek (harus negatif untuk benda yang bergerak); (3) mengira gaya yang besar pasti melakukan usaha besar padahal bila tegak lurus gerak usahanya nol; dan (4) memakai ½·m·v^2 dengan kelajuan tanpa dikuadratkan.",
+    "rumus": [
+      "Usaha gaya konstan: W = F·s·cos θ (satuan J = N·m)",
+      "Usaha oleh gaya berubah: W = ∫F·dx (luas di bawah grafik F–x)",
+      "Usaha pegas: W = ½·k·x^2",
+      "Energi kinetik: EK = ½·m·v^2",
+      "Teorema usaha-energi: W_total = ΔEK = ½·m·v^2 − ½·m·v_0^2",
+      "Energi potensial gravitasi: EP = m·g·h",
+      "Energi potensial pegas: EP = ½·k·x^2",
+      "Usaha gaya konservatif pada lintasan tertutup: W = 0"
+    ],
+    "contoh": "Contoh 1 — Menarik peti dengan gaya bersudut dan gesekan.\nSebuah peti 15 kg ditarik sejauh 10 m di lantai datar oleh gaya 50 N pada sudut 30° terhadap horizontal; gaya gesek 20 N. Hitung usaha gaya tarik, usaha gesekan, usaha total, dan kelajuan akhir jika mula-mula diam.\n\nDiketahui: m = 15 kg; s = 10 m; F = 50 N; θ = 30°; f = 20 N; v_0 = 0.\nDitanya: W_tarik, W_gesek, W_total, v.\n\nJawab:\nLangkah 1 — Usaha tarik: W_tarik = F·s·cos 30° = 50·10·0,866 = 433 J\nLangkah 2 — Usaha gesek (berlawanan, cos 180° = −1): W_gesek = −20·10 = −200 J\nLangkah 3 — Usaha total: W_total = 433 − 200 = 233 J (berat dan normal tegak lurus gerak, usahanya 0)\nLangkah 4 — Teorema usaha-energi: 233 = ½·15·v^2 → v^2 = 31,07 → v ≈ 5,57 m/s\nJadi usaha total 233 J dan kelajuan akhir ≈ 5,57 m/s.\n\nContoh 2 — Usaha dan energi pegas.\nSebuah pegas dengan konstanta k = 200 N/m diregangkan sejauh 0,15 m. Hitung usaha yang diperlukan dan energi potensial tersimpan.\n\nDiketahui: k = 200 N/m; x = 0,15 m.\nDitanya: usaha W dan energi potensial EP.\n\nJawab:\nLangkah 1 — Usaha meregangkan pegas: W = ½·k·x^2 = ½·200·0,15^2 = ½·200·0,0225 = 2,25 J\nLangkah 2 — Energi potensial tersimpan sama dengan usaha ini: EP = 2,25 J\nJadi diperlukan usaha 2,25 J dan energi potensial tersimpan 2,25 J.\n\nContoh 3 — Teorema usaha-energi pada gerak vertikal.\nSebuah bola 2 kg dilempar ke atas dengan kelajuan 12 m/s. Gunakan teorema usaha-energi untuk menentukan ketinggian saat kelajuannya tinggal 6 m/s (g = 10 m/s^2).\n\nDiketahui: m = 2 kg; v_0 = 12 m/s; v = 6 m/s; g = 10 m/s^2.\nDitanya: ketinggian h.\n\nJawab:\nLangkah 1 — Usaha oleh gravitasi (satu-satunya gaya, arah ke bawah, benda naik): W = −m·g·h\nLangkah 2 — Teorema usaha-energi: −m·g·h = ½·m·v^2 − ½·m·v_0^2\nLangkah 3 — Bagi dengan m: −g·h = ½·(v^2 − v_0^2) → −10·h = ½·(36 − 144) = −54\nLangkah 4 — Selesaikan: h = 54/10 = 5,4 m\nJadi bola berada pada ketinggian 5,4 m saat kelajuannya 6 m/s.",
+    "latihan": [
+      "Sebuah gaya 25 N mendorong benda sejauh 8 m searah gerak. Hitung usaha yang dilakukan dan, jika benda bermassa 4 kg mula-mula diam, kelajuan akhirnya.",
+      "Sebuah pegas dengan konstanta k = 200 N/m diregangkan sejauh 0,15 m. Hitung usaha yang diperlukan dan energi potensial tersimpan dalam pegas.",
+      "Sebuah bola 2 kg dilempar ke atas dengan kelajuan 12 m/s. Gunakan teorema usaha-energi untuk menentukan ketinggian saat kelajuannya tinggal 6 m/s (g = 10 m/s^2).",
+      "Sebuah gaya 60 N menarik peti sejauh 5 m pada sudut 60° terhadap arah gerak. Hitung usaha yang dilakukan gaya tersebut.",
+      "Sebuah mobil 1000 kg dipercepat dari 10 m/s menjadi 25 m/s. Hitung usaha total yang dilakukan pada mobil menggunakan teorema usaha-energi.",
+      "Sebuah gaya berubah F = 4x (N, x dalam meter) bekerja pada benda dari x = 0 sampai x = 3 m. Hitung usaha total dengan integral dan bandingkan dengan luas grafik F–x."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Work and Kinetic Energy",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "MIT OCW 8.01SC — Work and Energy",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-5.2",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 5,
+    "babTitle": "Usaha & Energi",
+    "code": "5.2",
+    "title": "Kekekalan Energi Mekanik & Daya",
+    "ringkasan": "Energi mekanik sebuah benda adalah jumlah energi kinetik dan energi potensialnya: EM = EK + EP. Hukum kekekalan energi mekanik menyatakan bahwa jika hanya gaya konservatif (gravitasi, gaya pegas) yang melakukan usaha pada sistem, maka energi mekanik total tetap konstan sepanjang gerak: EM_awal = EM_akhir. Ditulis lengkap: ½·m·v_0^2 + m·g·h_0 = ½·m·v^2 + m·g·h. Energi tidak diciptakan atau dimusnahkan, hanya berpindah bentuk antara kinetik dan potensial. Saat benda turun, EP berkurang tetapi EK bertambah dengan jumlah yang persis sama, dan sebaliknya.\n\nKekuatan hukum ini adalah menyederhanakan soal yang rumit. Bayangkan bola menggelinding menuruni bukit berbentuk aneh tanpa gesekan: menganalisis gaya di setiap titik lintasan yang melengkung akan sangat sulit, tetapi kekekalan energi hanya memerlukan keadaan awal dan akhir. Untuk benda yang mulai diam di ketinggian h dan turun ke dasar, ½·m·v^2 = m·g·h memberi kelajuan akhir v = √(2·g·h) — hasil yang hanya bergantung pada beda ketinggian, bukan pada bentuk lintasan. Inilah mengapa dua peluncur (slide) dengan ketinggian sama namun bentuk berbeda menghasilkan kelajuan akhir yang sama (jika mulus).\n\nJika ada gaya non-konservatif seperti gesekan atau gaya luar (dorongan mesin), energi mekanik tidak lagi kekal. Namun hukum kekekalan energi yang lebih umum tetap berlaku: perubahan energi mekanik sama dengan usaha yang dilakukan gaya non-konservatif, ΔEM = W_nonkonservatif. Untuk gesekan, W_gesek bernilai negatif, sehingga energi mekanik berkurang; energi yang 'hilang' itu tidak lenyap melainkan berubah menjadi kalor (dan sedikit bunyi/deformasi). Besarnya energi yang menjadi kalor sama dengan gaya gesek dikali jarak tempuh, f·s. Prinsip ini memungkinkan kita menghitung berapa energi terbuang akibat gesekan hanya dari selisih energi mekanik awal dan akhir.\n\nDaya (power) mengukur seberapa cepat usaha dilakukan atau energi dipindahkan: P = W/t (satuan watt, 1 W = 1 J/s). Dua mesin bisa melakukan usaha total yang sama, tetapi yang lebih cepat menyelesaikannya berdaya lebih besar. Bentuk lain yang sering berguna adalah daya sesaat P = F·v, yaitu daya ketika gaya F menggerakkan benda dengan kelajuan v. Rumus ini menjelaskan mengapa kendaraan butuh daya mesin lebih besar untuk melaju cepat melawan hambatan tetap.\n\nKonsep daya sangat penting dalam praktik pertambangan dan industri: pompa air tambang, ban berjalan (conveyor), crusher, dan kompresor semuanya dispesifikasikan dalam satuan daya. Selain watt, satuan lama tenaga kuda masih dipakai, dengan 1 HP ≈ 746 W. Menghitung daya yang dibutuhkan membantu memilih motor yang tepat: terlalu kecil akan kewalahan, terlalu besar memboroskan biaya dan energi. Efisiensi (perbandingan daya keluaran berguna terhadap daya masukan) juga menjadi pertimbangan nyata.\n\nKesalahan umum: (1) menerapkan kekekalan energi mekanik pada sistem yang ada gesekannya tanpa memasukkan W_gesek; (2) memilih titik acuan ketinggian yang tidak konsisten antara keadaan awal dan akhir; (3) tertukar antara usaha (joule) dan daya (watt); dan (4) lupa mengonversi HP ke watt sebelum berhitung.",
+    "rumus": [
+      "Energi mekanik: EM = EK + EP",
+      "Kekekalan energi mekanik: ½·m·v_0^2 + m·g·h_0 = ½·m·v^2 + m·g·h",
+      "Dengan gaya non-konservatif: ΔEM = W_nonkonservatif",
+      "Energi hilang akibat gesekan: |W_gesek| = f·s",
+      "Kelajuan jatuh dari ketinggian h (mulai diam): v = √(2·g·h)",
+      "Daya rata-rata: P = W / t (satuan W = J/s)",
+      "Daya sesaat: P = F·v",
+      "Konversi daya: 1 HP ≈ 746 W"
+    ],
+    "contoh": "Contoh 1 — Kekekalan energi pada lereng licin.\nSebuah kereta luncur 200 kg meluncur dari puncak lereng licin setinggi 8 m dengan kelajuan awal 2 m/s (g = 10 m/s^2). Berapa kelajuannya di dasar?\n\nDiketahui: m = 200 kg; h_0 = 8 m; h = 0; v_0 = 2 m/s; lereng licin.\nDitanya: kelajuan v di dasar.\n\nJawab:\nLangkah 1 — Kekekalan energi mekanik: ½·v_0^2 + g·h_0 = ½·v^2 (bagi massa)\nLangkah 2 — Substitusi: ½·4 + 10·8 = ½·v^2 → 2 + 80 = ½·v^2 → 82 = ½·v^2\nLangkah 3 — Selesaikan: v^2 = 164 → v ≈ 12,8 m/s\nJadi kelajuan di dasar ≈ 12,8 m/s.\n\nContoh 2 — Daya pompa.\nSebuah pompa menaikkan 500 kg air setinggi 12 m dalam 20 sekon (g = 10 m/s^2). Hitung daya pompa dan nyatakan dalam HP.\n\nDiketahui: m = 500 kg; h = 12 m; t = 20 s; g = 10 m/s^2.\nDitanya: daya P (watt dan HP).\n\nJawab:\nLangkah 1 — Usaha menaikkan air: W = m·g·h = 500·10·12 = 60000 J\nLangkah 2 — Daya: P = W/t = 60000/20 = 3000 W\nLangkah 3 — Konversi ke HP: P = 3000/746 ≈ 4,02 HP\nJadi daya pompa 3000 W ≈ 4,02 HP.\n\nContoh 3 — Energi hilang akibat gesekan.\nSebuah balok 4 kg meluncur turun bidang miring kasar setinggi 3 m dan tiba di dasar dengan kelajuan 6 m/s (g = 10 m/s^2). Berapa energi yang hilang akibat gesekan?\n\nDiketahui: m = 4 kg; h = 3 m; v = 6 m/s (mulai diam, v_0 = 0); g = 10 m/s^2.\nDitanya: energi hilang ΔE.\n\nJawab:\nLangkah 1 — Energi mekanik awal (di puncak, diam): EM_awal = m·g·h = 4·10·3 = 120 J\nLangkah 2 — Energi mekanik akhir (di dasar, h = 0): EM_akhir = ½·m·v^2 = ½·4·36 = 72 J\nLangkah 3 — Energi hilang: ΔE = EM_awal − EM_akhir = 120 − 72 = 48 J\nJadi 48 J energi berubah menjadi kalor akibat gesekan.",
+    "latihan": [
+      "Sebuah bola 0,5 kg dijatuhkan dari ketinggian 20 m. Gunakan kekekalan energi untuk menghitung kelajuannya saat berada 5 m di atas tanah (g = 10 m/s^2).",
+      "Sebuah pompa menaikkan 500 kg air setinggi 12 m dalam waktu 20 sekon. Hitung daya pompa (g = 10 m/s^2) dan nyatakan dalam tenaga kuda (HP).",
+      "Sebuah balok meluncur turun bidang miring kasar setinggi 3 m dan tiba di dasar dengan kelajuan 6 m/s. Jika massanya 4 kg, berapa energi yang hilang akibat gesekan? (g = 10 m/s^2)",
+      "Sebuah bandul panjang 2 m ditarik hingga membentuk sudut sehingga bola naik 0,4 m dari titik terendah, lalu dilepas. Hitung kelajuan bola di titik terendah (g = 10 m/s^2).",
+      "Sebuah mobil 1200 kg melaju tetap 20 m/s melawan gaya hambat total 600 N. Hitung daya yang harus dikeluarkan mesin.",
+      "Sebuah balok 2 kg didorong menekan pegas (k = 800 N/m) sejauh 0,2 m lalu dilepas di lantai licin. Gunakan kekekalan energi untuk menghitung kelajuan balok saat lepas dari pegas."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Potential Energy and Conservation of Energy",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "HyperPhysics — Energy & Power",
+        "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-6.1",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 6,
+    "babTitle": "Momentum & Impuls",
+    "code": "6.1",
+    "title": "Momentum, Impuls & Kekekalan Momentum",
+    "ringkasan": "Momentum linear adalah ukuran 'kesulitan menghentikan' suatu benda yang bergerak. Didefinisikan sebagai hasil kali massa dan kecepatan: p = m·v (besaran vektor, satuan kg·m/s, searah dengan kecepatan). Karena bergantung pada massa dan kecepatan sekaligus, sebuah truk lambat dan sebuah peluru cepat bisa memiliki momentum yang sebanding. Momentum sangat berguna untuk menganalisis tumbukan dan ledakan, peristiwa di mana gaya-gaya bekerja sangat besar dalam waktu sangat singkat sehingga sulit dianalisis lewat gaya langsung.\n\nImpuls adalah hasil kali gaya dengan selang waktu kerjanya: I = F·Δt (satuan N·s, yang setara dengan kg·m/s). Untuk gaya yang berubah-ubah, impuls sama dengan luas di bawah grafik gaya terhadap waktu (F–t). Impuls dan momentum dihubungkan oleh teorema impuls-momentum, yang merupakan bentuk lain Hukum II Newton: impuls total sama dengan perubahan momentum, F·Δt = Δp = m·v − m·v_0. Teorema ini punya konsekuensi praktis yang menyelamatkan nyawa: untuk perubahan momentum yang sama (misalnya menghentikan tubuh dari kecepatan tertentu), memperpanjang waktu tumbukan Δt akan memperkecil gaya F yang dialami. Inilah prinsip kerja airbag, sabuk pengaman, helm, dan matras pendarat — semuanya memperpanjang waktu kontak sehingga gaya puncak yang menghantam tubuh berkurang drastis.\n\nHukum kekekalan momentum adalah salah satu prinsip paling kuat dan fundamental dalam fisika. Pernyataannya: jika resultan gaya luar pada suatu sistem sama dengan nol, maka momentum total sistem tetap konstan. Untuk dua benda yang berinteraksi (tumbukan atau ledakan): m1·v1 + m2·v2 = m1·v1' + m2·v2', dengan tanda petik (') menandai keadaan setelah interaksi. Hukum ini adalah konsekuensi langsung Hukum III Newton — gaya aksi-reaksi antar kedua benda sama besar dan berlawanan, bekerja selama waktu yang sama, sehingga impuls yang mereka tukarkan saling meniadakan dan momentum total tak berubah.\n\nKarena momentum adalah besaran vektor, dalam persoalan dua dimensi kekekalan momentum berlaku terpisah pada masing-masing sumbu: Σp_x tetap dan Σp_y tetap, dianalisis sendiri-sendiri. Sangat penting memperhatikan tanda arah: jika kanan dipilih sebagai positif, maka benda yang bergerak ke kiri diberi kecepatan negatif. Kesalahan tanda adalah penyebab utama jawaban yang keliru pada topik ini. Selalu tetapkan arah acuan positif di awal dan patuhi sampai selesai.\n\nPrinsip kekekalan momentum mendasari banyak teknologi dan fenomena alam: dorongan roket (gas panas disemburkan ke belakang, roket terdorong maju walau di ruang hampa tanpa 'sesuatu untuk didorong'), hentakan (recoil) senapan saat menembak, gerak gurita/cumi yang menyemburkan air, dan analisis serpihan pada ledakan. Di dunia rekayasa, momentum dipakai untuk merancang bumper, menghitung beban tumbukan pada struktur, dan menganalisis keamanan kendaraan.\n\nKesalahan umum: (1) mengabaikan tanda arah pada momentum vektor; (2) mencampur momentum (kg·m/s) dengan energi kinetik (J) — keduanya berbeda; (3) mengira kelajuan yang menentukan 'kekuatan tabrakan' padahal momentum melibatkan massa juga; dan (4) menerapkan kekekalan momentum padahal ada gaya luar besar (misalnya gesekan tanah yang signifikan) yang seharusnya diperhitungkan.",
+    "rumus": [
+      "Momentum: p = m·v (vektor, satuan kg·m/s)",
+      "Impuls: I = F·Δt (satuan N·s)",
+      "Impuls = luas di bawah grafik F–t",
+      "Teorema impuls-momentum: F·Δt = Δp = m·v − m·v_0",
+      "Kekekalan momentum: m1·v1 + m2·v2 = m1·v1' + m2·v2'",
+      "Dua dimensi: Σp_x = tetap, Σp_y = tetap (dianalisis terpisah)",
+      "Gaya rata-rata tumbukan: F_rata = Δp / Δt"
+    ],
+    "contoh": "Contoh 1 — Bola memantul dari dinding.\nSebuah bola 0,2 kg mengenai dinding dengan 15 m/s dan memantul balik dengan 12 m/s; kontak 0,05 s. Tentukan impuls pada bola dan gaya rata-rata dinding.\n\nDiketahui: m = 0,2 kg; v_0 = +15 m/s (arah datang +); v = −12 m/s (memantul); Δt = 0,05 s.\nDitanya: impuls I dan gaya rata-rata F.\n\nJawab:\nLangkah 1 — Perubahan momentum: Δp = m·v − m·v_0 = 0,2·(−12) − 0,2·(15) = −2,4 − 3,0 = −5,4 kg·m/s\nLangkah 2 — Impuls: I = Δp = −5,4 N·s (tanda negatif berarti berlawanan arah datang)\nLangkah 3 — Gaya rata-rata: F = I/Δt = −5,4/0,05 = −108 N\nJadi besar impuls 5,4 N·s dan gaya rata-rata dinding 108 N (arah berlawanan gerak awal).\n\nContoh 2 — Hentakan senapan (recoil).\nSebuah senapan 4 kg menembakkan peluru 0,02 kg dengan 400 m/s. Hitung kelajuan hentakan senapan.\n\nDiketahui: M = 4 kg (senapan); m = 0,02 kg (peluru); v_peluru = 400 m/s; awalnya diam.\nDitanya: kelajuan hentakan V senapan.\n\nJawab:\nLangkah 1 — Momentum total awal nol (diam): 0 = m·v_peluru + M·V\nLangkah 2 — Selesaikan: M·V = −m·v_peluru → 4·V = −0,02·400 = −8\nLangkah 3 — V = −8/4 = −2 m/s\nJadi senapan terhentak dengan kelajuan 2 m/s berlawanan arah peluru.\n\nContoh 3 — Tumbukan dua kereta yang bergabung.\nDua kereta tambang, A (800 kg, 3 m/s) dan B (1200 kg, diam), bertumbukan lalu bergabung. Hitung kecepatan gabungan.\n\nDiketahui: m_A = 800 kg; v_A = 3 m/s; m_B = 1200 kg; v_B = 0; menempel setelah tumbukan.\nDitanya: kecepatan gabungan v'.\n\nJawab:\nLangkah 1 — Kekekalan momentum: m_A·v_A + m_B·v_B = (m_A + m_B)·v'\nLangkah 2 — Substitusi: 800·3 + 0 = 2000·v' → 2400 = 2000·v'\nLangkah 3 — v' = 2400/2000 = 1,2 m/s\nJadi kecepatan gabungan setelah tumbukan 1,2 m/s searah gerak A.",
+    "latihan": [
+      "Sebuah bola bermassa 0,15 kg bergerak 20 m/s ditangkap oleh penangkap yang menghentikannya dalam 0,1 sekon. Hitung impuls dan gaya rata-rata pada bola.",
+      "Sebuah senapan 4 kg menembakkan peluru 0,02 kg dengan kelajuan 400 m/s. Gunakan kekekalan momentum untuk menghitung kelajuan hentakan (recoil) senapan.",
+      "Dua kereta tambang, A (m = 800 kg, v = 3 m/s) dan B (m = 1200 kg, diam), bertumbukan lalu bergabung dan bergerak bersama. Hitung kecepatan gabungan setelah tumbukan.",
+      "Sebuah bola 0,5 kg dipukul sehingga kecepatannya berubah dari 8 m/s ke kiri menjadi 12 m/s ke kanan. Hitung impuls yang diberikan pemukul.",
+      "Sebuah roket membuang 2 kg gas per sekon dengan kelajuan 500 m/s relatif terhadap roket. Hitung gaya dorong (thrust) yang dihasilkan.",
+      "Sebuah gerbong 1000 kg bergerak 4 m/s ke kanan menabrak gerbong 1500 kg yang bergerak 2 m/s ke kiri, lalu keduanya bergabung. Hitung kecepatan dan arah gabungannya."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Linear Momentum and Collisions",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "MIT OCW 8.01SC — Momentum and Impulse",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-6.2",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 6,
+    "babTitle": "Momentum & Impuls",
+    "code": "6.2",
+    "title": "Jenis-jenis Tumbukan",
+    "ringkasan": "Semua tumbukan mematuhi hukum kekekalan momentum, asalkan tidak ada gaya luar netto yang berarti selama tumbukan berlangsung. Namun tidak semua tumbukan mengawetkan energi kinetik. Berdasarkan apakah energi kinetik total kekal atau tidak, tumbukan dikelompokkan menjadi tiga jenis: lenting sempurna (elastis), lenting sebagian, dan tak lenting sama sekali (inelastis sempurna). Membedakan jenis tumbukan menentukan persamaan mana yang boleh dipakai, jadi identifikasi jenisnya lebih dahulu sebelum berhitung.\n\nTumbukan lenting sempurna adalah tumbukan ideal di mana baik momentum maupun energi kinetik total kekal. Contoh yang mendekati ideal: tumbukan antar molekul gas, tumbukan atom, atau bola biliar yang sangat keras. Untuk kasus ini berlaku dua persamaan sekaligus: kekekalan momentum (m1·v1 + m2·v2 = m1·v1' + m2·v2') dan kekekalan energi kinetik (½·m1·v1^2 + ½·m2·v2^2 = ½·m1·v1'^2 + ½·m2·v2'^2). Dari kedua persamaan ini muncul sifat khas tumbukan lenting sempurna: kelajuan relatif mendekat sebelum tumbukan sama dengan kelajuan relatif menjauh sesudahnya, hanya arahnya terbalik, yaitu (v1 − v2) = −(v1' − v2'). Sifat ini sering menjadi jalan pintas menggantikan persamaan energi yang berbentuk kuadrat.\n\nTumbukan tak lenting sama sekali (inelastis sempurna) adalah kebalikannya: kedua benda menempel dan bergerak bersama setelah tumbukan, sehingga v1' = v2' = v'. Momentum tetap kekal, tetapi energi kinetik berkurang paling banyak — sebagian energi berubah menjadi panas, deformasi permanen, dan bunyi. Ini justru kasus paling mudah dihitung karena hanya ada satu kecepatan akhir yang dicari: v' = (m1·v1 + m2·v2) / (m1 + m2). Contoh nyata: dua gerbong yang berkopel, peluru yang bersarang di balok (ayunan balistik), atau tanah liat yang menempel saat dilempar.\n\nTumbukan lenting sebagian adalah kasus paling umum di dunia nyata, berada di antara kedua ekstrem: momentum kekal, tetapi sebagian energi kinetik hilang (tak sebanyak tumbukan tak lenting). Tingkat kelentingan diukur dengan koefisien restitusi e = −(v1' − v2') / (v1 − v2), yaitu perbandingan kelajuan relatif setelah dan sebelum tumbukan. Nilainya: e = 1 untuk lenting sempurna, e = 0 untuk tak lenting sama sekali, dan 0 < e < 1 untuk lenting sebagian. Untuk bola yang dijatuhkan dan memantul dari lantai, koefisien restitusi dapat diukur dari ketinggian: e = √(h_pantul / h_jatuh), karena kelajuan sebanding dengan akar ketinggian.\n\nMengapa energi kinetik bisa berkurang padahal momentum kekal? Karena keduanya besaran yang berbeda: momentum linear dalam kecepatan (dan bertanda, bisa saling meniadakan lewat arah), sedangkan energi kinetik kuadratik dalam kelajuan (selalu positif). Energi kinetik yang 'hilang' tidak melanggar kekekalan energi total — ia hanya berubah bentuk menjadi energi termal dan deformasi. Menghitung selisih EK sebelum dan sesudah tumbukan memberi tahu berapa energi yang terdisipasi, informasi penting untuk analisis kerusakan pada tabrakan.\n\nKesalahan umum: (1) memakai kekekalan energi kinetik pada tumbukan tak lenting (padahal EK tidak kekal); (2) lupa memakai tanda arah pada kecepatan; (3) mengira semua tumbukan mengawetkan energi kinetik; dan (4) salah menempatkan pembilang/penyebut atau tanda negatif pada rumus koefisien restitusi.",
+    "rumus": [
+      "Semua tumbukan (momentum kekal): m1·v1 + m2·v2 = m1·v1' + m2·v2'",
+      "Lenting sempurna (EK juga kekal): ½·m1·v1^2 + ½·m2·v2^2 = ½·m1·v1'^2 + ½·m2·v2'^2",
+      "Lenting sempurna (sifat kelajuan relatif): v1 − v2 = −(v1' − v2')",
+      "Tak lenting sama sekali (menempel): v' = (m1·v1 + m2·v2) / (m1 + m2)",
+      "Koefisien restitusi: e = −(v1' − v2') / (v1 − v2)",
+      "Bola memantul dari lantai: e = √(h_pantul / h_jatuh)",
+      "Nilai e: 1 (lenting sempurna), 0 (tak lenting), 0<e<1 (sebagian)",
+      "Energi kinetik hilang: ΔEK = EK_awal − EK_akhir"
+    ],
+    "contoh": "Contoh 1 — Tumbukan tak lenting sama sekali.\nBola A 2 kg bergerak 4 m/s ke kanan menumbuk bola B 3 kg yang diam; keduanya menempel. Hitung kecepatan gabungan dan energi kinetik yang hilang.\n\nDiketahui: m1 = 2 kg; v1 = 4 m/s; m2 = 3 kg; v2 = 0; menempel.\nDitanya: v' dan ΔEK.\n\nJawab:\nLangkah 1 — Kecepatan gabungan: v' = (m1·v1 + m2·v2)/(m1 + m2) = (8 + 0)/5 = 1,6 m/s\nLangkah 2 — EK awal: ½·2·4^2 + 0 = 16 J\nLangkah 3 — EK akhir: ½·5·1,6^2 = ½·5·2,56 = 6,4 J\nLangkah 4 — Energi hilang: ΔEK = 16 − 6,4 = 9,6 J\nJadi kecepatan gabungan 1,6 m/s dan 9,6 J energi hilang menjadi panas/deformasi.\n\nContoh 2 — Koefisien restitusi dari pantulan.\nSebuah bola dijatuhkan dari 2 m dan memantul kembali setinggi 1,28 m. Hitung koefisien restitusi.\n\nDiketahui: h_jatuh = 2 m; h_pantul = 1,28 m.\nDitanya: koefisien restitusi e.\n\nJawab:\nLangkah 1 — Gunakan rumus pantulan: e = √(h_pantul/h_jatuh)\nLangkah 2 — Substitusi: e = √(1,28/2) = √0,64\nLangkah 3 — Hitung: e = 0,8\nJadi koefisien restitusi antara bola dan lantai 0,8 (lenting sebagian).\n\nContoh 3 — Ayunan balistik (peluru bersarang di balok).\nPeluru 0,05 kg berkecepatan 300 m/s menembus dan bersarang dalam balok 2 kg yang diam. Hitung kecepatan balok+peluru sesaat setelah tumbukan dan energi kinetik yang hilang.\n\nDiketahui: m_p = 0,05 kg; v_p = 300 m/s; m_b = 2 kg; v_b = 0; bersarang (tak lenting).\nDitanya: v' dan ΔEK.\n\nJawab:\nLangkah 1 — Kekekalan momentum: m_p·v_p = (m_p + m_b)·v' → 0,05·300 = 2,05·v' → 15 = 2,05·v'\nLangkah 2 — v' = 15/2,05 ≈ 7,32 m/s\nLangkah 3 — EK awal: ½·0,05·300^2 = ½·0,05·90000 = 2250 J\nLangkah 4 — EK akhir: ½·2,05·7,32^2 = ½·2,05·53,6 ≈ 54,9 J\nLangkah 5 — Energi hilang: ΔEK = 2250 − 54,9 ≈ 2195 J\nJadi kecepatan gabungan ≈ 7,32 m/s dan sekitar 2195 J energi hilang (terserap balok sebagai panas dan deformasi).",
+    "latihan": [
+      "Sebuah bola dijatuhkan dari ketinggian 2 m dan memantul kembali setinggi 1,28 m. Hitung koefisien restitusi antara bola dan lantai.",
+      "Dua benda bermassa sama menumbuk secara lenting sempurna; benda A bergerak 5 m/s menumbuk B yang diam. Tentukan kecepatan keduanya setelah tumbukan.",
+      "Sebuah peluru 0,05 kg berkecepatan 300 m/s menembus dan bersarang dalam balok 2 kg yang diam (ayunan balistik). Hitung kecepatan balok+peluru sesaat setelah tumbukan dan energi kinetik yang hilang.",
+      "Sebuah bola 1 kg (4 m/s) menumbuk lenting sempurna bola 3 kg yang diam. Tentukan kecepatan kedua bola setelah tumbukan.",
+      "Sebuah bola tenis dijatuhkan dan memantul dengan koefisien restitusi 0,75 dari ketinggian 1,8 m. Berapa tinggi pantulan pertama dan pantulan kedua?",
+      "Dua bola A (2 kg, 6 m/s ke kanan) dan B (4 kg, 3 m/s ke kiri) bertumbukan lenting sebagian dengan e = 0,5. Tentukan kecepatan kedua bola setelah tumbukan."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Types of Collisions",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "HyperPhysics — Collisions",
+        "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-7.1",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 7,
+    "babTitle": "Dinamika Rotasi & Kesetimbangan",
+    "code": "7.1",
+    "title": "Torsi, Momen Inersia & Dinamika Rotasi",
+    "ringkasan": "Kalau gaya adalah penyebab gerak translasi (berpindah tempat), maka torsi (momen gaya) adalah penyebab gerak rotasi (berputar). Torsi mengukur kemampuan sebuah gaya memutar benda terhadap suatu poros (sumbu putar). Besarnya τ = F·d·sin θ, dengan F besar gaya, d jarak dari poros ke titik kerja gaya, dan θ sudut antara gaya dan lengan d. Bentuk yang lebih intuitif adalah τ = F × lengan gaya, dengan lengan gaya (lengan momen) adalah jarak tegak lurus dari poros ke garis kerja gaya. Satuannya N·m. Itulah alasan membuka baut yang keras lebih mudah dengan kunci panjang: memperbesar lengan gaya melipatgandakan torsi untuk gaya yang sama. Torsi maksimum saat gaya tegak lurus lengan (θ = 90°) dan nol saat gaya searah lengan (θ = 0°).\n\nMomen inersia I adalah 'massa untuk rotasi' — ukuran seberapa sulit mengubah keadaan rotasi suatu benda. Berbeda dari massa biasa, momen inersia bergantung tidak hanya pada besar massa, tetapi juga pada bagaimana massa terdistribusi terhadap poros: makin jauh massa dari poros, makin besar momen inersianya. Untuk sebuah titik massa, I = m·R^2. Untuk benda tegar, ada rumus khusus bergantung bentuk dan letak poros: silinder/piringan pejal terhadap sumbunya I = ½·m·R^2, bola pejal I = (2/5)·m·R^2, bola berongga tipis I = (2/3)·m·R^2, dan batang homogen terhadap pusatnya I = (1/12)·m·L^2. Konsep distribusi massa ini menjelaskan mengapa roda gila (flywheel) dibuat berat di bagian tepi agar momen inersianya besar dan putarannya stabil.\n\nHukum II Newton memiliki versi rotasi yang analog persis: Στ = I·α, dengan α percepatan sudut (satuan rad/s^2). Bandingkan dengan ΣF = m·a — torsi berperan seperti gaya, momen inersia seperti massa, dan percepatan sudut seperti percepatan linear. Analogi translasi-rotasi ini sangat membantu: hampir setiap besaran translasi punya pasangan rotasi. Posisi x berpasangan dengan sudut θ; kecepatan v dengan kecepatan sudut ω; percepatan a dengan percepatan sudut α; gaya F dengan torsi τ; massa m dengan momen inersia I; dan momentum p dengan momentum sudut L. Menguasai pemetaan ini berarti kamu bisa menerapkan seluruh intuisi dinamika translasi ke dunia rotasi.\n\nBesaran linear dan sudut terhubung melalui jari-jari: kelajuan linear titik pada benda berputar v = ω·R, percepatan tangensialnya a = α·R, dan jarak lintasan busur s = θ·R. Hubungan ini memungkinkan berpindah antara deskripsi sudut dan deskripsi linear dengan mudah, misalnya saat menganalisis titik di tepi roda.\n\nBenda yang berputar menyimpan energi kinetik rotasi EK_rot = ½·I·ω^2, analog dengan ½·m·v^2 untuk translasi. Benda yang menggelinding (seperti roda, bola, atau silinder) memiliki KEDUA jenis energi kinetik sekaligus: EK_total = ½·m·v^2 + ½·I·ω^2, dengan v dan ω terhubung oleh v = ω·R (syarat menggelinding tanpa slip). Konsep ini menjelaskan hasil percobaan menarik: bila beberapa benda bermassa dan jari-jari sama tetapi bentuk berbeda menggelinding menuruni lereng yang sama, benda dengan momen inersia lebih besar (massa lebih tersebar ke tepi, seperti cincin) tiba di dasar lebih lambat, karena lebih banyak energi potensial 'terpakai' untuk energi kinetik rotasi ketimbang translasi.\n\nKesalahan umum: (1) memakai jarak sembarang alih-alih lengan tegak lurus saat menghitung torsi; (2) lupa faktor sin θ ketika gaya tidak tegak lurus lengan; (3) memakai rumus momen inersia yang salah untuk bentuk/poros yang dihadapi; dan (4) melupakan kontribusi energi kinetik rotasi pada benda yang menggelinding.",
+    "rumus": [
+      "Torsi: τ = F·d·sin θ = F × lengan gaya (satuan N·m)",
+      "Momen inersia titik massa: I = m·R^2",
+      "Silinder/piringan pejal (sumbu pusat): I = ½·m·R^2",
+      "Bola pejal: I = (2/5)·m·R^2",
+      "Batang homogen (poros di pusat): I = (1/12)·m·L^2",
+      "Hukum II rotasi: Στ = I·α",
+      "Hubungan linear-sudut: v = ω·R, a = α·R",
+      "Energi kinetik rotasi: EK_rot = ½·I·ω^2",
+      "Menggelinding tanpa slip: EK_total = ½·m·v^2 + ½·I·ω^2"
+    ],
+    "contoh": "Contoh 1 — Torsi, momen inersia, dan percepatan sudut piringan.\nSebuah piringan pejal 4 kg berjari-jari 0,3 m berputar bebas terhadap poros pusat. Gaya 12 N dikerjakan tangensial di tepi. Tentukan torsi, momen inersia, dan percepatan sudut.\n\nDiketahui: m = 4 kg; R = 0,3 m; F = 12 N (θ = 90°).\nDitanya: τ, I, α.\n\nJawab:\nLangkah 1 — Torsi: τ = F·R·sin 90° = 12·0,3·1 = 3,6 N·m\nLangkah 2 — Momen inersia: I = ½·m·R^2 = ½·4·0,09 = 0,18 kg·m^2\nLangkah 3 — Percepatan sudut: α = τ/I = 3,6/0,18 = 20 rad/s^2\nLangkah 4 — (opsional) Percepatan tepi: a = α·R = 20·0,3 = 6 m/s^2\nJadi torsi 3,6 N·m, momen inersia 0,18 kg·m^2, percepatan sudut 20 rad/s^2.\n\nContoh 2 — Torsi dengan sudut miring.\nGaya 30 N dikerjakan pada ujung kunci pas sepanjang 0,25 m dengan sudut 60° terhadap lengan kunci. Hitung torsi terhadap baut.\n\nDiketahui: F = 30 N; d = 0,25 m; θ = 60°.\nDitanya: torsi τ.\n\nJawab:\nLangkah 1 — Rumus torsi: τ = F·d·sin θ\nLangkah 2 — Substitusi: τ = 30·0,25·sin 60° = 7,5·0,866\nLangkah 3 — Hasil: τ ≈ 6,5 N·m\nJadi torsi yang dihasilkan ≈ 6,5 N·m.\n\nContoh 3 — Silinder menggelinding menuruni lereng.\nSebuah silinder pejal menggelinding tanpa slip menuruni lereng dari ketinggian 2 m (g = 10 m/s^2). Tentukan kelajuan pusatnya di dasar.\n\nDiketahui: h = 2 m; silinder pejal I = ½·m·R^2; menggelinding tanpa slip (v = ω·R); g = 10 m/s^2.\nDitanya: kelajuan v di dasar.\n\nJawab:\nLangkah 1 — Kekekalan energi: m·g·h = ½·m·v^2 + ½·I·ω^2\nLangkah 2 — Substitusi I = ½·m·R^2 dan ω = v/R: ½·I·ω^2 = ½·(½·m·R^2)·(v/R)^2 = ¼·m·v^2\nLangkah 3 — Persamaan energi: m·g·h = ½·m·v^2 + ¼·m·v^2 = ¾·m·v^2\nLangkah 4 — Bagi massa dan selesaikan: g·h = ¾·v^2 → v^2 = (4/3)·g·h = (4/3)·10·2 = 26,67 → v ≈ 5,16 m/s\nJadi kelajuan pusat silinder di dasar ≈ 5,16 m/s (lebih lambat dari benda meluncur tanpa berputar, yang akan mencapai √(2·g·h) ≈ 6,32 m/s).",
+    "latihan": [
+      "Sebuah gaya 30 N dikerjakan pada ujung kunci pas sepanjang 0,25 m dengan sudut 60° terhadap lengan kunci. Hitung torsi yang dihasilkan terhadap baut.",
+      "Sebuah bola pejal 2 kg berjari-jari 0,1 m berputar. Hitung momen inersianya, lalu torsi yang diperlukan untuk memberi percepatan sudut 15 rad/s^2.",
+      "Sebuah silinder pejal menggelinding tanpa slip menuruni lereng dari ketinggian 2 m. Gunakan kekekalan energi (EK_translasi + EK_rotasi) untuk menentukan kelajuan pusatnya di dasar (g = 10 m/s^2).",
+      "Sebuah piringan pejal 5 kg berjari-jari 0,2 m awalnya diam, lalu diberi torsi tetap 4 N·m selama 3 sekon. Hitung kecepatan sudut akhirnya.",
+      "Sebuah roda dengan momen inersia 0,5 kg·m^2 berputar 20 rad/s. Hitung energi kinetik rotasinya dan torsi rata-rata untuk menghentikannya dalam 4 sekon.",
+      "Bandingkan kelajuan di dasar lereng (dari ketinggian h) antara bola pejal dan silinder pejal yang menggelinding tanpa slip. Benda mana yang lebih cepat, dan mengapa?"
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Fixed-Axis Rotation & Torque",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "MIT OCW 8.01SC — Rotational Motion",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-7.2",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 7,
+    "babTitle": "Dinamika Rotasi & Kesetimbangan",
+    "code": "7.2",
+    "title": "Kesetimbangan Benda Tegar & Momentum Sudut",
+    "ringkasan": "Kesetimbangan benda tegar adalah topik yang sangat penting dalam rekayasa struktur: jembatan, penyangga terowongan tambang, derek (crane), dan rangka atap semuanya harus setimbang agar tidak bergeser maupun berputar/roboh. Sebuah benda tegar dikatakan berada dalam kesetimbangan statis bila memenuhi DUA syarat sekaligus. Syarat pertama (kesetimbangan translasi): resultan gaya nol, ΣF = 0, yang dipecah menjadi ΣF_x = 0 dan ΣF_y = 0 — agar benda tidak bergeser. Syarat kedua (kesetimbangan rotasi): resultan torsi terhadap sembarang poros nol, Στ = 0 — agar benda tidak berputar. Kedua syarat harus dicek secara terpisah; memenuhi salah satu saja belum menjamin kesetimbangan.\n\nDalam menerapkan syarat torsi Στ = 0, kita memiliki kebebasan penting: titik poros acuan boleh dipilih di mana saja, karena untuk benda yang setimbang total torsi terhadap titik mana pun adalah nol. Kebebasan ini adalah alat strategis. Trik yang sangat menghemat kerja: pilih poros acuan tepat di titik kerja salah satu gaya yang tidak diketahui, sehingga lengan gaya itu menjadi nol dan torsinya hilang dari persamaan. Dengan demikian persamaan torsi hanya mengandung sedikit gaya yang tidak diketahui dan langsung bisa diselesaikan. Selalu tetapkan konvensi tanda torsi terlebih dahulu, misalnya torsi yang cenderung memutar berlawanan arah jarum jam bertanda positif dan searah jarum jam bertanda negatif.\n\nTitik berat (dalam medan gravitasi seragam, berimpit dengan pusat massa) adalah titik di mana seluruh berat benda dapat dianggap terpusat dan bekerja sebagai satu gaya tunggal ke bawah. Untuk benda homogen yang simetris (batang seragam, pelat persegi, cakram), titik beratnya berada di pusat geometrisnya. Dalam soal batang, papan, atau jembatan sederhana, berat benda digambar sebagai satu gaya ke bawah tepat di titik beratnya — ini menyederhanakan perhitungan torsi karena kita tidak perlu menjumlahkan sumbangan tiap bagian benda.\n\nUntuk gerak rotasi, ada besaran yang kekal dan analog dengan momentum linear: momentum sudut L = I·ω (satuan kg·m^2/s). Hukum kekekalan momentum sudut menyatakan bahwa bila resultan torsi luar pada sistem nol, maka momentum sudut total tetap: I1·ω1 = I2·ω2. Karena hasil kali I·ω konstan, memperkecil momen inersia otomatis memperbesar kecepatan sudut, dan sebaliknya. Inilah yang membuat penari balet atau pemain seluncur es berputar jauh lebih cepat saat menarik kedua tangannya mendekati badan (memperkecil I sehingga ω melonjak). Fenomena yang sama dipakai pada roda gila (flywheel) untuk menyimpan energi rotasi mesin, dan menjelaskan mengapa bintang neutron berputar sangat cepat setelah runtuh.\n\nDalam praktik pertambangan, analisis kesetimbangan dipakai untuk menghitung reaksi tumpuan pada balok penyangga, gaya pada kabel dan engsel derek, serta memastikan struktur tidak terguling. Prosedur baku: gambar diagram gaya bebas benda tegar (termasuk berat di titik berat, gaya tumpuan, dan beban), pilih poros cerdas, lalu tulis dan selesaikan ΣF_x = 0, ΣF_y = 0, dan Στ = 0.\n\nKesalahan umum: (1) hanya memeriksa ΣF = 0 dan lupa Στ = 0 (atau sebaliknya); (2) memakai jarak sembarang alih-alih lengan tegak lurus dalam menghitung torsi; (3) tidak konsisten dengan konvensi tanda searah/berlawanan jarum jam; dan (4) menempatkan berat benda tidak di titik beratnya.",
+    "rumus": [
+      "Syarat kesetimbangan translasi: ΣF = 0 (ΣF_x = 0 dan ΣF_y = 0)",
+      "Syarat kesetimbangan rotasi: Στ = 0 (terhadap poros mana pun)",
+      "Torsi: τ = F × lengan tegak lurus (perhatikan tanda searah/berlawanan jarum jam)",
+      "Berat bekerja di titik berat: w = m·g",
+      "Momentum sudut: L = I·ω (satuan kg·m^2/s)",
+      "Kekekalan momentum sudut (Στ_luar = 0): I1·ω1 = I2·ω2",
+      "Energi kinetik rotasi terkait: EK_rot = ½·I·ω^2 = L^2 / (2·I)"
+    ],
+    "contoh": "Contoh 1 — Reaksi tumpuan pada batang berbeban.\nBatang homogen 4 m dengan berat 200 N ditopang di kedua ujung (A di kiri pada 0 m, B di kanan pada 4 m). Beban 600 N digantung 1 m dari A. Tentukan gaya tumpuan N_A dan N_B.\n\nDiketahui: L = 4 m; W = 200 N (di titik berat, 2 m dari A); P = 600 N di 1 m dari A; tumpuan A (0 m) dan B (4 m).\nDitanya: N_A dan N_B.\n\nJawab:\nLangkah 1 — Kesetimbangan gaya vertikal: N_A + N_B = 200 + 600 = 800 N ... (1)\nLangkah 2 — Torsi terhadap A (agar N_A hilang; berlawanan jarum jam +):\nN_B·4 − W·2 − P·1 = 0 → 4·N_B − 400 − 600 = 0 → 4·N_B = 1000 → N_B = 250 N\nLangkah 3 — Substitusi ke (1): N_A = 800 − 250 = 550 N\nJadi N_A = 550 N dan N_B = 250 N.\n\nContoh 2 — Jungkat-jungkit setimbang.\nPapan jungkat-jungkit 6 m ditumpu di tengah. Anak A (30 kg) duduk 2 m dari poros. Di jarak berapa anak B (40 kg) harus duduk agar setimbang? (g = 10 m/s^2)\n\nDiketahui: m_A = 30 kg, d_A = 2 m; m_B = 40 kg; poros di tengah.\nDitanya: jarak d_B.\n\nJawab:\nLangkah 1 — Syarat torsi: torsi A = torsi B (agar setimbang)\nLangkah 2 — m_A·g·d_A = m_B·g·d_B → 30·2 = 40·d_B (g saling coret)\nLangkah 3 — 60 = 40·d_B → d_B = 1,5 m\nJadi anak B harus duduk 1,5 m dari poros (di sisi berlawanan A).\n\nContoh 3 — Kekekalan momentum sudut penari.\nSeorang penari berputar dengan momen inersia 6 kg·m^2 pada 2 putaran/s, lalu menarik tangannya sehingga momen inersia menjadi 2 kg·m^2. Hitung laju putaran barunya.\n\nDiketahui: I1 = 6 kg·m^2; f1 = 2 putaran/s; I2 = 2 kg·m^2.\nDitanya: laju putaran baru f2.\n\nJawab:\nLangkah 1 — Kekekalan momentum sudut: I1·ω1 = I2·ω2 (ω = 2π·f, faktor 2π saling coret sehingga I1·f1 = I2·f2)\nLangkah 2 — 6·2 = 2·f2 → 12 = 2·f2\nLangkah 3 — f2 = 6 putaran/s\nJadi laju putaran meningkat menjadi 6 putaran/s (tiga kali lipat, karena momen inersia menjadi sepertiganya).",
+    "latihan": [
+      "Sebuah papan jungkat-jungkit sepanjang 6 m ditumpu di tengah. Anak A (30 kg) duduk 2 m dari poros. Di jarak berapa anak B (40 kg) harus duduk agar setimbang? (g = 10 m/s^2)",
+      "Sebuah tangga homogen bersandar pada dinding licin dan lantai kasar. Jelaskan gaya-gaya yang bekerja dan tuliskan tiga persamaan kesetimbangan (ΣF_x = 0, ΣF_y = 0, Στ = 0).",
+      "Seorang penari berputar dengan momen inersia 6 kg·m^2 pada 2 putaran/s, lalu menarik tangannya sehingga momen inersia menjadi 2 kg·m^2. Gunakan kekekalan momentum sudut untuk menghitung laju putaran barunya.",
+      "Sebuah batang homogen 3 m berberat 150 N ditumpu engsel di ujung kiri dan ditahan tali vertikal di ujung kanan. Sebuah beban 100 N digantung 2 m dari engsel. Hitung tegangan tali.",
+      "Sebuah papan iklan homogen 40 kg digantung pada batang horizontal 2 m yang ditopang engsel di dinding dan kabel membentuk sudut 30° dengan batang. Hitung tegangan kabel (g = 10 m/s^2).",
+      "Sebuah cakram (I = 0,4 kg·m^2) berputar 10 rad/s. Sekeping massa dijatuhkan di atasnya sehingga momen inersia total menjadi 0,6 kg·m^2. Hitung kecepatan sudut baru dengan kekekalan momentum sudut."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Static Equilibrium & Angular Momentum",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "HyperPhysics — Torque & Angular Momentum",
+        "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-8.1",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 8,
+    "babTitle": "Fluida",
+    "code": "8.1",
+    "title": "Tekanan Hidrostatis & Hukum Archimedes",
+    "ringkasan": "Fluida (zat cair dan gas) memiliki sifat mengalir dan menyesuaikan bentuk wadahnya, dan hukum-hukumnya sangat relevan di pertambangan: air tanah yang membanjiri lubang tambang, lumpur pengeboran, sistem pompa, dan pemisahan mineral semua diatur oleh mekanika fluida. Bab ini fokus pada fluida statis (fluida diam). Konsep dasarnya adalah tekanan, yang didefinisikan sebagai gaya tegak lurus per satuan luas: P = F/A (satuan pascal, 1 Pa = 1 N/m^2). Karena luas berada di penyebut, gaya yang sama pada luas kecil menghasilkan tekanan besar — itulah mengapa pisau tajam (luas kontak kecil) memotong lebih mudah dan sepatu berhak runcing memberi tekanan tinggi pada lantai.\n\nTekanan hidrostatis adalah tekanan yang timbul akibat berat kolom fluida di atas suatu titik: P = ρ·g·h, dengan ρ massa jenis fluida (kg/m^3), g percepatan gravitasi, dan h kedalaman diukur dari permukaan fluida. Fakta penting dan sering mengejutkan: tekanan hidrostatis hanya bergantung pada kedalaman dan massa jenis, TIDAK pada bentuk atau lebar wadah. Air di kedalaman 10 m dalam pipa sempit dan dalam danau lebar memiliki tekanan hidrostatis yang sama. Tekanan total (tekanan mutlak/absolut) di kedalaman h adalah jumlah tekanan atmosfer di permukaan dan tekanan hidrostatis: P = P_0 + ρ·g·h, dengan P_0 tekanan atmosfer (≈ 1,013 × 10^5 Pa di permukaan laut).\n\nHukum Pascal menyatakan bahwa tekanan yang diberikan pada fluida tertutup diteruskan sama besar ke segala arah dan ke seluruh bagian fluida. Prinsip ini adalah dasar sistem hidrolik: pada dongkrak dan rem hidrolik, gaya kecil pada piston berpenampang kecil menghasilkan tekanan yang diteruskan ke piston berpenampang besar, menghasilkan gaya jauh lebih besar: F1/A1 = F2/A2. Ini adalah 'pengungkit hidraulik' — memperbesar gaya dengan mengorbankan jarak. Alat berat tambang seperti excavator, bulldozer, dan crane mengandalkan sistem hidrolik ini untuk mengangkat beban raksasa dengan input gaya yang wajar.\n\nHukum Archimedes menjelaskan gaya apung (buoyancy): sebuah benda yang tercelup sebagian atau seluruhnya dalam fluida mengalami gaya ke atas yang besarnya sama dengan berat fluida yang dipindahkan (dipindahkan = digantikan oleh volume benda yang tercelup). Secara matematis F_apung = ρ_fluida·g·V_tercelup. Gaya apung ini muncul karena tekanan hidrostatis di dasar benda lebih besar daripada di puncaknya (karena lebih dalam), menghasilkan gaya netto ke atas. Berat benda saat di dalam fluida (berat semu) sama dengan berat sesungguhnya dikurangi gaya apung.\n\nDari Hukum Archimedes muncul tiga kemungkinan. Benda mengapung bila gaya apung (maksimum, saat seluruhnya tercelup) melebihi beratnya, yang setara dengan ρ_benda < ρ_fluida; saat mengapung, hanya sebagian benda tercelup sampai gaya apung tepat menyamai berat. Benda melayang (di sembarang kedalaman) bila ρ_benda = ρ_fluida. Benda tenggelam bila ρ_benda > ρ_fluida. Prinsip ini dipakai untuk menentukan massa jenis bijih dan, dalam proses flotasi, memisahkan mineral berharga dari batuan sisa berdasarkan perbedaan massa jenis dan sifat permukaannya.\n\nKesalahan umum: (1) mengira tekanan bergantung pada bentuk atau volume wadah (padahal hanya pada kedalaman); (2) tertukar antara tekanan mutlak dan tekanan hidrostatis (gauge); (3) memakai volume total benda pada rumus gaya apung padahal yang dipakai adalah volume yang tercelup; dan (4) tertukar antara massa jenis benda dan massa jenis fluida.",
+    "rumus": [
+      "Tekanan: P = F / A (satuan Pa = N/m^2)",
+      "Tekanan hidrostatis: P = ρ·g·h",
+      "Tekanan mutlak (absolut): P = P_0 + ρ·g·h",
+      "Hukum Pascal (hidrolik): F1 / A1 = F2 / A2",
+      "Gaya apung Archimedes: F_apung = ρ_fluida·g·V_tercelup",
+      "Berat semu: w_semu = w − F_apung",
+      "Syarat mengapung: ρ_benda < ρ_fluida",
+      "Syarat melayang: ρ_benda = ρ_fluida"
+    ],
+    "contoh": "Contoh 1 — Gaya apung dan berat semu.\nSebuah balok logam 5 kg bervolume 2 × 10^-3 m^3 dicelupkan seluruhnya ke air (ρ_air = 1000 kg/m^3, g = 10 m/s^2). Tentukan gaya apung dan berat semunya.\n\nDiketahui: m = 5 kg; V = 2 × 10^-3 m^3 (tercelup penuh); ρ_air = 1000 kg/m^3; g = 10 m/s^2.\nDitanya: F_apung dan w_semu.\n\nJawab:\nLangkah 1 — Berat di udara: w = m·g = 5·10 = 50 N\nLangkah 2 — Gaya apung: F_apung = ρ_air·g·V = 1000·10·0,002 = 20 N\nLangkah 3 — Berat semu: w_semu = w − F_apung = 50 − 20 = 30 N\nJadi gaya apung 20 N dan berat balok di dalam air 30 N.\n\nContoh 2 — Dongkrak hidrolik.\nSebuah dongkrak hidrolik punya piston kecil 5 cm^2 dan piston besar 250 cm^2. Berapa gaya pada piston kecil untuk mengangkat mobil 12000 N?\n\nDiketahui: A1 = 5 cm^2; A2 = 250 cm^2; F2 = 12000 N.\nDitanya: gaya F1 pada piston kecil.\n\nJawab:\nLangkah 1 — Hukum Pascal: F1/A1 = F2/A2\nLangkah 2 — F1 = F2·(A1/A2) = 12000·(5/250) = 12000·0,02\nLangkah 3 — F1 = 240 N\nJadi cukup gaya 240 N pada piston kecil untuk mengangkat mobil 12000 N (perbandingan luas 1:50 melipatgandakan gaya 50 kali).\n\nContoh 3 — Massa jenis bijih dari berat semu.\nSebuah bongkahan bijih bermassa 780 g di udara, dan berat semunya setara 680 g saat tercelup di air (g = 10 m/s^2, ρ_air = 1000 kg/m^3). Tentukan volume dan massa jenis bijih.\n\nDiketahui: m = 0,780 kg (di udara); m_semu = 0,680 kg (di air); ρ_air = 1000 kg/m^3.\nDitanya: volume V dan massa jenis ρ.\n\nJawab:\nLangkah 1 — Gaya apung = selisih berat: F_apung = (0,780 − 0,680)·g = 0,100·10 = 1 N\nLangkah 2 — Dari F_apung = ρ_air·g·V: V = F_apung/(ρ_air·g) = 1/(1000·10) = 1 × 10^-4 m^3\nLangkah 3 — Massa jenis bijih: ρ = m/V = 0,780/(1 × 10^-4) = 7800 kg/m^3\nJadi volume bijih 1 × 10^-4 m^3 dan massa jenisnya 7800 kg/m^3 (mendekati besi).",
+    "latihan": [
+      "Hitung tekanan hidrostatis pada kedalaman 15 m di dalam air tanah tambang (ρ = 1000 kg/m^3, g = 10 m/s^2). Berapa pula tekanan mutlaknya jika P_atm = 1,0 × 10^5 Pa?",
+      "Sebuah dongkrak hidrolik memiliki piston kecil berpenampang 5 cm^2 dan piston besar 250 cm^2. Berapa gaya pada piston kecil yang diperlukan untuk mengangkat mobil seberat 12000 N?",
+      "Sebuah bongkahan bijih memiliki massa 780 g di udara dan berat semu setara 680 g saat tercelup di air. Tentukan volume dan massa jenis bijih tersebut (g = 10 m/s^2, ρ_air = 1000 kg/m^3).",
+      "Sebuah balok kayu (ρ = 600 kg/m^3) mengapung di air. Berapa bagian (persentase) volume balok yang berada di bawah permukaan air?",
+      "Sebuah bendungan menahan air setinggi 8 m. Hitung tekanan hidrostatis di dasar bendungan (ρ = 1000 kg/m^3, g = 10 m/s^2).",
+      "Sebuah benda bermassa jenis 2500 kg/m^3 dan volume 4 × 10^-3 m^3 tenggelam sepenuhnya di air. Hitung berat semunya (ρ_air = 1000 kg/m^3, g = 10 m/s^2)."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Fluid Statics",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "HyperPhysics — Pressure & Buoyancy",
+        "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html"
+      }
+    ]
+  },
+  {
+    "id": "fisika-1-8.2",
+    "subject": "Fisika 1",
+    "semester": 1,
+    "bab": 8,
+    "babTitle": "Fluida",
+    "code": "8.2",
+    "title": "Fluida Dinamis: Kontinuitas & Bernoulli",
+    "ringkasan": "Fluida dinamis mempelajari fluida yang mengalir — topik yang penting untuk sistem perpipaan air tambang, ventilasi terowongan, pompa lumpur, dan pengukuran aliran. Karena aliran fluida nyata sangat rumit, kita mulai dengan model fluida ideal yang menyederhanakan namun tetap memberi perkiraan berguna. Fluida ideal diasumsikan: tak termampatkan (incompressible, massa jenis ρ tetap), tak kental (nonviscous, tanpa gesekan internal antar lapisan fluida), dan alirannya tunak/laminer (steady, kecepatan di tiap titik tetap terhadap waktu dan tak berpusar). Meski nyata tak persis demikian, model ini akurat untuk banyak kasus praktis dengan kecepatan sedang.\n\nDebit (laju aliran volume) adalah volume fluida yang melewati suatu penampang per satuan waktu: Q = A·v (satuan m^3/s), dengan A luas penampang pipa dan v kelajuan aliran. Persamaan kontinuitas menyatakan bahwa untuk fluida tak termampatkan yang mengalir dalam pipa, debit selalu sama di setiap penampang: A1·v1 = A2·v2. Ini adalah pernyataan kekekalan massa — fluida tidak menumpuk atau lenyap di sepanjang pipa. Konsekuensi yang bisa diamati langsung: di bagian pipa yang menyempit (A kecil), fluida harus mengalir lebih cepat (v besar) agar debit tetap. Itulah mengapa air keran memancar lebih deras dan jauh ketika lubang keluar dipersempit dengan jari, dan mengapa sungai mengalir lebih cepat di bagian yang sempit.\n\nAsas Bernoulli adalah penerapan hukum kekekalan energi pada fluida yang mengalir. Ia menyatakan bahwa sepanjang suatu garis aliran, jumlah tiga suku selalu tetap: tekanan P, energi kinetik per satuan volume ½·ρ·v^2, dan energi potensial per satuan volume ρ·g·h. Ditulis: P + ½·ρ·v^2 + ρ·g·h = konstan. Bentuk perbandingan antara dua titik: P1 + ½·ρ·v1^2 + ρ·g·h1 = P2 + ½·ρ·v2^2 + ρ·g·h2. Setiap suku berdimensi tekanan (Pa) atau energi per volume (J/m^3), yang setara. Persamaan ini menghubungkan tekanan, kelajuan, dan ketinggian dalam satu neraca energi.\n\nKonsekuensi paling terkenal dari Bernoulli adalah: pada ketinggian yang sama, di tempat fluida mengalir lebih cepat tekanannya justru lebih rendah, dan sebaliknya. Ini tampak berlawanan dengan intuisi tetapi merupakan konsekuensi langsung kekekalan energi: jika kelajuan (energi kinetik) meningkat, tekanan (yang menyimpan energi) harus turun agar totalnya tetap. Prinsip ini menjelaskan banyak fenomena: gaya angkat sayap pesawat (udara lebih cepat di sisi atas sayap → tekanan lebih rendah → gaya angkat ke atas), cara kerja venturi meter dan tabung pitot untuk mengukur kelajuan aliran, penyemprot parfum, dan gaya yang menarik dua kapal berdekatan saling mendekat.\n\nKasus khusus Bernoulli yang berguna adalah teorema Torricelli: kelajuan pancaran fluida yang keluar dari lubang kecil pada dinding tangki di kedalaman h dari permukaan adalah v = √(2·g·h) — sama seperti kelajuan benda jatuh bebas dari ketinggian h. Ini diperoleh dengan menerapkan Bernoulli antara permukaan (tekanan atmosfer, kelajuan turun ≈ 0) dan lubang (tekanan atmosfer). Di pertambangan, prinsip-prinsip ini mendasari desain sistem ventilasi udara terowongan, pengukuran aliran air dan udara, serta perhitungan kapasitas pompa dan pipa.\n\nKesalahan umum: (1) memakai Bernoulli pada fluida yang sangat kental atau aliran turbulen tanpa koreksi; (2) mengira tekanan lebih tinggi di tempat aliran lebih cepat (justru sebaliknya); (3) lupa menyertakan suku ketinggian ρ·g·h saat pipa tidak horizontal; dan (4) tertukar antara debit (m^3/s) dan kelajuan (m/s).",
+    "rumus": [
+      "Debit: Q = A·v (satuan m^3/s)",
+      "Persamaan kontinuitas: A1·v1 = A2·v2",
+      "Asas Bernoulli: P + ½·ρ·v^2 + ρ·g·h = konstan",
+      "Bernoulli (2 titik): P1 + ½·ρ·v1^2 + ρ·g·h1 = P2 + ½·ρ·v2^2 + ρ·g·h2",
+      "Pipa horizontal (h1 = h2): P1 + ½·ρ·v1^2 = P2 + ½·ρ·v2^2",
+      "Teorema Torricelli (kelajuan bocor): v = √(2·g·h)",
+      "Hubungan luas lingkaran: A = π·r^2 = ¼·π·d^2"
+    ],
+    "contoh": "Contoh 1 — Pipa menyempit (kontinuitas + Bernoulli).\nAir mengalir dalam pipa horizontal menyempit. Bagian lebar: A1 = 8 × 10^-3 m^2, v1 = 2 m/s, P1 = 1,8 × 10^5 Pa. Bagian sempit: A2 = 2 × 10^-3 m^2. (ρ = 1000 kg/m^3). Tentukan v2 dan P2.\n\nDiketahui: A1 = 8 × 10^-3 m^2; v1 = 2 m/s; P1 = 1,8 × 10^5 Pa; A2 = 2 × 10^-3 m^2; ρ = 1000 kg/m^3; horizontal.\nDitanya: v2 dan P2.\n\nJawab:\nLangkah 1 — Kontinuitas: A1·v1 = A2·v2 → (8 × 10^-3)·2 = (2 × 10^-3)·v2 → 0,016 = 0,002·v2 → v2 = 8 m/s\nLangkah 2 — Bernoulli horizontal: P1 + ½·ρ·v1^2 = P2 + ½·ρ·v2^2\nLangkah 3 — Substitusi: 180000 + ½·1000·4 = P2 + ½·1000·64 → 180000 + 2000 = P2 + 32000\nLangkah 4 — P2 = 182000 − 32000 = 150000 Pa = 1,5 × 10^5 Pa\nJadi v2 = 8 m/s dan P2 = 1,5 × 10^5 Pa (tekanan turun karena aliran mempercepat).\n\nContoh 2 — Kebocoran tangki (Torricelli).\nSebuah tangki air berlubang di dinding pada kedalaman 5 m dari permukaan air. Hitung kelajuan pancaran keluar (g = 10 m/s^2).\n\nDiketahui: h = 5 m; g = 10 m/s^2.\nDitanya: kelajuan pancaran v.\n\nJawab:\nLangkah 1 — Teorema Torricelli: v = √(2·g·h)\nLangkah 2 — Substitusi: v = √(2·10·5) = √100\nLangkah 3 — v = 10 m/s\nJadi air memancar keluar dengan kelajuan 10 m/s.\n\nContoh 3 — Pipa mengecil (kontinuitas dengan diameter).\nAir mengalir dalam pipa berdiameter mengecil dari 12 cm menjadi 4 cm. Jika kelajuan di bagian lebar 1,5 m/s, hitung kelajuan di bagian sempit.\n\nDiketahui: d1 = 12 cm; d2 = 4 cm; v1 = 1,5 m/s.\nDitanya: kelajuan v2.\n\nJawab:\nLangkah 1 — Kontinuitas dengan luas lingkaran (A = ¼·π·d^2): d1^2·v1 = d2^2·v2 (π/4 saling coret)\nLangkah 2 — Substitusi: 12^2·1,5 = 4^2·v2 → 144·1,5 = 16·v2 → 216 = 16·v2\nLangkah 3 — v2 = 216/16 = 13,5 m/s\nJadi kelajuan di bagian sempit 13,5 m/s (naik 9 kali karena luas mengecil 9 kali).",
+    "latihan": [
+      "Air mengalir dalam pipa berdiameter yang mengecil dari 12 cm menjadi 4 cm. Jika kelajuan di bagian lebar 1,5 m/s, hitung kelajuan di bagian sempit menggunakan persamaan kontinuitas.",
+      "Sebuah tangki air berlubang di dinding pada kedalaman 5 m dari permukaan air. Gunakan teorema Torricelli untuk menghitung kelajuan pancaran air keluar (g = 10 m/s^2).",
+      "Air mengalir naik dalam pipa dari lantai (v1 = 3 m/s, P1 = 2 × 10^5 Pa) ke ketinggian 4 m di mana penampangnya sama. Gunakan Bernoulli untuk menghitung tekanan di bagian atas (ρ = 1000 kg/m^3, g = 10 m/s^2).",
+      "Sebuah pipa mendatar berpenampang 6 × 10^-3 m^2 mengalirkan air dengan debit 0,012 m^3/s. Hitung kelajuan aliran dan waktu untuk mengisi tangki 600 liter.",
+      "Sebuah venturi meter memiliki penampang lebar 10 cm^2 (v = 2 m/s) dan penampang sempit 4 cm^2. Hitung kelajuan di penampang sempit dan beda tekanan antara kedua bagian (ρ = 1000 kg/m^3).",
+      "Air keluar dari lubang di dasar tangki setinggi 3,2 m. Hitung kelajuan pancaran dan debit jika luas lubang 2 cm^2 (g = 10 m/s^2)."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax University Physics Vol. 1 — Fluid Dynamics",
+        "url": "https://openstax.org/details/books/university-physics-volume-1"
+      },
+      {
+        "label": "HyperPhysics — Bernoulli Equation",
+        "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html"
+      }
+    ]
+  }
+]

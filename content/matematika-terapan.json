@@ -1,0 +1,491 @@
+[
+  {
+    "id": "matematika-terapan-1.1",
+    "subject": "Matematika Terapan",
+    "semester": 2,
+    "bab": 1,
+    "babTitle": "Kalkulus Multivariabel",
+    "code": "1.1",
+    "title": "Fungsi Dua/Tiga Peubah & Turunan Parsial",
+    "ringkasan": "Di Kalkulus 1 kamu terbiasa dengan fungsi satu peubah y = f(x): satu masukan menghasilkan satu keluaran, dan grafiknya sebuah kurva di bidang. Tetapi kenyataan di lapangan hampir tidak pernah sesederhana itu. Kadar bijih di sebuah lokasi bergantung pada kedalaman DAN posisi horizontal; suhu batuan bergantung pada tiga koordinat ruang sekaligus; biaya penambangan bergantung pada volume galian, jarak angkut, dan kadar sekaligus. Untuk menggambarkan situasi seperti ini kita butuh fungsi banyak peubah. Fungsi dua peubah ditulis z = f(x, y): masukannya adalah pasangan (x, y) dan keluarannya satu bilangan z. Fungsi tiga peubah ditulis w = f(x, y, z). Himpunan semua (x, y) yang boleh dimasukkan disebut domain, dan himpunan nilai z yang keluar disebut range — konsep yang sama persis dengan Kalkulus 1, hanya domainnya kini sebuah daerah di bidang, bukan interval di garis bilangan.\n\nBagaimana membayangkan grafiknya? Grafik z = f(x, y) bukan lagi kurva, melainkan sebuah permukaan (surface) di ruang tiga dimensi — bayangkan bentang alam bukit dan lembah, di mana tinggi tanah di atas titik (x, y) adalah nilai z. Karena menggambar permukaan 3D di kertas itu sulit, alat bantu terpenting adalah kurva ketinggian atau kontur (level curve): kita iris permukaan dengan bidang datar z = konstan, lalu proyeksikan garis potongnya ke bidang xy. Inilah peta topografi yang sudah biasa kamu lihat di tambang — garis-garis yang menghubungkan titik-titik berketinggian sama. Kontur yang rapat berarti lereng curam; kontur renggang berarti landai.\n\nSekarang inti topik ini: turunan parsial. Di Kalkulus 1, turunan mengukur laju perubahan. Tetapi di fungsi dua peubah, 'perubahan' bisa ke arah mana saja. Turunan parsial menyederhanakan masalah dengan mengukur laju perubahan terhadap SATU peubah saja, sementara peubah lain kita bekukan (anggap konstan). Notasinya memakai lambang ∂ (dibaca 'del' atau 'do'), bukan huruf d biasa: ∂f/∂x dibaca 'turunan parsial f terhadap x'. Aturan praktisnya sangat memudahkan: untuk menghitung ∂f/∂x, perlakukan y seolah-olah angka tetap (misalnya bayangkan y = 7), lalu turunkan seperti Kalkulus 1 biasa. Untuk ∂f/∂y, giliran x yang dibekukan. Semua aturan turunan lama — aturan pangkat, hasil kali, hasil bagi, rantai — tetap berlaku penuh.\n\nSecara fisik dan geometris, ∂f/∂x di sebuah titik menjawab pertanyaan: 'jika saya melangkah sedikit ke arah sumbu x saja (tanpa mengubah y), seberapa cepat nilai f berubah?' Pada gambar permukaan, ini sama dengan kemiringan garis singgung permukaan pada irisan sejajar sumbu x. Kita juga bisa menurunkan lagi hasilnya. Turunan parsial kedua ∂²f/∂x² adalah turunan dari ∂f/∂x sekali lagi terhadap x. Yang menarik adalah turunan campuran ∂²f/∂x∂y (turunkan dulu terhadap y, lalu terhadap x). Teorema Clairaut menjamin bahwa untuk fungsi yang mulus (turunannya kontinu), urutan tidak penting: ∂²f/∂x∂y = ∂²f/∂y∂x. Ini bukan kebetulan, melainkan sifat mendalam yang sering dipakai untuk memeriksa apakah sebuah medan berasal dari fungsi potensial.\n\nBeberapa kesalahan umum patut diwaspadai sejak awal. Pertama, lupa membekukan peubah lain — saat menghitung ∂f/∂x, suku yang hanya memuat y (misalnya −y³) turunannya NOL, bukan diikutkan. Kedua, salah menerapkan aturan hasil kali ketika kedua faktor memuat peubah yang sama. Ketiga, keliru mengira ∂ sama dengan d biasa; keduanya berbeda makna. Turunan parsial adalah fondasi seluruh bab kalkulus multivariabel: dari sini kita bangun gradien, bidang singgung, aproksimasi linear, hingga optimasi banyak peubah di topik-topik berikutnya.",
+    "rumus": [
+      "Fungsi dua peubah: z = f(x, y)  (masukan pasangan (x, y), keluaran z)",
+      "Fungsi tiga peubah: w = f(x, y, z)",
+      "Definisi turunan parsial terhadap x: ∂f/∂x = limit h→0 [ f(x+h, y) − f(x, y) ] / h",
+      "Definisi turunan parsial terhadap y: ∂f/∂y = limit k→0 [ f(x, y+k) − f(x, y) ] / k",
+      "Aturan praktis ∂f/∂x: turunkan terhadap x, anggap y sebagai konstanta",
+      "Aturan praktis ∂f/∂y: turunkan terhadap y, anggap x sebagai konstanta",
+      "Notasi alternatif: ∂f/∂x = f_x,  ∂f/∂y = f_y",
+      "Turunan parsial kedua murni: ∂²f/∂x² = ∂/∂x (∂f/∂x);  ∂²f/∂y² = ∂/∂y (∂f/∂y)",
+      "Turunan parsial campuran: ∂²f/∂x∂y = ∂/∂x (∂f/∂y)",
+      "Teorema Clairaut: jika turunan kontinu, ∂²f/∂x∂y = ∂²f/∂y∂x",
+      "Aturan rantai parsial (x, y fungsi t): df/dt = (∂f/∂x)(dx/dt) + (∂f/∂y)(dy/dt)"
+    ],
+    "contoh": "Contoh 1 (dasar). Diberikan f(x, y) = 3x²y + 2x − y³. Hitung ∂f/∂x dan ∂f/∂y, lalu evaluasi di titik (1, 2).\n\nLangkah 1: Cari ∂f/∂x. Bekukan y (anggap angka tetap). Turunkan tiap suku terhadap x.\n- Suku 3x²y: y konstan, turunan 3x² adalah 6x, dikali y → 6xy.\n- Suku 2x: turunannya 2.\n- Suku −y³: tidak ada x, dianggap konstan, turunannya 0.\nJadi ∂f/∂x = 6xy + 2.\n\nLangkah 2: Cari ∂f/∂y. Sekarang bekukan x.\n- Suku 3x²y: 3x² konstan, turunan y adalah 1, jadi → 3x².\n- Suku 2x: tidak ada y → 0.\n- Suku −y³: turunannya −3y².\nJadi ∂f/∂y = 3x² − 3y².\n\nLangkah 3: Evaluasi di (x, y) = (1, 2).\n- ∂f/∂x = 6(1)(2) + 2 = 12 + 2 = 14.\n- ∂f/∂y = 3(1)² − 3(2)² = 3 − 12 = −9.\n\nLangkah 4: Tafsirkan. Di titik (1, 2), menambah x sedikit (y tetap) membuat f naik dengan laju 14 per satuan x; menambah y sedikit (x tetap) membuat f turun dengan laju 9 per satuan y.\n\nContoh 2 (aturan rantai & hasil kali). Diberikan f(x, y) = x·e^(xy). Hitung ∂f/∂x dan ∂f/∂y.\n\nLangkah 1: ∂f/∂x. Di sini x muncul dua kali (faktor x di depan DAN di dalam e^(xy)), jadi pakai aturan hasil kali dengan u = x dan v = e^(xy). Bekukan y.\n- u' = 1, dan v = e^(xy) dengan v' terhadap x = e^(xy)·(y) (aturan rantai, turunan xy terhadap x adalah y).\n- ∂f/∂x = u'v + uv' = 1·e^(xy) + x·(y·e^(xy)) = e^(xy)(1 + xy).\n\nLangkah 2: ∂f/∂y. Sekarang faktor x di depan adalah konstanta terhadap y. Hanya e^(xy) yang bergantung y.\n- Turunan e^(xy) terhadap y adalah e^(xy)·x.\n- ∂f/∂y = x·(x·e^(xy)) = x²·e^(xy).\n\nContoh 3 (verifikasi Clairaut). Diberikan f(x, y) = x²y³. Tunjukkan ∂²f/∂x∂y = ∂²f/∂y∂x.\n\nLangkah 1: Turunan pertama. ∂f/∂x = 2x·y³ ; ∂f/∂y = x²·3y² = 3x²y².\n\nLangkah 2: Turunkan ∂f/∂x terhadap y: ∂/∂y (2xy³) = 2x·3y² = 6xy².\n\nLangkah 3: Turunkan ∂f/∂y terhadap x: ∂/∂x (3x²y²) = 6x·y² = 6xy².\n\nLangkah 4: Kedua hasil sama, 6xy². Teorema Clairaut terbukti pada fungsi ini — urutan penurunan tidak mengubah hasil.",
+    "latihan": [
+      "Diberikan f(x, y) = x³ − 4xy + 5y². Tentukan ∂f/∂x dan ∂f/∂y, lalu evaluasi keduanya di titik (2, −1).",
+      "Untuk g(x, y) = x·sin(y) + y·e^x, hitung ∂g/∂x dan ∂g/∂y.",
+      "Diberikan h(x, y) = x²y³. Hitung keempat turunan parsial kedua ∂²h/∂x², ∂²h/∂y², ∂²h/∂x∂y, ∂²h/∂y∂x, dan tunjukkan dua yang campuran bernilai sama.",
+      "Untuk f(x, y) = ln(x² + y²), tentukan ∂f/∂x dan ∂f/∂y menggunakan aturan rantai.",
+      "Sebuah fungsi tiga peubah T(x, y, z) = x²y + y²z + z²x menyatakan suhu batuan. Hitung ∂T/∂x, ∂T/∂y, dan ∂T/∂z.",
+      "Diberikan f(x, y) = e^(x²+y). Tentukan ∂f/∂x dan ∂f/∂y, lalu evaluasi keduanya di titik (0, 0)."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Volume 3 — Partial Derivatives",
+        "url": "https://openstax.org/details/books/calculus-volume-3"
+      },
+      {
+        "label": "MIT OCW 18.02 Multivariable Calculus",
+        "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/"
+      }
+    ]
+  },
+  {
+    "id": "matematika-terapan-1.2",
+    "subject": "Matematika Terapan",
+    "semester": 2,
+    "bab": 1,
+    "babTitle": "Kalkulus Multivariabel",
+    "code": "1.2",
+    "title": "Gradien & Bidang Singgung",
+    "ringkasan": "Setelah menguasai turunan parsial, langkah alami berikutnya adalah menggabungkan semua turunan parsial sebuah fungsi menjadi satu objek yang lebih kuat: gradien. Gradien fungsi f(x, y) adalah sebuah VEKTOR yang komponen-komponennya adalah turunan-turunan parsialnya: ∇f = (∂f/∂x, ∂f/∂y). Lambang ∇ dibaca 'nabla' atau 'del'. Untuk fungsi tiga peubah, ∇f = (∂f/∂x, ∂f/∂y, ∂f/∂z). Perhatikan perbedaan penting: turunan parsial adalah bilangan (skalar) yang memberi laju perubahan ke satu arah sumbu, sedangkan gradien adalah vektor yang merangkum kepekaan fungsi ke SEMUA arah sumbu sekaligus.\n\nGradien punya makna geometris yang sangat berguna dan mudah diingat: di setiap titik, ∇f menunjuk ke arah kenaikan tercepat fungsi, dan besarnya (panjang vektor |∇f|) sama dengan laju kenaikan tercuram itu. Bayangkan kamu berdiri di lereng tambang. Gradien menunjuk ke arah paling curam menanjak. Arah berlawanan, −∇f, adalah arah paling curam menurun — persis arah air akan mengalir jika ditumpahkan di titik itu. Inilah alasan gradien dipakai luas dalam analisis kemiringan lereng, perencanaan drainase, dan optimasi. Di puncak bukit atau dasar lembah (titik ekstrem), gradien bernilai nol karena tidak ada arah yang 'lebih tinggi' lagi — konsep ini menjadi dasar mencari maksimum dan minimum fungsi banyak peubah.\n\nGradien juga membuka pintu ke turunan berarah (directional derivative). Turunan parsial hanya mengukur laju perubahan sejajar sumbu x atau y. Tapi bagaimana jika kita ingin tahu laju perubahan ke arah miring, misalnya arah timur laut? Jawabannya: pilih vektor satuan u (panjang 1) yang menunjuk arah itu, lalu hitung D_u f = ∇f · u (perkalian titik antara gradien dan arah). Rumus ini juga menjelaskan mengapa gradien adalah arah tercuram: perkalian titik maksimum ketika u searah dengan ∇f. Sifat penting lain: gradien selalu tegak lurus terhadap kurva ketinggian (level curve) yang melewati titik itu — inilah mengapa pada peta topografi arah paling curam selalu memotong garis kontur secara tegak lurus.\n\nKarena permukaan z = f(x, y) mulus, di setiap titik ia punya bidang singgung (tangent plane) — analog langsung dengan garis singgung di Kalkulus 1, tetapi kini satu dimensi lebih tinggi. Alih-alih satu kemiringan, bidang singgung memakai DUA kemiringan: f_x(a, b) ke arah x dan f_y(a, b) ke arah y. Bidang ini menempel pada permukaan di titik singgung dan menjadi 'perkiraan datar terbaik' dari permukaan di sekitar titik itu. Persamaannya z = f(a, b) + f_x(a, b)(x − a) + f_y(a, b)(y − b).\n\nAplikasi paling praktis dari bidang singgung adalah aproksimasi linear (linearisasi): memperkirakan nilai f di titik yang dekat dengan (a, b) tanpa menghitung ulang seluruh fungsi yang mungkin rumit. Ini dipakai untuk analisis rambatan galat (error propagation) — misalnya jika pengukuran x dan y punya sedikit ketidakpastian, seberapa besar ketidakpastian yang merambat ke hasil f? Kesalahan umum yang perlu diwaspadai: lupa menormalkan vektor arah menjadi vektor satuan sebelum menghitung turunan berarah (hasilnya akan salah skala), dan tertukar antara f(a, b) sebagai bilangan versus f sebagai fungsi. Gradien dan bidang singgung menghubungkan aljabar turunan parsial dengan geometri permukaan, dan menjadi bekal langsung untuk optimasi multivariabel.",
+    "rumus": [
+      "Gradien (2 peubah): ∇f = (∂f/∂x, ∂f/∂y)",
+      "Gradien (3 peubah): ∇f = (∂f/∂x, ∂f/∂y, ∂f/∂z)",
+      "Besar gradien (2 peubah): |∇f| = √((∂f/∂x)² + (∂f/∂y)²)",
+      "Turunan berarah: D_u f = ∇f · u, dengan u vektor satuan (|u| = 1)",
+      "Membuat vektor satuan dari v: u = v / |v|",
+      "Nilai maksimum turunan berarah = |∇f|, tercapai saat u searah ∇f",
+      "Gradien tegak lurus kurva ketinggian f(x, y) = k di titik itu",
+      "Bidang singgung di (a, b): z = f(a,b) + f_x(a,b)·(x − a) + f_y(a,b)·(y − b)",
+      "Aproksimasi linear: f(x,y) ≈ f(a,b) + f_x(a,b)·(x − a) + f_y(a,b)·(y − b)",
+      "Vektor normal permukaan z = f(x,y): n = (f_x, f_y, −1)"
+    ],
+    "contoh": "Contoh 1 (gradien & bidang singgung). Diberikan f(x, y) = x² + y². (a) Cari gradien di titik (3, 4). (b) Tentukan persamaan bidang singgung permukaan z = f(x, y) di titik itu.\n\nLangkah 1: Hitung turunan parsial. ∂f/∂x = 2x ; ∂f/∂y = 2y.\n\nLangkah 2: Bentuk gradien dan evaluasi di (3, 4). ∇f = (2x, 2y) → ∇f(3, 4) = (6, 8).\n\nLangkah 3: Besar gradien. |∇f| = √(6² + 8²) = √(36 + 64) = √100 = 10. Arah kenaikan tercepat searah (6, 8), lajunya 10.\n\nLangkah 4: Hitung f(3, 4) = 9 + 16 = 25.\n\nLangkah 5: Susun bidang singgung dengan a = 3, b = 4, f_x = 6, f_y = 8.\nz = 25 + 6(x − 3) + 8(y − 4).\n\nLangkah 6: Sederhanakan. z = 25 + 6x − 18 + 8y − 32 = 6x + 8y − 25. Jadi bidang singgungnya z = 6x + 8y − 25.\n\nContoh 2 (turunan berarah). Untuk f(x, y) = x²y, hitung turunan berarah di titik (1, 2) ke arah vektor v = (3, 4).\n\nLangkah 1: Gradien. ∂f/∂x = 2xy, ∂f/∂y = x². Di (1, 2): ∇f = (2·1·2, 1²) = (4, 1).\n\nLangkah 2: Normalkan arah. |v| = √(3² + 4²) = √25 = 5, jadi vektor satuan u = (3/5, 4/5).\n\nLangkah 3: Perkalian titik. D_u f = ∇f · u = (4)(3/5) + (1)(4/5) = 12/5 + 4/5 = 16/5 = 3,2.\n\nLangkah 4: Tafsirkan. Bergerak ke arah (3, 4) dari titik (1, 2), f naik dengan laju 3,2 per satuan jarak. Bandingkan dengan laju tercuram |∇f| = √(4² + 1²) = √17 ≈ 4,12; arah (3,4) bukan arah tercuram sehingga lajunya lebih kecil.\n\nContoh 3 (aproksimasi linear). Gunakan linearisasi f(x, y) = √(x² + y²) di titik (3, 4) untuk menghampiri √(3,1² + 3,9²).\n\nLangkah 1: f(3, 4) = √(9 + 16) = 5.\n\nLangkah 2: Turunan parsial. ∂f/∂x = x/√(x²+y²), ∂f/∂y = y/√(x²+y²). Di (3, 4): f_x = 3/5 = 0,6 ; f_y = 4/5 = 0,8.\n\nLangkah 3: Rumus aproksimasi. f(x, y) ≈ 5 + 0,6(x − 3) + 0,8(y − 4).\n\nLangkah 4: Masukkan x = 3,1 (Δx = 0,1) dan y = 3,9 (Δy = −0,1).\n≈ 5 + 0,6(0,1) + 0,8(−0,1) = 5 + 0,06 − 0,08 = 4,98.\n\nLangkah 5: Bandingkan. Nilai sebenarnya √(9,61 + 15,21) = √24,82 ≈ 4,982. Hampiran linear 4,98 sangat dekat — cukup dari turunan parsial tanpa akar rumit.",
+    "latihan": [
+      "Diberikan f(x, y) = x²y + y. Tentukan ∇f di titik (2, 1) dan hitung besarnya |∇f|.",
+      "Untuk f(x, y) = x² + xy, hitung turunan berarah di titik (1, 2) ke arah vektor satuan u = (3/5, 4/5).",
+      "Tentukan persamaan bidang singgung permukaan z = x² − y² di titik (2, 1).",
+      "Untuk f(x, y) = x·e^y, cari arah kenaikan tercepat di titik (1, 0) dan besar laju kenaikan tercuram itu.",
+      "Gunakan aproksimasi linear f(x, y) = xy di titik (2, 3) untuk menghampiri (2,05)(2,98).",
+      "Diberikan f(x, y) = 100 − x² − 2y² (model ketinggian bukit). Tentukan arah yang harus ditempuh air (arah −∇f) di titik (3, 1)."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Volume 3 — The Gradient & Tangent Planes",
+        "url": "https://openstax.org/details/books/calculus-volume-3"
+      },
+      {
+        "label": "MIT OCW 18.02 — Gradient & Directional Derivatives",
+        "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/"
+      }
+    ]
+  },
+  {
+    "id": "matematika-terapan-2.1",
+    "subject": "Matematika Terapan",
+    "semester": 2,
+    "bab": 2,
+    "babTitle": "Integral Lipat",
+    "code": "2.1",
+    "title": "Integral Ganda: Luas & Volume",
+    "ringkasan": "Di Kalkulus 1, integral tentu ∫ f(x) dx menghitung luas di bawah kurva dengan cara menjumlahkan tak hingga banyak strip vertikal yang sangat tipis. Integral ganda (integral lipat dua) memperluas ide yang sama persis ke fungsi dua peubah. Alih-alih membelah daerah menjadi strip, kita membelahnya menjadi tak hingga banyak balok kecil (kolom-kolom vertikal) di atas sebuah daerah datar R, lalu menjumlahkan volume semua balok itu. Hasilnya adalah volume benda pejal yang terletak di bawah permukaan z = f(x, y) dan di atas daerah R. Jadi jika integral tunggal memberi luas, integral ganda memberi volume — kenaikan satu dimensi yang mengikuti pola yang sudah kamu kenal.\n\nNotasi bakunya ∫∫_R f(x, y) dA, dibaca 'integral ganda f atas daerah R', dengan dA melambangkan elemen luas kecil (potongan mini dari daerah R). Bagaimana menghitungnya? Kunci praktisnya adalah Teorema Fubini: sebuah integral ganda dapat dipecah menjadi dua integral tunggal yang dikerjakan berturutan, disebut integral berulang (iterated integral). Kita integralkan dulu terhadap satu peubah (integral BAGIAN DALAM, dengan peubah lain dibekukan seperti pada turunan parsial), lalu integralkan hasilnya terhadap peubah kedua (integral BAGIAN LUAR). Untuk daerah persegi panjang, urutan pengerjaan (dx dulu atau dy dulu) bebas dan hasilnya sama.\n\nBagian yang paling menentukan benar-salahnya jawaban adalah menentukan batas integrasi. Untuk daerah persegi panjang a ≤ x ≤ b dan c ≤ y ≤ d, batasnya berupa empat konstanta dan penulisannya lugas. Tetapi untuk daerah yang lebih rumit — misalnya daerah di bawah sebuah kurva atau di antara dua kurva — batas integral BAGIAN DALAM bisa berupa fungsi dari peubah luar, sementara batas BAGIAN LUAR harus tetap konstanta. Aturan emasnya: batas terluar selalu angka tetap, batas terdalam boleh bergantung pada peubah di luarnya. Kebiasaan yang menyelamatkan banyak nilai ujian: selalu gambar sketsa daerah R lebih dahulu, tandai batas bawah dan atasnya, baru tuliskan integral.\n\nSelain volume, integral ganda punya beberapa kegunaan langsung. Jika integrannya f = 1, maka ∫∫_R 1 dA justru menghitung LUAS daerah R itu sendiri (karena setiap kolom setinggi 1, volumenya sama dengan luas alas). Integral ganda juga memberi nilai rata-rata fungsi atas suatu daerah: bagi integral dengan luas daerah. Jika f menyatakan kerapatan (massa per satuan luas) yang berubah-ubah di seluruh area, maka ∫∫_R f dA memberi total massa lempeng — dasar untuk menghitung pusat massa dan momen.\n\nAplikasi di teknik pertambangan sangat konkret. Menghitung volume timbunan (stockpile) material yang permukaannya tidak rata, volume galian atau lubang tambang, cadangan material di atas area tertentu, atau total suatu besaran yang intensitasnya bervariasi di seluruh area — semuanya adalah pekerjaan integral ganda. Volume-volume seperti ini umumnya mustahil dihitung dengan integral tunggal karena bentuknya berubah ke dua arah sekaligus. Kesalahan umum yang harus dihindari: menukar batas luar dan dalam, menggunakan batas berpeubah di posisi terluar, dan lupa bahwa saat mengintegralkan bagian dalam, peubah luar diperlakukan sebagai konstanta.",
+    "rumus": [
+      "Integral ganda: ∫∫_R f(x, y) dA",
+      "Volume di bawah permukaan: V = ∫∫_R f(x, y) dA  (untuk f ≥ 0)",
+      "Daerah persegi panjang (dy dulu): ∫(x=a..b) ∫(y=c..d) f(x, y) dy dx",
+      "Daerah persegi panjang (dx dulu): ∫(y=c..d) ∫(x=a..b) f(x, y) dx dy",
+      "Teorema Fubini: pada persegi panjang, kedua urutan memberi hasil sama",
+      "Daerah umum tipe I: a ≤ x ≤ b, g1(x) ≤ y ≤ g2(x) → ∫(a..b) ∫(g1(x)..g2(x)) f dy dx",
+      "Daerah umum tipe II: c ≤ y ≤ d, h1(y) ≤ x ≤ h2(y) → ∫(c..d) ∫(h1(y)..h2(y)) f dx dy",
+      "Luas daerah R: Luas = ∫∫_R 1 dA",
+      "Nilai rata-rata f atas R: f_rata = (1/Luas) · ∫∫_R f dA",
+      "Massa lempeng dengan kerapatan ρ(x,y): M = ∫∫_R ρ(x, y) dA"
+    ],
+    "contoh": "Contoh 1 (persegi panjang). Hitung ∫∫_R (x + 2y) dA, dengan R persegi panjang 0 ≤ x ≤ 2 dan 0 ≤ y ≤ 3.\n\nLangkah 1: Tulis sebagai integral berulang, dalam terhadap y dulu.\n∫(x=0..2) [ ∫(y=0..3) (x + 2y) dy ] dx.\n\nLangkah 2: Integral dalam terhadap y (x konstan).\n∫(y=0..3) (x + 2y) dy = [ x·y + y² ] dari 0..3 = (3x + 9) − 0 = 3x + 9.\n\nLangkah 3: Integral luar terhadap x.\n∫(x=0..2) (3x + 9) dx = [ (3/2)x² + 9x ] dari 0..2 = (6 + 18) − 0 = 24.\n\nLangkah 4: Cek dengan urutan dibalik. ∫(y=0..3) ∫(x=0..2) (x + 2y) dx dy = ∫(0..3) [ (1/2)x² + 2yx ]₀² dy = ∫(0..3) (2 + 4y) dy = [2y + 2y²]₀³ = 6 + 18 = 24. Sama — sesuai Teorema Fubini.\n\nContoh 2 (daerah segitiga, batas berpeubah). Hitung ∫∫_R x dA, dengan R segitiga berbatas y = 0, x = 1, dan y = x (di kuadran pertama).\n\nLangkah 1: Sketsa & pilih tipe I. Untuk 0 ≤ x ≤ 1, y bergerak dari garis bawah y = 0 sampai garis y = x.\n∫(x=0..1) ∫(y=0..x) x dy dx.\n\nLangkah 2: Integral dalam terhadap y (x konstan). ∫(y=0..x) x dy = x·[y]₀ˣ = x·(x − 0) = x².\n\nLangkah 3: Integral luar. ∫(x=0..1) x² dx = [x³/3]₀¹ = 1/3.\n\nLangkah 4: Hasil = 1/3. Perhatikan batas dalam y = x adalah fungsi dari x — inilah ciri daerah non-persegi.\n\nContoh 3 (volume). Tentukan volume benda pejal di bawah permukaan z = 4 − x − y di atas daerah persegi 0 ≤ x ≤ 1, 0 ≤ y ≤ 1.\n\nLangkah 1: V = ∫(0..1) ∫(0..1) (4 − x − y) dy dx.\n\nLangkah 2: Integral dalam terhadap y. ∫(0..1) (4 − x − y) dy = [4y − xy − y²/2]₀¹ = 4 − x − 1/2 = 3,5 − x.\n\nLangkah 3: Integral luar. ∫(0..1) (3,5 − x) dx = [3,5x − x²/2]₀¹ = 3,5 − 0,5 = 3.\n\nLangkah 4: Volume = 3 satuan kubik. Karena z = 4 − x − y > 0 di seluruh daerah, hasil positif ini bermakna volume nyata.",
+    "latihan": [
+      "Hitung ∫∫_R (2x + y) dA dengan R persegi panjang 0 ≤ x ≤ 1, 0 ≤ y ≤ 2.",
+      "Hitung ∫∫_R xy dA dengan R daerah 1 ≤ x ≤ 3, 0 ≤ y ≤ 2.",
+      "Tentukan volume benda pejal di bawah permukaan z = 4 − x − y di atas daerah 0 ≤ x ≤ 1, 0 ≤ y ≤ 1.",
+      "Hitung ∫∫_R (x + y) dA dengan R segitiga berbatas y = 0, x = 2, dan y = x.",
+      "Hitung luas daerah yang dibatasi y = x² dan y = x dengan integral ganda ∫∫ 1 dA.",
+      "Sebuah lempeng menempati 0 ≤ x ≤ 2, 0 ≤ y ≤ 1 dengan kerapatan ρ(x, y) = x + y. Hitung massanya M = ∫∫_R ρ dA."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Volume 3 — Double Integrals over Rectangular & General Regions",
+        "url": "https://openstax.org/details/books/calculus-volume-3"
+      },
+      {
+        "label": "MIT OCW 18.02 — Double Integrals",
+        "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/"
+      }
+    ]
+  },
+  {
+    "id": "matematika-terapan-2.2",
+    "subject": "Matematika Terapan",
+    "semester": 2,
+    "bab": 2,
+    "babTitle": "Integral Lipat",
+    "code": "2.2",
+    "title": "Integral Ganda dalam Koordinat Polar",
+    "ringkasan": "Sejauh ini kita menghitung integral ganda pada daerah yang batasnya mudah dinyatakan dengan x dan y — persegi panjang, segitiga, daerah di bawah kurva. Tetapi banyak daerah di dunia nyata berbentuk melingkar: penampang terowongan bundar, cakram di sekitar lubang bor, area pengaruh sebuah titik ledak, atau juring dari sebuah pusat. Mencoba menghitung integral ganda pada bentuk lingkaran dengan koordinat x-y menghasilkan batas yang penuh akar, misalnya y berjalan dari −√(a² − x²) sampai +√(a² − x²). Batas seperti ini rumit dan rawan salah. Solusinya adalah berpindah ke sistem koordinat yang memang dirancang untuk bentuk melingkar: koordinat polar.\n\nDalam koordinat polar, sebuah titik tidak dinyatakan dengan (x, y) melainkan dengan jarak r dari titik pusat (kutub) dan sudut θ yang diukur dari sumbu x positif. Hubungan keduanya adalah x = r·cos θ dan y = r·sin θ, dengan hubungan balik r² = x² + y² dan tan θ = y/x. Keindahan sistem ini: sebuah cakram penuh berjari-jari a — yang dalam x-y butuh batas berakar — cukup ditulis sebagai 0 ≤ r ≤ a dan 0 ≤ θ ≤ 2π. Semua batas menjadi konstanta yang bersih. Setengah lingkaran cukup 0 ≤ θ ≤ π; sebuah juring cukup membatasi rentang θ-nya.\n\nAda satu hal yang PALING PENTING dan paling sering dilupakan: elemen luas berubah. Di koordinat x-y kita pakai dA = dx dy. Di koordinat polar, dA BUKAN dr dθ, melainkan dA = r dr dθ — ada faktor r ekstra. Dari mana faktor r ini? Bayangkan sebuah potongan kecil daerah dalam koordinat polar: bentuknya bukan persegi, melainkan seperti potongan kue yang melengkung. Panjang busurnya ke arah θ adalah r·dθ (semakin jauh dari pusat, semakin panjang busur untuk sudut yang sama), sedangkan lebarnya ke arah r adalah dr. Luas potongan itu kira-kira (r·dθ)(dr) = r dr dθ. Faktor r ini adalah jacobian transformasi — ia menyesuaikan pemuaian elemen luas saat kita menjauh dari pusat. Melupakan faktor r adalah kesalahan nomor satu di topik ini.\n\nKeuntungan kedua muncul dari integrannya sendiri. Fungsi yang mengandung pola x² + y² langsung menyederhana menjadi r² dalam polar, karena x² + y² = r²cos²θ + r²sin²θ = r²(cos²θ + sin²θ) = r². Ekspresi berakar seperti √(x² + y²) menjadi sekadar r. Ini mengubah integral yang tampak menakutkan menjadi integral pangkat r yang mudah. Bahkan integral terkenal e^(x²+y²) yang tidak bisa diselesaikan dalam x-y, menjadi rapi dalam polar karena muncul faktor r yang cocok untuk substitusi.\n\nBagaimana mengenali kapan harus memakai polar? Ada dua sinyal, dan jika salah satu muncul, polar hampir selalu tepat. Sinyal pertama: daerah integrasinya berbentuk lingkaran, cakram, cincin, atau juring. Sinyal kedua: integran memuat pola x² + y² atau √(x² + y²). Langkah bakunya: (1) ubah integran ke r dan θ, (2) ganti dA menjadi r dr dθ — jangan lupa faktor r, (3) tentukan batas r dan θ dari bentuk daerah, biasanya konstan, (4) kerjakan integral berulang seperti biasa, umumnya r di bagian dalam. Koordinat polar melengkapi kemampuan integral ganda dari topik sebelumnya dan menjadi alat wajib untuk geometri melingkar.",
+    "rumus": [
+      "Konversi maju: x = r·cos θ,  y = r·sin θ",
+      "Konversi balik: r² = x² + y²,  tan θ = y/x",
+      "Penyederhanaan kunci: x² + y² = r²,  √(x² + y²) = r",
+      "Elemen luas polar: dA = r dr dθ  (INGAT faktor r — jacobian)",
+      "Integral ganda polar: ∫∫_R f(x,y) dA = ∫∫ f(r cos θ, r sin θ) · r dr dθ",
+      "Cakram penuh jari-jari a: 0 ≤ r ≤ a, 0 ≤ θ ≤ 2π",
+      "Setengah cakram atas: 0 ≤ r ≤ a, 0 ≤ θ ≤ π",
+      "Cincin (annulus) a ≤ r ≤ b: batas r dari a sampai b, θ penuh 0..2π",
+      "Luas daerah polar: Luas = ∫∫ r dr dθ"
+    ],
+    "contoh": "Contoh 1 (integran x²+y²). Hitung ∫∫_R (x² + y²) dA, dengan R cakram x² + y² ≤ 4 (jari-jari 2, berpusat di titik asal).\n\nLangkah 1: Kenali sinyal. Daerah lingkaran DAN integran x² + y² → dua sinyal kuat untuk polar.\n\nLangkah 2: Ubah ke polar. Integran x² + y² = r². Elemen luas dA = r dr dθ. Batas: 0 ≤ r ≤ 2, 0 ≤ θ ≤ 2π.\n\nLangkah 3: Tulis integral. ∫(θ=0..2π) ∫(r=0..2) (r²)·r dr dθ = ∫(0..2π) ∫(0..2) r³ dr dθ. (Perhatikan r²·r = r³, faktor r dari dA sudah dikalikan.)\n\nLangkah 4: Integral dalam terhadap r. ∫(0..2) r³ dr = [r⁴/4]₀² = 16/4 = 4.\n\nLangkah 5: Integral luar terhadap θ. ∫(0..2π) 4 dθ = 4·2π = 8π.\n\nLangkah 6: Hasil = 8π ≈ 25,13. Bandingkan betapa rumitnya jika dikerjakan dalam x-y dengan batas y = ±√(4 − x²) — polar menyelamatkan kita.\n\nContoh 2 (luas lewat integral). Hitung ∫∫_R 1 dA dengan R cakram x² + y² ≤ 9, dan cocokkan dengan rumus luas lingkaran.\n\nLangkah 1: Integran 1, dA = r dr dθ, jari-jari 3. Batas 0 ≤ r ≤ 3, 0 ≤ θ ≤ 2π.\n∫(0..2π) ∫(0..3) 1·r dr dθ.\n\nLangkah 2: Integral dalam. ∫(0..3) r dr = [r²/2]₀³ = 9/2.\n\nLangkah 3: Integral luar. ∫(0..2π) (9/2) dθ = (9/2)·2π = 9π.\n\nLangkah 4: Cek. Luas lingkaran = πr² = π·3² = 9π. Cocok — ini menegaskan pentingnya faktor r; tanpa r, hasil akan salah.\n\nContoh 3 (substitusi eksponensial). Hitung ∫∫_R e^(x²+y²) dA dengan R cakram x² + y² ≤ 1.\n\nLangkah 1: Ke polar. e^(x²+y²) = e^(r²), dA = r dr dθ, batas 0 ≤ r ≤ 1, 0 ≤ θ ≤ 2π.\n∫(0..2π) ∫(0..1) e^(r²)·r dr dθ.\n\nLangkah 2: Integral dalam terhadap r dengan substitusi u = r², du = 2r dr → r dr = du/2. Saat r: 0→1, u: 0→1.\n∫(0..1) e^(r²)·r dr = ∫(0..1) e^u·(du/2) = (1/2)[e^u]₀¹ = (1/2)(e − 1).\n\nLangkah 3: Integral luar. ∫(0..2π) (1/2)(e − 1) dθ = (1/2)(e − 1)·2π = π(e − 1).\n\nLangkah 4: Hasil = π(e − 1) ≈ π(1,718) ≈ 5,40. Perhatikan faktor r-lah yang membuat substitusi u = r² bekerja mulus — bukti lain bahwa r tak boleh dilupakan.",
+    "latihan": [
+      "Hitung ∫∫_R 1 dA dengan R cakram x² + y² ≤ 16, dan tunjukkan hasilnya sama dengan luas lingkaran πr².",
+      "Hitung ∫∫_R (x² + y²) dA dengan R cakram berjari-jari 1 berpusat di titik asal.",
+      "Hitung ∫∫_R e^(x²+y²) dA dengan R cakram x² + y² ≤ 1 menggunakan koordinat polar.",
+      "Hitung ∫∫_R √(x² + y²) dA dengan R cakram jari-jari 3 berpusat di titik asal.",
+      "Hitung ∫∫_R 1 dA dengan R cincin 1 ≤ x² + y² ≤ 4 (a ≤ r ≤ b), lalu bandingkan dengan selisih luas dua lingkaran.",
+      "Hitung ∫∫_R x dA dengan R setengah cakram atas x² + y² ≤ 4, y ≥ 0 (gunakan x = r cos θ, batas θ dari 0 sampai π)."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Volume 3 — Double Integrals in Polar Coordinates",
+        "url": "https://openstax.org/details/books/calculus-volume-3"
+      },
+      {
+        "label": "MIT OCW 18.02 — Polar Coordinates & Double Integrals",
+        "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/"
+      }
+    ]
+  },
+  {
+    "id": "matematika-terapan-3.1",
+    "subject": "Matematika Terapan",
+    "semester": 2,
+    "bab": 3,
+    "babTitle": "Barisan & Deret",
+    "code": "3.1",
+    "title": "Deret Tak Hingga & Uji Konvergensi",
+    "ringkasan": "Barisan (sequence) adalah daftar bilangan yang tersusun berurutan mengikuti suatu pola: a_1, a_2, a_3, ... Contohnya 1, 1/2, 1/4, 1/8, ... yang tiap sukunya setengah dari sebelumnya. Deret (series) adalah apa yang terjadi bila kita MENJUMLAHKAN suku-suku barisan itu: ∑ a_n = a_1 + a_2 + a_3 + ... Pertanyaan sentral dari seluruh topik ini adalah: jika kita terus menjumlahkan tak hingga banyak suku, apakah totalnya menuju satu bilangan berhingga tertentu (kita sebut deret KONVERGEN) atau membesar tanpa batas / tidak menetap (deret DIVERGEN)? Untuk menjawabnya secara tepat, kita perhatikan barisan jumlah parsial S_n = a_1 + ... + a_n; deret konvergen bila S_n menuju suatu limit berhingga L saat n → ∞.\n\nMengapa ini penting dan bukan sekadar teka-teki? Karena deret adalah fondasi untuk menghampiri fungsi rumit dengan penjumlahan suku-suku sederhana. Deret Taylor (topik berikutnya) menuliskan sin x, cos x, e^x, dan ln(1+x) sebagai deret tak hingga, dan itulah cara kalkulator serta komputer benar-benar menghitung nilai fungsi-fungsi tersebut. Tetapi hampiran ini hanya bermakna jika deretnya konvergen. Maka menguasai uji konvergensi adalah prasyarat wajib sebelum melangkah ke deret pangkat.\n\nAda beberapa deret acuan yang perilakunya wajib kamu hafal, karena hampir semua uji lain membandingkan diri dengannya. Pertama, deret geometri ∑ a·r^n: konvergen bila |r| < 1 dengan jumlah tepat a/(1 − r), dan divergen bila |r| ≥ 1. Kedua, deret-p ∑ 1/n^p: konvergen bila p > 1 dan divergen bila p ≤ 1. Kasus khusus p = 1 adalah deret harmonik ∑ 1/n, yang ternyata DIVERGEN meskipun sukunya terus mengecil menuju nol — hasil yang sangat mengejutkan dan menjadi pelajaran penting: suku yang mengecil TIDAK menjamin deret konvergen.\n\nUntuk deret yang bukan bentuk baku, kita punya perangkat uji. (1) Uji Suku ke-n (uji divergensi): hitung dulu limit a_n; jika limitnya BUKAN nol, deret pasti divergen — ini pemeriksaan tercepat yang selalu dilakukan lebih dulu. Namun ingat, jika limitnya nol, uji ini TIDAK menyimpulkan apa-apa (deret harmonik buktinya). (2) Uji Banding: bandingkan suku deret dengan deret acuan yang perilakunya sudah diketahui. (3) Uji Integral: jika f positif dan menurun, deret ∑ f(n) dan integral ∫ f(x) dx sama-sama konvergen atau sama-sama divergen — inilah cara membuktikan deret-p. (4) Uji Rasio: hitung L = limit |a_(n+1)/a_n|; konvergen bila L < 1, divergen bila L > 1, tak menyimpulkan bila L = 1. Uji Rasio sangat ampuh untuk deret yang memuat faktorial (n!) atau pangkat (seperti 2^n).\n\nStrategi memilih uji bukan menghafal urutan buta, melainkan mengenali BENTUK deret. Ada faktorial atau pangkat n? Coba Uji Rasio. Bentuknya pecahan polinomial 1/n^p? Pikirkan deret-p atau Uji Banding. Ragu apakah suku menuju nol? Jalankan Uji Suku ke-n dulu. Kesalahan paling umum adalah menyimpulkan 'konvergen' hanya karena suku mengecil — itu keliru; dan menganggap L = 1 pada Uji Rasio berarti divergen — padahal L = 1 justru berarti uji ini gagal memutuskan sehingga harus pakai uji lain. Perlu konsep limit dari Kalkulus 1 di hampir setiap langkah, jadi kesegaran soal limit sangat membantu di sini.",
+    "rumus": [
+      "Barisan: a_1, a_2, a_3, ...  Deret: ∑ a_n = a_1 + a_2 + a_3 + ...",
+      "Jumlah parsial: S_n = a_1 + a_2 + ... + a_n ; konvergen bila S_n → L berhingga",
+      "Deret geometri: ∑(n=0..∞) a·r^n = a/(1 − r), konvergen bila |r| < 1",
+      "Jumlah parsial geometri: S_n = a·(1 − r^n)/(1 − r)",
+      "Deret-p: ∑(n=1..∞) 1/n^p konvergen bila p > 1, divergen bila p ≤ 1",
+      "Deret harmonik: ∑ 1/n divergen (kasus p = 1)",
+      "Uji Suku ke-n: jika limit a_n ≠ 0 maka deret divergen (jika = 0, tak menyimpulkan)",
+      "Uji Banding: 0 ≤ a_n ≤ b_n; ∑ b_n konvergen → ∑ a_n konvergen",
+      "Uji Integral: f positif menurun; ∑ f(n) & ∫(1..∞) f(x) dx sama sifatnya",
+      "Uji Rasio: L = limit |a_(n+1)/a_n|; L<1 konvergen, L>1 divergen, L=1 tak pasti"
+    ],
+    "contoh": "Contoh 1 (Uji Rasio dengan pangkat). Tentukan kekonvergenan ∑(n=1..∞) n/2^n.\n\nLangkah 1: Suku umum a_n = n/2^n, dan a_(n+1) = (n+1)/2^(n+1).\n\nLangkah 2: Rasio. a_(n+1)/a_n = [(n+1)/2^(n+1)] · [2^n/n] = (n+1)/n · 2^n/2^(n+1).\n\nLangkah 3: Sederhanakan pangkat 2 (2^n/2^(n+1) = 1/2). = (1/2)·(n+1)/n.\n\nLangkah 4: Limit n → ∞. (n+1)/n → 1, jadi L = (1/2)·1 = 1/2.\n\nLangkah 5: Karena L = 1/2 < 1, deret KONVERGEN.\n\nLangkah 6: Cek konsistensi lewat Uji Suku ke-n: a_n = n/2^n → 0 (eksponensial mengalahkan linear), jadi tidak ada kontradiksi.\n\nContoh 2 (Uji Rasio dengan faktorial). Selidiki ∑(n=1..∞) 1/n! (n! = 1·2·3·...·n).\n\nLangkah 1: a_n = 1/n!, a_(n+1) = 1/(n+1)!.\n\nLangkah 2: Rasio. a_(n+1)/a_n = [1/(n+1)!] · [n!/1] = n!/(n+1)!. Karena (n+1)! = (n+1)·n!, maka = 1/(n+1).\n\nLangkah 3: Limit n → ∞. L = limit 1/(n+1) = 0.\n\nLangkah 4: Karena L = 0 < 1, deret KONVERGEN. (Jumlahnya ternyata e − 1, terkait deret Taylor e^x di topik berikut.)\n\nContoh 3 (geometri & harmonik). (a) Selidiki ∑(n=0..∞) 3·(2/3)^n. (b) Selidiki ∑(n=1..∞) n/(n+1).\n\nLangkah 1 (bagian a): Bentuk geometri dengan a = 3, r = 2/3. Karena |r| = 2/3 < 1, KONVERGEN.\n\nLangkah 2: Jumlahnya S = a/(1 − r) = 3/(1 − 2/3) = 3/(1/3) = 9.\n\nLangkah 3 (bagian b): Uji Suku ke-n. limit n/(n+1) = 1 (bukan 0).\n\nLangkah 4: Karena limit suku ≠ 0, deret ∑ n/(n+1) DIVERGEN — total meloncat naik terus karena tiap suku mendekati 1, bukan mengecil ke 0.",
+    "latihan": [
+      "Gunakan Uji Rasio untuk menentukan kekonvergenan deret ∑(n=1..∞) 1/n! (dengan n! = faktorial).",
+      "Tentukan apakah deret geometri ∑(n=0..∞) 3·(2/3)^n konvergen; jika ya, hitung jumlahnya.",
+      "Dengan Uji Suku ke-n, tunjukkan bahwa deret ∑(n=1..∞) n/(n+1) divergen.",
+      "Gunakan Uji Rasio untuk menyelidiki ∑(n=1..∞) 2^n/n!.",
+      "Tentukan sifat deret-p ∑(n=1..∞) 1/n^2 dan ∑(n=1..∞) 1/√n, lalu jelaskan perbedaannya berdasar nilai p.",
+      "Gunakan Uji Banding untuk menyimpulkan kekonvergenan ∑(n=1..∞) 1/(n²+1) dengan membandingkannya terhadap ∑ 1/n²."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Volume 2 — Sequences and Series & Convergence Tests",
+        "url": "https://openstax.org/details/books/calculus-volume-2"
+      },
+      {
+        "label": "MIT OCW 18.02 — Infinite Series",
+        "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/"
+      }
+    ]
+  },
+  {
+    "id": "matematika-terapan-3.2",
+    "subject": "Matematika Terapan",
+    "semester": 2,
+    "bab": 3,
+    "babTitle": "Barisan & Deret",
+    "code": "3.2",
+    "title": "Deret Pangkat & Deret Taylor/Maclaurin",
+    "ringkasan": "Deret pangkat (power series) adalah deret berbentuk ∑ c_n (x − a)^n — bayangkan sebuah polinomial, tetapi dengan tak hingga banyak suku. Karena melibatkan peubah x, deret ini tidak menghasilkan satu bilangan, melainkan mendefinisikan sebuah FUNGSI dari x. Namun ada syaratnya: deret hanya konvergen (memberi nilai berhingga) untuk x di dalam rentang tertentu di sekitar pusat a. Rentang itu ditentukan oleh jari-jari kekonvergenan R: deret konvergen untuk |x − a| < R dan divergen untuk |x − a| > R. Untuk mencari R kita gunakan Uji Rasio dari topik sebelumnya — inilah alasan uji konvergensi harus dikuasai lebih dulu.\n\nYang membuat deret pangkat luar biasa berguna adalah deret Taylor: sebuah resep untuk menuliskan hampir semua fungsi mulus — e^x, sin x, cos x, ln(1+x) — sebagai deret pangkat. Idenya sangat elegan: kita hampiri fungsi di sekitar sebuah titik pusat a dengan menggunakan nilai fungsi dan seluruh turunannya di titik itu. Suku ke-n memakai turunan ke-n dibagi n!. Jika titik pusatnya diambil a = 0 (kasus paling sering dan paling mudah), deretnya disebut deret Maclaurin. Secara intuisi: suku konstanta mencocokkan nilai fungsi, suku linear mencocokkan kemiringan, suku kuadrat mencocokkan kelengkungan, dan seterusnya — makin banyak suku, makin ketat polinomial menempel pada fungsi aslinya.\n\nMengapa ini begitu penting di teknik? Karena polinomial jauh lebih mudah dihitung daripada fungsi transenden. Prosesor komputer hanya tahu menjumlah dan mengali; ia menghitung sin(x) atau e^x justru dengan menjumlahkan beberapa suku deret Taylor lalu berhenti saat cukup teliti. Dalam pemodelan rekayasa, kita sering sengaja memotong deret di orde rendah untuk menyederhanakan persamaan. Hampiran sudut kecil sin θ ≈ θ (dipakai pada ayunan bandul dan analisis getaran), cos θ ≈ 1 − θ²/2, dan e^x ≈ 1 + x adalah contoh yang sangat sering muncul di fisika dan teknik. Menyederhanakan model dengan cara ini sering mengubah persamaan yang mustahil dipecahkan menjadi persamaan yang punya solusi rapi, tanpa kehilangan akurasi yang berarti untuk kondisi kerja tertentu.\n\nTiga deret Maclaurin berikut wajib kamu kenali karena muncul di mana-mana dan menjadi bahan baku untuk menurunkan deret lain. e^x = 1 + x + x²/2! + x³/3! + ... (berlaku untuk semua x). sin x = x − x³/3! + x⁵/5! − ... (hanya pangkat ganjil, tanda berselang). cos x = 1 − x²/2! + x⁴/4! − ... (hanya pangkat genap, tanda berselang). Perhatikan hubungan indahnya: turunan dari deret sin x suku demi suku menghasilkan deret cos x — konsisten dengan aturan turunan Kalkulus 1. Deret geometri 1/(1 − x) = 1 + x + x² + x³ + ... (untuk |x| < 1) juga berguna sebagai titik awal menurunkan deret lain lewat substitusi atau integrasi.\n\nAda beberapa keterampilan lanjutan yang hemat waktu. Alih-alih menurunkan berkali-kali, kita bisa memperoleh deret baru dari deret yang sudah dikenal: substitusikan (misalnya ganti x dengan −x² pada deret e^x untuk mendapat deret e^(−x²)), kalikan dengan pangkat x, atau turunkan/integralkan deret yang sudah ada suku demi suku. Kesalahan umum yang harus diwaspadai: lupa faktorial di penyebut, salah pola tanda (sin dan cos berselang-seling), dan mengira deret berlaku di semua x padahal beberapa (seperti deret geometri dan ln(1+x)) hanya konvergen dalam rentang terbatas. Selalu perhatikan di mana pusat a berada dan berapa jari-jari kekonvergenannya.",
+    "rumus": [
+      "Deret pangkat: ∑(n=0..∞) c_n·(x − a)^n, pusat di a",
+      "Jari-jari kekonvergenan R: konvergen bila |x − a| < R (cari lewat Uji Rasio)",
+      "Deret Taylor di a: f(x) = ∑(n=0..∞) [ f⁽ⁿ⁾(a) / n! ] · (x − a)^n",
+      "Deret Maclaurin (a = 0): f(x) = f(0) + f'(0)·x + f''(0)/2!·x² + f'''(0)/3!·x³ + ...",
+      "e^x = 1 + x + x²/2! + x³/3! + x⁴/4! + ...  (berlaku untuk semua x)",
+      "sin x = x − x³/3! + x⁵/5! − x⁷/7! + ...  (pangkat ganjil, tanda berselang)",
+      "cos x = 1 − x²/2! + x⁴/4! − x⁶/6! + ...  (pangkat genap, tanda berselang)",
+      "1/(1 − x) = 1 + x + x² + x³ + ...  (deret geometri, berlaku |x| < 1)",
+      "ln(1 + x) = x − x²/2 + x³/3 − x⁴/4 + ...  (berlaku −1 < x ≤ 1)",
+      "Hampiran sudut kecil: sin θ ≈ θ,  cos θ ≈ 1 − θ²/2,  e^x ≈ 1 + x"
+    ],
+    "contoh": "Contoh 1 (Maclaurin e^x). Tentukan deret Maclaurin untuk f(x) = e^x sampai suku x³.\n\nLangkah 1: Rumus Maclaurin butuh f dan turunannya di 0.\n\nLangkah 2: Turunan e^x. Sifat istimewa: f(x)=f'(x)=f''(x)=f'''(x)=e^x.\n\nLangkah 3: Evaluasi di 0 (e^0 = 1): f(0)=f'(0)=f''(0)=f'''(0)=1.\n\nLangkah 4: Susun. e^x ≈ 1 + 1·x + (1/2!)x² + (1/3!)x³.\n\nLangkah 5: 2!=2, 3!=6 → e^x ≈ 1 + x + x²/2 + x³/6.\n\nLangkah 6: Uji di x = 0,1. Hampiran 1 + 0,1 + 0,005 + 0,000167 ≈ 1,105167; nilai sebenarnya e^0,1 ≈ 1,105171. Sangat dekat dengan hanya empat suku.\n\nContoh 2 (Maclaurin cos x). Turunkan deret cos x sampai suku x⁴.\n\nLangkah 1: Turunan berulang. f = cos x, f' = −sin x, f'' = −cos x, f''' = sin x, f⁗ = cos x.\n\nLangkah 2: Evaluasi di 0. cos 0 = 1, −sin 0 = 0, −cos 0 = −1, sin 0 = 0, cos 0 = 1.\n\nLangkah 3: Susun. cos x ≈ 1 + 0·x + (−1/2!)x² + 0·x³ + (1/4!)x⁴.\n\nLangkah 4: Sederhanakan (2!=2, 4!=24). cos x ≈ 1 − x²/2 + x⁴/24. Perhatikan hanya pangkat genap yang muncul dan tanda berselang — ciri khas cos.\n\nContoh 3 (turunan deret baru dari yang dikenal). Tentukan tiga suku pertama deret Maclaurin f(x) = 1/(1 − x) dan kaitkan dengan deret geometri.\n\nLangkah 1: Turunan. f = (1−x)^(−1), f' = (1−x)^(−2), f'' = 2(1−x)^(−3), f''' = 6(1−x)^(−4).\n\nLangkah 2: Evaluasi di 0. f(0)=1, f'(0)=1, f''(0)=2, f'''(0)=6.\n\nLangkah 3: Susun. f(x) ≈ 1 + 1·x + (2/2!)x² + (6/3!)x³ = 1 + x + x² + x³.\n\nLangkah 4: Kaitkan. Ini persis deret geometri ∑ x^n dengan a = 1, r = x, yang konvergen untuk |x| < 1 dan berjumlah 1/(1 − x). Jadi deret Maclaurin dan rumus jumlah geometri saling mengukuhkan.",
+    "latihan": [
+      "Tentukan deret Maclaurin untuk f(x) = cos x sampai suku x⁴ dengan menghitung turunan-turunannya di x = 0.",
+      "Gunakan deret e^x untuk menghampiri e^0,2 dengan empat suku pertama, lalu bandingkan dengan nilai kalkulator.",
+      "Turunkan tiga suku pertama deret Maclaurin untuk f(x) = 1/(1 − x) dan kaitkan hasilnya dengan deret geometri.",
+      "Dengan mengganti x menjadi −x² pada deret e^x, tuliskan empat suku pertama deret Maclaurin untuk e^(−x²).",
+      "Tentukan tiga suku pertama deret Maclaurin sin x, lalu gunakan hampiran sin θ ≈ θ untuk memperkirakan sin(0,05).",
+      "Gunakan deret Maclaurin cos x sampai suku x² untuk menghampiri cos(0,2), lalu bandingkan dengan nilai kalkulator."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Volume 2 — Power Series & Taylor/Maclaurin Series",
+        "url": "https://openstax.org/details/books/calculus-volume-2"
+      },
+      {
+        "label": "MIT OCW 18.02 — Taylor Series",
+        "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/"
+      }
+    ]
+  },
+  {
+    "id": "matematika-terapan-4.1",
+    "subject": "Matematika Terapan",
+    "semester": 2,
+    "bab": 4,
+    "babTitle": "Persamaan Diferensial Biasa (PDB)",
+    "code": "4.1",
+    "title": "PDB Orde Satu: Terpisah & Linear",
+    "ringkasan": "Persamaan diferensial (PD) adalah persamaan yang memuat sebuah fungsi yang belum diketahui BERSAMA turunan-turunannya. Berbeda dengan persamaan aljabar biasa yang solusinya berupa angka, solusi sebuah PD adalah sebuah FUNGSI. Karena melibatkan turunan, kamu memerlukan seluruh keterampilan Kalkulus 1 — terutama integral — untuk menyelesaikannya; menyelesaikan PD pada dasarnya adalah 'membatalkan' turunan lewat integrasi. Istilah 'orde satu' berarti turunan tertinggi yang muncul hanyalah turunan pertama, seperti dy/dx. Istilah 'biasa' (ordinary) berarti hanya ada satu peubah bebas (biasanya x atau waktu t), membedakannya dari persamaan diferensial parsial yang punya banyak peubah bebas.\n\nMengapa PD begitu penting untuk teknik? Karena hukum-hukum alam dan rekayasa hampir semuanya dinyatakan dalam bahasa laju perubahan. Laju peluruhan atau pertumbuhan sebanding dengan jumlah yang ada (dy/dt = k·y); laju pendinginan batuan sebanding dengan selisih suhunya dengan lingkungan (hukum pendinginan Newton); laju pengisian atau pengurasan air tambang bergantung pada debit masuk dan keluar; peluruhan zat radioaktif dalam analisis geokimia. Semua ini adalah PD orde satu. Menyelesaikannya berarti menemukan fungsi yang menggambarkan bagaimana suatu besaran berevolusi terhadap waktu atau posisi — dari sekadar mengetahui aturan lajunya.\n\nTipe pertama yang wajib dikuasai adalah PD terpisah (separable). Sebuah PD orde satu disebut terpisah bila bisa disusun menjadi bentuk dy/dx = g(x)·h(y) — yaitu ruas kanan dapat difaktorkan menjadi bagian yang hanya bergantung x dikali bagian yang hanya bergantung y. Metodenya sangat langsung: kumpulkan semua suku y beserta dy di satu ruas dan semua suku x beserta dx di ruas lain, sehingga menjadi (1/h(y)) dy = g(x) dx, lalu integralkan kedua ruas secara terpisah. Setelah itu, jika memungkinkan, selesaikan untuk y agar mendapatkan bentuk eksplisit. Model pertumbuhan dan peluruhan eksponensial semuanya diselesaikan dengan cara ini.\n\nTipe kedua adalah PD linear orde satu, yang bentuk bakunya dy/dx + P(x)·y = Q(x). PD ini belum tentu terpisah, sehingga butuh trik khusus bernama faktor integrasi. Kita hitung μ(x) = e^(∫ P(x) dx), lalu kalikan seluruh persamaan dengan μ. Keajaibannya: setelah dikalikan μ, ruas kiri selalu berubah menjadi turunan dari hasil kali, yaitu d/dx [ μ·y ]. Ini bukan kebetulan melainkan konsekuensi aturan hasil kali yang dirancang mundur. Dengan ruas kiri menjadi turunan sempurna, kita tinggal mengintegralkan kedua ruas dan menyelesaikan untuk y. Rumus akhirnya y = (1/μ)·[ ∫ μ·Q dx + C ].\n\nSatu ciri penting semua PD orde satu: solusi umumnya selalu mengandung SATU konstanta sembarang C. Ini berarti ada tak hingga banyak fungsi yang memenuhi PD — sebuah keluarga kurva solusi. Untuk memilih satu solusi tertentu (solusi khusus), kita butuh satu informasi tambahan berupa syarat awal, misalnya nilai y pada suatu titik: y(x_0) = y_0. Masukkan syarat ini ke solusi umum untuk menentukan C secara pasti. Kesalahan umum yang harus dihindari: lupa menambahkan konstanta C setelah mengintegralkan, salah menempatkan tanda mutlak pada ln|y| (yang muncul dari ∫(1/y)dy), lupa mengalikan SELURUH persamaan (termasuk ruas kanan) dengan faktor integrasi, dan langsung 'menuliskan' μ tanpa lebih dulu memastikan PD sudah dalam bentuk baku dengan koefisien y' sama dengan 1. Selalu verifikasi jawaban dengan menurunkannya kembali dan mencocokkan ke PD asal.",
+    "rumus": [
+      "PD terpisah, bentuk umum: dy/dx = g(x)·h(y)",
+      "Langkah terpisah: (1/h(y)) dy = g(x) dx",
+      "Integralkan: ∫ (1/h(y)) dy = ∫ g(x) dx + C",
+      "Model eksponensial: dy/dt = k·y → y = y_0·e^(k·t)  (pertumbuhan k>0, peluruhan k<0)",
+      "PD linear orde satu, bentuk baku: dy/dx + P(x)·y = Q(x)  (koefisien y' harus 1)",
+      "Faktor integrasi: μ(x) = e^(∫ P(x) dx)",
+      "Setelah dikali μ: d/dx [ μ·y ] = μ·Q(x)",
+      "Solusi PD linear: y = (1/μ) · [ ∫ μ·Q dx + C ]",
+      "Solusi umum memuat 1 konstanta C; syarat awal y(x_0) = y_0 menentukan C"
+    ],
+    "contoh": "Contoh 1 (terpisah dengan syarat awal). Selesaikan dy/dx = 2x·y, y(0) = 3.\n\nLangkah 1: Kenali bentuk. Ruas kanan 2x·y = (2x)·(y) → terpisah, g(x)=2x, h(y)=y.\n\nLangkah 2: Pisahkan. (1/y) dy = 2x dx.\n\nLangkah 3: Integralkan. ∫(1/y) dy = ∫ 2x dx → ln|y| = x² + C.\n\nLangkah 4: Eksponensialkan. y = e^(x²+C) = e^C·e^(x²). Tulis A = e^C → y = A·e^(x²).\n\nLangkah 5: Syarat awal y(0)=3. 3 = A·e^0 = A. Jadi A = 3.\n\nLangkah 6: Solusi khusus y = 3·e^(x²). Cek: dy/dx = 3·e^(x²)·2x = 2x·y ✓, dan y(0)=3 ✓.\n\nContoh 2 (peluruhan eksponensial). Selesaikan model peluruhan dy/dt = −0,5·y dengan y(0) = 100.\n\nLangkah 1: Terpisah. (1/y) dy = −0,5 dt.\n\nLangkah 2: Integralkan. ln|y| = −0,5t + C.\n\nLangkah 3: Eksponensialkan. y = A·e^(−0,5t).\n\nLangkah 4: Syarat awal y(0)=100 → A = 100. Jadi y = 100·e^(−0,5t).\n\nLangkah 5: Tafsirkan. Besaran meluruh secara eksponensial; saat t = 2, y = 100·e^(−1) ≈ 36,8. Ini pola khas peluruhan radioaktif atau pendinginan.\n\nContoh 3 (linear, faktor integrasi). Selesaikan dy/dx + 2y = 4.\n\nLangkah 1: Bentuk baku sudah tercapai: P(x) = 2, Q(x) = 4.\n\nLangkah 2: Faktor integrasi μ = e^(∫2 dx) = e^(2x).\n\nLangkah 3: Kalikan seluruh persamaan dengan e^(2x). Ruas kiri menjadi d/dx [ e^(2x)·y ] = 4·e^(2x).\n\nLangkah 4: Integralkan kedua ruas. e^(2x)·y = ∫ 4·e^(2x) dx = 2·e^(2x) + C.\n\nLangkah 5: Selesaikan untuk y. Bagi dengan e^(2x): y = 2 + C·e^(−2x).\n\nLangkah 6: Tafsirkan. Saat x membesar, C·e^(−2x) → 0 sehingga y → 2 (nilai kesetimbangan). Jika ada syarat awal, C ditentukan dari situ.",
+    "latihan": [
+      "Selesaikan PD terpisah dy/dx = x/y dengan syarat awal y(0) = 2.",
+      "Selesaikan PD terpisah dy/dx = 3y (model pertumbuhan) dan tuliskan solusi umumnya.",
+      "Selesaikan PD linear dy/dx + 2y = 4 menggunakan faktor integrasi μ(x) = e^(2x).",
+      "Selesaikan PD terpisah dy/dx = y·cos x dengan syarat awal y(0) = 1.",
+      "Selesaikan PD linear dy/dx − (1/x)·y = x (untuk x > 0) dengan faktor integrasi.",
+      "Suhu batuan mendingin menurut dT/dt = −k(T − 25) dengan T(0) = 100 dan k = 0,2. Selesaikan untuk T(t) dan tentukan T saat t = 5."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Volume 2 — Separable & First-Order Linear ODEs",
+        "url": "https://openstax.org/details/books/calculus-volume-2"
+      },
+      {
+        "label": "MIT OCW 18.03 Differential Equations",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/"
+      }
+    ]
+  },
+  {
+    "id": "matematika-terapan-4.2",
+    "subject": "Matematika Terapan",
+    "semester": 2,
+    "bab": 4,
+    "babTitle": "Persamaan Diferensial Biasa (PDB)",
+    "code": "4.2",
+    "title": "PDB Orde Dua Homogen Koefisien Konstan",
+    "ringkasan": "PDB orde dua memuat turunan kedua, seperti d²y/dx² atau y''. Dari banyak jenis PDB orde dua, kita fokus pada tipe yang paling penting dan paling sering muncul dalam rekayasa: linear, homogen, dengan koefisien konstan. Bentuk bakunya a·y'' + b·y' + c·y = 0, dengan a, b, c bilangan tetap (koefisien konstan) dan ruas kanan bernilai nol (inilah arti 'homogen'). Kata 'linear' berarti y dan turunannya muncul secara linear — tidak dikuadratkan, tidak dikalikan satu sama lain, tidak masuk ke dalam fungsi seperti sin(y).\n\nPersamaan tipe ini adalah bahasa matematika dari GETARAN dan OSILASI, yang ada di mana-mana dalam teknik. Sistem massa-pegas (m·y'' + c·y' + k·y = 0), ayunan bandul untuk sudut kecil, rangkaian listrik RLC, getaran struktur jembatan dan bangunan, hingga getaran alat berat dan mesin tambang — semuanya dimodelkan persamaan orde dua ini. Menguasainya memberi kamu intuisi mendalam tentang kapan sebuah sistem akan berosilasi terus, kapan getarannya meredam perlahan, dan kapan ia langsung menuju diam tanpa berayun. Suku b·y' berperan sebagai redaman (gesekan/hambatan); besar-kecilnya b inilah yang menentukan watak sistem.\n\nTeknik penyelesaiannya elegan dan bertumpu pada satu tebakan cerdas. Karena fungsi eksponensial e^(rx) turunannya selalu kelipatan dirinya sendiri, kita tebak solusi berbentuk y = e^(rx). Substitusikan ke PD: y' = r·e^(rx), y'' = r²·e^(rx). Setelah dimasukkan dan faktor e^(rx) dibagi habis (karena tak pernah nol), tersisa persamaan karakteristik (persamaan bantu): a·r² + b·r + c = 0. Ini hanyalah persamaan KUADRAT biasa dalam r. Di sinilah keterampilan mencari akar kuadrat dari SMA — pemfaktoran atau rumus abc r = (−b ± √(b² − 4ac))/(2a) — langsung terpakai. Akar-akar r inilah yang menentukan bentuk solusi.\n\nAda tiga kasus, dibedakan oleh diskriminan D = b² − 4ac. Kasus 1, D > 0: dua akar real berbeda r1 dan r2, solusinya y = C1·e^(r1·x) + C2·e^(r2·x) — perilaku menuju nol atau membesar tanpa osilasi (sistem teredam berlebih / overdamped). Kasus 2, D = 0: akar real kembar r, solusinya y = (C1 + C2·x)·e^(rx) — perhatikan munculnya faktor x pada suku kedua, yang diperlukan agar kita punya dua solusi bebas (kasus redaman kritis / critically damped). Kasus 3, D < 0: akar kompleks berpasangan α ± βi, solusinya y = e^(αx)·(C1·cos βx + C2·sin βx) — inilah kasus BEROSILASI, di mana bagian cos dan sin memberi ayunan dan faktor e^(αx) mengatur apakah ayunan itu meredam (α < 0), tumbuh (α > 0), atau tetap (α = 0).\n\nKarena PD ini orde dua, solusi umumnya selalu mengandung DUA konstanta sembarang C1 dan C2 (bandingkan orde satu yang hanya satu konstanta). Konsekuensinya, untuk menentukan solusi khusus dibutuhkan DUA syarat, biasanya nilai posisi awal y(0) dan kecepatan awal y'(0). Masukkan kedua syarat ini ke solusi umum, dan kamu akan mendapat sistem dua persamaan linear untuk C1 dan C2 — di sinilah keterampilan menyelesaikan sistem persamaan (bab aljabar linear) ikut berperan. Kesalahan umum: lupa faktor x pada kasus akar kembar, salah menandai bagian real α dan imajiner β pada akar kompleks, dan mencampuradukkan akar-akar r dengan konstanta C. Selalu identifikasi kasusnya lebih dulu lewat diskriminan sebelum menuliskan bentuk solusi.",
+    "rumus": [
+      "Bentuk PD: a·y'' + b·y' + c·y = 0  (linear, homogen, koefisien konstan)",
+      "Tebakan solusi: y = e^(rx) → y' = r·e^(rx), y'' = r²·e^(rx)",
+      "Persamaan karakteristik: a·r² + b·r + c = 0",
+      "Rumus akar: r = (−b ± √(b² − 4ac)) / (2a)",
+      "Diskriminan penentu kasus: D = b² − 4ac",
+      "Kasus 1 (D>0, akar real beda r1, r2): y = C1·e^(r1·x) + C2·e^(r2·x)",
+      "Kasus 2 (D=0, akar kembar r): y = (C1 + C2·x)·e^(rx)",
+      "Kasus 3 (D<0, akar kompleks α ± βi): y = e^(αx)·(C1·cos βx + C2·sin βx)",
+      "Solusi umum punya 2 konstanta; butuh 2 syarat awal y(0) dan y'(0)"
+    ],
+    "contoh": "Contoh 1 (akar real berbeda). Selesaikan y'' − 5y' + 6y = 0.\n\nLangkah 1: Persamaan karakteristik. Ganti y''→r², y'→r, y→1: r² − 5r + 6 = 0.\n\nLangkah 2: Diskriminan. D = (−5)² − 4·1·6 = 25 − 24 = 1 > 0 → Kasus 1.\n\nLangkah 3: Akar. Faktorkan (r − 2)(r − 3) = 0 → r1 = 2, r2 = 3.\n\nLangkah 4: Solusi umum. y = C1·e^(2x) + C2·e^(3x).\n\nLangkah 5: Andai y(0)=1, y'(0)=0. Dari y(0): C1 + C2 = 1. Turunan y' = 2C1·e^(2x) + 3C2·e^(3x); y'(0)=0 → 2C1 + 3C2 = 0.\n\nLangkah 6: Selesaikan sistem. C1 = 1 − C2 → 2(1 − C2) + 3C2 = 0 → 2 + C2 = 0 → C2 = −2, C1 = 3. Solusi khusus y = 3e^(2x) − 2e^(3x).\n\nContoh 2 (akar kembar). Selesaikan y'' + 4y' + 4y = 0.\n\nLangkah 1: Karakteristik r² + 4r + 4 = 0.\n\nLangkah 2: Diskriminan D = 16 − 16 = 0 → Kasus 2 (akar kembar).\n\nLangkah 3: Akar. (r + 2)² = 0 → r = −2 (kembar).\n\nLangkah 4: Solusi umum dengan faktor x pada suku kedua. y = (C1 + C2·x)·e^(−2x).\n\nLangkah 5: Tafsirkan. Ini redaman kritis: sistem kembali ke posisi setimbang secepat mungkin TANPA berosilasi. Faktor x wajib ada agar dua konstanta bebas.\n\nContoh 3 (akar kompleks, osilasi). Selesaikan y'' + 9y = 0.\n\nLangkah 1: Karakteristik r² + 9 = 0 → r² = −9.\n\nLangkah 2: Diskriminan (b=0, c=9): D = 0 − 36 = −36 < 0 → Kasus 3 (kompleks).\n\nLangkah 3: Akar. r = ±√(−9) = ±3i. Jadi α = 0, β = 3.\n\nLangkah 4: Solusi umum. y = e^(0·x)·(C1·cos 3x + C2·sin 3x) = C1·cos 3x + C2·sin 3x.\n\nLangkah 5: Tafsirkan. Karena α = 0, tidak ada redaman: sistem berosilasi terus dengan frekuensi tetap (β = 3). Inilah model getaran ideal tanpa gesekan, seperti pegas murni.",
+    "latihan": [
+      "Selesaikan y'' − y' − 6y = 0 dengan mencari persamaan karakteristik dan akar-akarnya.",
+      "Selesaikan y'' + 4y' + 4y = 0 (petunjuk: periksa apakah akarnya kembar).",
+      "Selesaikan y'' + 9y = 0 dan jelaskan mengapa solusinya berbentuk osilasi (cos dan sin).",
+      "Selesaikan y'' − 4y = 0 dan tuliskan solusi umumnya.",
+      "Selesaikan y'' + 2y' + 5y = 0 (akar kompleks) dan tuliskan bentuk osilasi teredamnya.",
+      "Selesaikan y'' − 6y' + 9y = 0 dengan syarat awal y(0) = 2, y'(0) = 1."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Volume 2 — Second-Order Differential Equations",
+        "url": "https://openstax.org/details/books/calculus-volume-2"
+      },
+      {
+        "label": "MIT OCW 18.03 — Constant-Coefficient Linear ODEs",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/"
+      }
+    ]
+  },
+  {
+    "id": "matematika-terapan-5.1",
+    "subject": "Matematika Terapan",
+    "semester": 2,
+    "bab": 5,
+    "babTitle": "Aljabar Linear: Matriks",
+    "code": "5.1",
+    "title": "Operasi Matriks",
+    "ringkasan": "Matriks adalah susunan bilangan yang diatur dalam bentuk persegi panjang, tersusun atas baris (arah horizontal) dan kolom (arah vertikal). Ukuran matriks ditulis m × n, artinya m baris dan n kolom — selalu baris disebut lebih dulu. Sebuah elemen ditandai posisinya dengan indeks A_ij yang berarti elemen di baris ke-i, kolom ke-j. Pada intinya, matriks adalah cara ringkas untuk menyimpan dan mengolah banyak data atau banyak persamaan sekaligus dalam satu objek. Di teknik pertambangan, matriks dipakai untuk menampung sistem persamaan (kesetimbangan gaya, keseimbangan aliran material), transformasi koordinat pada pemetaan dan survei, serta pengolahan tabel data pengukuran.\n\nBeberapa jenis matriks perlu dikenali sejak awal karena sering muncul. Matriks persegi memiliki jumlah baris sama dengan jumlah kolom (n × n) — hanya matriks jenis inilah yang nanti punya determinan dan invers. Matriks nol berisi semua elemen nol, berperan seperti angka 0. Matriks identitas I adalah matriks persegi dengan angka 1 di diagonal utama dan 0 di tempat lain; ia berperan seperti angka 1 dalam perkalian. Transpos matriks, ditulis Aᵀ, dibuat dengan menukar baris menjadi kolom — baris pertama menjadi kolom pertama, dan seterusnya.\n\nOperasi dasar matriks cukup intuitif dan mirip aljabar biasa. Penjumlahan dan pengurangan dilakukan elemen-per-elemen, tetapi HANYA boleh untuk dua matriks berukuran sama — kalau ukurannya beda, operasi tidak terdefinisi. Perkalian dengan skalar (sebuah bilangan) berarti mengalikan setiap elemen matriks dengan bilangan itu. Kedua operasi ini bersifat komutatif dan asosiatif seperti bilangan biasa, sehingga tidak menyimpan banyak kejutan.\n\nPerkalian dua matriks adalah bagian yang menuntut perhatian ekstra dan menjadi sumber kesalahan paling sering. Aturan syaratnya: hasil kali A·B hanya terdefinisi bila jumlah KOLOM A sama dengan jumlah BARIS B. Jika A berukuran m × n dan B berukuran n × p, maka hasilnya berukuran m × p — dimensi 'dalam' harus cocok dan 'lenyap', menyisakan dimensi 'luar'. Cara menghitung tiap elemen: elemen hasil di baris i kolom j didapat dengan mengambil baris ke-i dari A dan kolom ke-j dari B, mengalikannya pasangan demi pasangan, lalu menjumlahkan semuanya (ini persis perkalian titik baris-lawan-kolom). Butuh ketelitian mencocokkan baris kiri dengan kolom kanan satu per satu.\n\nAda satu sifat yang HARUS tertanam kuat dan membedakan matriks dari bilangan biasa: perkalian matriks umumnya TIDAK komutatif, artinya A·B belum tentu sama dengan B·A. Bahkan sering keduanya berukuran berbeda, atau salah satunya tidak terdefinisi sama sekali. Ini bukan pengecualian langka melainkan keadaan umum, jadi urutan perkalian selalu penting dan tidak boleh dibalik sembarangan. Sebaliknya, matriks identitas tetap patuh: A·I = I·A = A untuk ukuran yang cocok. Kesalahan umum yang harus diwaspadai: mencoba menjumlahkan matriks beda ukuran, mengalikan padahal kolom A ≠ baris B, membalik urutan A·B menjadi B·A karena mengira sama, dan tertukar antara mengalikan baris-dengan-kolom versus kolom-dengan-baris. Menguasai operasi ini adalah fondasi mutlak sebelum melangkah ke determinan, invers, dan penyelesaian sistem persamaan di topik-topik berikutnya.",
+    "rumus": [
+      "Ukuran matriks: A berukuran m × n punya m baris, n kolom",
+      "Elemen: A_ij = elemen pada baris ke-i, kolom ke-j",
+      "Penjumlahan (ukuran sama): (A + B)_ij = A_ij + B_ij",
+      "Pengurangan (ukuran sama): (A − B)_ij = A_ij − B_ij",
+      "Perkalian skalar: (k·A)_ij = k · A_ij",
+      "Transpos: (Aᵀ)_ij = A_ji  (baris ditukar menjadi kolom)",
+      "Syarat perkalian A·B: (kolom A) = (baris B); hasil berukuran (baris A) × (kolom B)",
+      "Elemen hasil kali: (A·B)_ij = Σ_k A_ik · B_kj  (baris i dari A × kolom j dari B)",
+      "Tidak komutatif: umumnya A·B ≠ B·A",
+      "Matriks identitas I: A·I = I·A = A  (I punya 1 di diagonal, 0 lainnya)"
+    ],
+    "contoh": "Contoh 1 (penjumlahan & perkalian). Diberikan A = [[1, 2], [3, 4]] dan B = [[5, 6], [7, 8]] (keduanya 2×2). Hitung A + B dan A·B.\n\nLangkah 1: A + B elemen per elemen. Baris 1: [1+5, 2+6] = [6, 8]. Baris 2: [3+7, 4+8] = [10, 12]. Jadi A + B = [[6, 8], [10, 12]].\n\nLangkah 2: Cek syarat A·B. Kolom A = 2, baris B = 2 → cocok, hasil 2×2.\n\nLangkah 3: Baris 1 hasil (pakai baris 1 A = [1, 2]). Kolom 1 B = [5, 7]: 1·5 + 2·7 = 19. Kolom 2 B = [6, 8]: 1·6 + 2·8 = 22. → [19, 22].\n\nLangkah 4: Baris 2 hasil (pakai baris 2 A = [3, 4]). Kolom 1: 3·5 + 4·7 = 43. Kolom 2: 3·6 + 4·8 = 50. → [43, 50].\n\nLangkah 5: A·B = [[19, 22], [43, 50]].\n\nLangkah 6: Bukti tak komutatif. B·A = [[23, 34], [31, 46]] (hitung sendiri) ≠ A·B. Urutan perkalian penting.\n\nContoh 2 (ukuran berbeda). Diberikan A = [[1, 2, 3], [4, 5, 6]] (2×3) dan B = [[1], [0], [−1]] (3×1). Hitung A·B.\n\nLangkah 1: Cek syarat. Kolom A = 3, baris B = 3 → cocok. Hasil berukuran 2×1.\n\nLangkah 2: Baris 1 A = [1, 2, 3] × kolom B = [1, 0, −1]: 1·1 + 2·0 + 3·(−1) = 1 + 0 − 3 = −2.\n\nLangkah 3: Baris 2 A = [4, 5, 6] × kolom B: 4·1 + 5·0 + 6·(−1) = 4 − 6 = −2.\n\nLangkah 4: A·B = [[−2], [−2]]. Perhatikan B·A tidak terdefinisi (kolom B = 1 ≠ baris A = 2) — bukti bahwa urutan bisa membuat operasi ada atau tidak ada.\n\nContoh 3 (transpos & identitas). Diberikan A = [[2, 0, 1], [3, 1, 4]]. Tentukan Aᵀ, lalu tunjukkan A·I = A dengan I identitas 3×3.\n\nLangkah 1: Transpos. Baris menjadi kolom. Aᵀ = [[2, 3], [0, 1], [1, 4]] (berukuran 3×2).\n\nLangkah 2: I identitas 3×3 = [[1,0,0],[0,1,0],[0,0,1]]. Cek syarat A·I: kolom A = 3 = baris I → hasil 2×3.\n\nLangkah 3: Baris 1 A = [2, 0, 1] dikali tiap kolom I menghasilkan [2, 0, 1] lagi (identitas hanya 'memilih' elemen). Baris 2 = [3, 1, 4].\n\nLangkah 4: A·I = [[2, 0, 1], [3, 1, 4]] = A. Terbukti I berperan seperti angka 1.",
+    "latihan": [
+      "Diberikan A = [[2, 0], [1, 3]] dan B = [[1, 4], [2, 5]]. Hitung A + B dan A − B.",
+      "Dengan A dan B dari soal 1, hitung hasil kali A·B.",
+      "Dengan A dan B dari soal 1, hitung B·A dan bandingkan dengan A·B untuk menunjukkan keduanya berbeda.",
+      "Diberikan A = [[1, 2, 0], [0, 1, 3]] (2×3) dan B = [[2], [1], [4]] (3×1). Hitung A·B.",
+      "Tentukan transpos dari C = [[1, 2, 3], [4, 5, 6]] dan sebutkan ukuran Cᵀ.",
+      "Diberikan A = [[3, 1], [2, 4]] dan skalar k = 2. Hitung 2A, lalu hitung 2A + A dan bandingkan dengan 3A."
+    ],
+    "sumber": [
+      {
+        "label": "MIT OCW 18.06 Linear Algebra — Matrix Operations & Multiplication",
+        "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/"
+      },
+      {
+        "label": "OpenStax Calculus Volume 3 — Vectors & Matrices (pendukung)",
+        "url": "https://openstax.org/details/books/calculus-volume-3"
+      }
+    ]
+  },
+  {
+    "id": "matematika-terapan-5.2",
+    "subject": "Matematika Terapan",
+    "semester": 2,
+    "bab": 5,
+    "babTitle": "Aljabar Linear: Matriks",
+    "code": "5.2",
+    "title": "Determinan & Invers Matriks",
+    "ringkasan": "Determinan adalah sebuah bilangan tunggal yang 'diperas' dari sebuah matriks PERSEGI (jumlah baris sama dengan jumlah kolom). Ditulis det(A) atau |A|. Meskipun hasilnya hanya satu angka, ia menyimpan banyak informasi penting tentang matriks. Secara aljabar, determinan memberi tahu kita apakah matriks bisa dibalik (invertible) — kunci untuk menyelesaikan sistem persamaan. Secara geometris, nilai mutlak determinan mengukur faktor pemuaian LUAS (untuk 2×2) atau VOLUME (untuk 3×3) ketika matriks itu dipakai sebagai transformasi: determinan 2 berarti transformasi menggandakan luas, determinan 0 berarti transformasi memampatkan segalanya ke dimensi lebih rendah (dan itulah tanda matriks tidak bisa dibalik).\n\nUntuk matriks 2×2, rumus determinannya sederhana dan wajib hafal: det([[a, b], [c, d]]) = ad − bc, yaitu hasil kali diagonal utama (a·d) dikurangi hasil kali diagonal lain (b·c). Untuk matriks 3×3, kita gunakan ekspansi kofaktor sepanjang satu baris atau kolom: pilih satu baris (biasanya baris pertama), lalu untuk tiap elemen kalikan dengan determinan matriks minor 2×2-nya (matriks sisa setelah baris dan kolom elemen itu dihapus), dengan mengikuti pola tanda berselang + − +. Memilih baris atau kolom yang banyak nolnya akan sangat memangkas perhitungan, karena suku bernol langsung hilang.\n\nInvers sebuah matriks A, ditulis A⁻¹, adalah matriks yang jika dikalikan dengan A dari sisi mana pun menghasilkan matriks identitas: A·A⁻¹ = A⁻¹·A = I. Ini analog langsung dengan kebalikan (resiprokal) sebuah bilangan — sebagaimana kebalikan dari 5 adalah 1/5 karena 5 × 1/5 = 1, kebalikan matriks A adalah A⁻¹ karena hasil kalinya identitas. Invers hanya ada untuk matriks persegi. Untuk matriks 2×2 tersedia rumus cepat yang praktis: A⁻¹ = (1/det A) · [[d, −b], [−c, a]] — tukar posisi a dan d, balik tanda b dan c (membentuk matriks adjoin), lalu bagi setiap elemen dengan determinan.\n\nSyarat KUNCI yang tidak boleh dilanggar: invers hanya ada jika det(A) ≠ 0. Jika det(A) = 0, matriks disebut SINGULAR dan tidak memiliki invers sama sekali. Ini mirip larangan membagi dengan nol dalam aritmetika — dan memang, dalam rumus invers 2×2 kita membagi dengan det(A), sehingga det = 0 membuat pembagian mustahil. Secara geometris, determinan nol berarti transformasi memampatkan luas menjadi nol (memetakan bidang ke sebuah garis), sehingga informasi hilang dan tidak bisa 'dibalikkan'. Dalam konteks sistem persamaan, det = 0 menandakan sistem tidak punya solusi tunggal (bisa tak punya solusi, atau tak hingga banyak solusi).\n\nKegunaan terbesar invers adalah menyelesaikan sistem persamaan linear yang ditulis dalam bentuk matriks Ax = b, dengan A matriks koefisien, x vektor peubah yang dicari, dan b vektor konstanta. Selama det(A) ≠ 0, solusinya langsung diperoleh dengan mengalikan kedua ruas dari kiri dengan A⁻¹: x = A⁻¹·b. Ini adalah jembatan yang membawa kita langsung ke bab sistem persamaan linear. Beberapa sifat berguna: det(A·B) = det(A)·det(B), det(Aᵀ) = det(A), dan det(A⁻¹) = 1/det(A). Kesalahan umum yang harus dihindari: lupa memeriksa det = 0 sebelum mencari invers, keliru pola tanda pada ekspansi 3×3, salah menukar a dan d atau salah membalik tanda b dan c pada rumus 2×2, dan lupa membagi dengan determinan di langkah akhir. Selalu verifikasi hasil invers dengan mengalikan A·A⁻¹ dan memastikan hasilnya matriks identitas.",
+    "rumus": [
+      "Determinan 2×2: det([[a, b], [c, d]]) = ad − bc",
+      "Determinan 3×3 (ekspansi baris 1): a·det(minor_a) − b·det(minor_b) + c·det(minor_c)",
+      "Minor: matriks sisa setelah baris & kolom sebuah elemen dihapus",
+      "Pola tanda kofaktor 3×3: [ + − + / − + − / + − + ]",
+      "Invers 2×2: A⁻¹ = (1/det A) · [[d, −b], [−c, a]]",
+      "Sifat invers: A·A⁻¹ = A⁻¹·A = I",
+      "Syarat invers ada: det(A) ≠ 0 (jika det = 0 → matriks singular, tak punya invers)",
+      "Determinan hasil kali: det(A·B) = det(A)·det(B)",
+      "Determinan invers: det(A⁻¹) = 1/det(A)",
+      "Penyelesaian sistem: jika Ax = b dan det(A) ≠ 0 maka x = A⁻¹·b"
+    ],
+    "contoh": "Contoh 1 (determinan & invers 2×2). Diberikan A = [[4, 3], [2, 1]]. (a) Hitung det(A). (b) Tentukan A⁻¹.\n\nLangkah 1: Kenali a=4, b=3, c=2, d=1.\n\nLangkah 2: det(A) = ad − bc = (4·1) − (3·2) = 4 − 6 = −2.\n\nLangkah 3: Cek kelayakan. det = −2 ≠ 0 → invers ADA.\n\nLangkah 4: Adjoin [[d, −b], [−c, a]] = [[1, −3], [−2, 4]].\n\nLangkah 5: Bagi dengan det = −2. A⁻¹ = (1/−2)·[[1, −3], [−2, 4]] = [[−0,5, 1,5], [1, −2]].\n\nLangkah 6: Verifikasi A·A⁻¹. Baris 1 A = [4, 3], kolom 1 A⁻¹ = [−0,5, 1]: 4·(−0,5) + 3·1 = 1. Kolom 2 A⁻¹ = [1,5, −2]: 4·1,5 + 3·(−2) = 0. Baris 1 hasil = [1, 0] ✓ sesuai identitas.\n\nContoh 2 (matriks singular). Periksa apakah D = [[2, 4], [1, 2]] punya invers.\n\nLangkah 1: det(D) = (2·2) − (4·1) = 4 − 4 = 0.\n\nLangkah 2: Karena det = 0, D SINGULAR — tidak punya invers.\n\nLangkah 3: Tafsirkan. Baris kedua [1, 2] adalah setengah dari baris pertama [2, 4]; kedua baris 'sejajar' sehingga transformasi memampatkan bidang ke sebuah garis, luas menjadi nol. Sistem Dx = b tidak punya solusi tunggal.\n\nContoh 3 (determinan 3×3). Hitung det(M) untuk M = [[1, 2, 3], [0, 1, 4], [5, 6, 0]] dengan ekspansi baris 1.\n\nLangkah 1: Pola tanda baris 1: + − +. det = 1·det(minor_1) − 2·det(minor_2) + 3·det(minor_3).\n\nLangkah 2: Minor_1 (hapus baris 1, kolom 1) = [[1, 4], [6, 0]] → det = 1·0 − 4·6 = −24.\n\nLangkah 3: Minor_2 (hapus baris 1, kolom 2) = [[0, 4], [5, 0]] → det = 0·0 − 4·5 = −20.\n\nLangkah 4: Minor_3 (hapus baris 1, kolom 3) = [[0, 1], [5, 6]] → det = 0·6 − 1·5 = −5.\n\nLangkah 5: Gabungkan dengan tanda. det(M) = 1·(−24) − 2·(−20) + 3·(−5) = −24 + 40 − 15 = 1.\n\nLangkah 6: Karena det(M) = 1 ≠ 0, matriks M punya invers (tidak singular).",
+    "latihan": [
+      "Hitung determinan matriks B = [[5, 2], [3, 4]].",
+      "Tentukan invers dari C = [[2, 1], [5, 3]] menggunakan rumus invers 2×2.",
+      "Periksa apakah matriks D = [[2, 4], [1, 2]] punya invers dengan menghitung determinannya, lalu jelaskan hasilnya.",
+      "Hitung determinan 3×3 dari M = [[2, 0, 1], [1, 3, 2], [0, 1, 1]] dengan ekspansi baris pertama.",
+      "Diberikan A = [[1, 2], [3, 4]], gunakan invers untuk menyelesaikan Ax = b dengan b = [[5], [6]] (yaitu x = A⁻¹·b).",
+      "Untuk A = [[2, 1], [1, 1]], hitung det(A) dan det(A⁻¹), lalu verifikasi bahwa det(A⁻¹) = 1/det(A)."
+    ],
+    "sumber": [
+      {
+        "label": "MIT OCW 18.06 Linear Algebra — Determinants & Inverses",
+        "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/"
+      },
+      {
+        "label": "OpenStax Calculus Volume 3 — Determinants (pendukung)",
+        "url": "https://openstax.org/details/books/calculus-volume-3"
+      }
+    ]
+  },
+  {
+    "id": "matematika-terapan-6.1",
+    "subject": "Matematika Terapan",
+    "semester": 2,
+    "bab": 6,
+    "babTitle": "Sistem Persamaan Linear & Vektor",
+    "code": "6.1",
+    "title": "Sistem Persamaan Linear: Eliminasi Gauss",
+    "ringkasan": "Sistem persamaan linear adalah kumpulan beberapa persamaan linear yang harus dipenuhi secara BERSAMAAN oleh nilai-nilai peubah yang sama. Misalnya, dua persamaan dengan dua peubah, atau tiga persamaan dengan tiga peubah. 'Linear' berarti setiap peubah hanya berpangkat satu — tidak ada x², tidak ada xy, tidak ada akar atau fungsi. Secara geometris, tiap persamaan linear dua peubah adalah sebuah garis lurus, dan menyelesaikan sistemnya berarti mencari titik potong garis-garis itu. Di teknik pertambangan, sistem seperti ini muncul saat menyeimbangkan aliran material antar-proses, menghitung kesetimbangan gaya pada rangka penyangga, mencocokkan data hasil beberapa pengukuran survei, atau meramu campuran material dengan komposisi tertentu.\n\nCara paling sistematis dan dapat diandalkan untuk menyelesaikannya adalah eliminasi Gauss. Idenya: tulis seluruh sistem sebagai satu matriks yang diperbesar (augmented matrix) — semua koefisien peubah diletakkan di kiri, konstanta ruas kanan diletakkan di kanan, dan keduanya dipisahkan oleh garis vertikal. Dengan cara ini, kita bisa memanipulasi angka-angkanya saja tanpa perlu menulis ulang nama peubah berkali-kali. Tujuan akhirnya mengubah matriks itu menjadi bentuk eselon baris (row echelon form), yaitu bentuk 'segitiga atas' di mana semua elemen di bawah diagonal utama bernilai nol.\n\nAda tepat tiga operasi baris elementer yang boleh kita lakukan, dan semuanya dijamin TIDAK mengubah himpunan solusi sistem: (1) menukar posisi dua baris (Ri ↔ Rj) — berguna menaruh angka yang enak di posisi pivot; (2) mengalikan sebuah baris dengan bilangan tak nol (Ri → k·Ri) — berguna menyederhanakan; (3) menambahkan kelipatan satu baris ke baris lain (Ri → Ri + k·Rj) — inilah operasi utama untuk 'membuat nol' di posisi yang diinginkan. Dengan operasi ketiga inilah kita menghapus peubah dari persamaan bawah satu per satu, menciptakan struktur berjenjang.\n\nSetelah bentuk eselon tercapai, penyelesaian menjadi mudah lewat substitusi mundur (back-substitution). Baris paling bawah biasanya sudah tinggal satu peubah, sehingga nilainya langsung ketahuan. Nilai itu lalu disubstitusikan ke baris di atasnya untuk mencari peubah berikutnya, dan begitu seterusnya naik ke atas sampai semua peubah terpecahkan. Untuk sistem tiga peubah, prosesnya sama tetapi butuh lebih banyak langkah membuat nol. (Ada varian bernama eliminasi Gauss-Jordan yang melanjutkan sampai bentuk eselon tereduksi — nol di atas DAN bawah diagonal, diagonal semua 1 — sehingga solusi terbaca langsung tanpa substitusi mundur.)\n\nSatu hal penting: sebuah sistem linear bisa memiliki tepat satu solusi (garis-garis berpotongan di satu titik), tak hingga banyak solusi (garis-garis berhimpit), atau tanpa solusi sama sekali (garis-garis sejajar tak berpotongan). Bentuk eselon membantu mengenali ketiganya: jika muncul baris yang seluruh koefisiennya nol tetapi konstantanya tak nol (misalnya 0 = 5), sistem tidak konsisten dan tanpa solusi; jika ada baris nol seluruhnya (0 = 0), ada peubah bebas dan solusinya tak hingga. Kesalahan umum yang harus diwaspadai: salah aritmetika saat operasi baris (periksa tiap langkah), lupa ikut mengubah kolom konstanta di ruas kanan, dan tergesa melakukan substitusi mundur sebelum bentuk eselon benar-benar rapi. Eliminasi Gauss adalah tulang punggung komputasi seluruh aljabar linear dan cara komputer menyelesaikan sistem raksasa di dunia nyata.",
+    "rumus": [
+      "Sistem 2 peubah: a11·x + a12·y = b1 ;  a21·x + a22·y = b2",
+      "Matriks diperbesar: [ [a11, a12 | b1], [a21, a22 | b2] ]",
+      "Operasi baris 1: tukar dua baris (Ri ↔ Rj)",
+      "Operasi baris 2: kalikan baris dengan skalar tak nol (Ri → k·Ri)",
+      "Operasi baris 3: tambahkan kelipatan baris lain (Ri → Ri + k·Rj)",
+      "Target bentuk eselon: nol di bawah diagonal utama (segitiga atas)",
+      "Substitusi mundur: cari peubah baris terbawah dulu, lalu naik ke atas",
+      "Tanda tanpa solusi: muncul baris [0 0 | k] dengan k ≠ 0 (tak konsisten)",
+      "Tanda tak hingga solusi: muncul baris [0 0 | 0] (ada peubah bebas)"
+    ],
+    "contoh": "Contoh 1 (dua peubah). Selesaikan 2x + y = 5 ; 4x + 3y = 11.\n\nLangkah 1: Matriks diperbesar [ [2, 1 | 5], [4, 3 | 11] ].\n\nLangkah 2: Buat nol di baris 2 kolom 1 lewat R2 → R2 − 2·R1 (karena 4 = 2×2). R2 baru: [4−4, 3−2 | 11−10] = [0, 1 | 1]. Matriks: [ [2, 1 | 5], [0, 1 | 1] ] (sudah eselon).\n\nLangkah 3: Baca baris 2: 0·x + 1·y = 1 → y = 1.\n\nLangkah 4: Substitusi mundur ke baris 1: 2x + 1 = 5 → 2x = 4 → x = 2.\n\nLangkah 5: Solusi x = 2, y = 1.\n\nLangkah 6: Verifikasi. 2(2)+1 = 5 ✓ ; 4(2)+3(1) = 11 ✓.\n\nContoh 2 (tiga peubah). Selesaikan x + y + z = 6 ; 2y + 5z = −4 ; 2x + 5y − z = 27.\n\nLangkah 1: Matriks diperbesar [ [1,1,1|6], [0,2,5|−4], [2,5,−1|27] ].\n\nLangkah 2: Buat nol di baris 3 kolom 1: R3 → R3 − 2·R1 = [2−2, 5−2, −1−2 | 27−12] = [0, 3, −3 | 15]. Matriks: [ [1,1,1|6], [0,2,5|−4], [0,3,−3|15] ].\n\nLangkah 3: Buat nol di baris 3 kolom 2 memakai baris 2. R3 → R3 − (3/2)·R2 = [0, 3−3, −3−(15/2) | 15−(−6)] = [0, 0, −21/2 | 21]. Jadi baris 3: (−21/2)z = 21 → z = −2.\n\nLangkah 4: Substitusi mundur ke baris 2: 2y + 5(−2) = −4 → 2y − 10 = −4 → 2y = 6 → y = 3.\n\nLangkah 5: Substitusi ke baris 1: x + 3 + (−2) = 6 → x + 1 = 6 → x = 5.\n\nLangkah 6: Solusi (x, y, z) = (5, 3, −2). Cek baris 3 asal: 2(5)+5(3)−(−2) = 10+15+2 = 27 ✓.\n\nContoh 3 (tanpa solusi). Selidiki x + y = 2 ; 2x + 2y = 5.\n\nLangkah 1: Matriks [ [1,1|2], [2,2|5] ].\n\nLangkah 2: R2 → R2 − 2·R1 = [0, 0 | 1].\n\nLangkah 3: Baris 2 berbunyi 0·x + 0·y = 1, yakni 0 = 1 — mustahil.\n\nLangkah 4: Sistem TAK KONSISTEN, tidak punya solusi. Secara geometris kedua garis sejajar (kemiringan sama) tetapi tidak berhimpit.",
+    "latihan": [
+      "Selesaikan dengan eliminasi Gauss: x + y = 4 dan 3x − y = 4.",
+      "Selesaikan sistem 2x + 3y = 8 dan x − y = 1 menggunakan matriks diperbesar.",
+      "Selesaikan sistem tiga peubah berikut dengan eliminasi Gauss: x + y + z = 6 ; 2y + 5z = −4 ; 2x + 5y − z = 27.",
+      "Selesaikan sistem x + 2y − z = 3 ; 2x − y + z = 3 ; x + y + z = 4.",
+      "Selidiki sistem x + y = 2 dan 2x + 2y = 5 dengan eliminasi Gauss, lalu tentukan apakah ada solusi.",
+      "Selidiki sistem x − y = 1 dan 2x − 2y = 2, tunjukkan muncul baris nol dan jelaskan mengapa solusinya tak hingga."
+    ],
+    "sumber": [
+      {
+        "label": "MIT OCW 18.06 Linear Algebra — Elimination & Row Reduction",
+        "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/"
+      },
+      {
+        "label": "OpenStax Calculus Volume 3 — Systems (pendukung)",
+        "url": "https://openstax.org/details/books/calculus-volume-3"
+      }
+    ]
+  },
+  {
+    "id": "matematika-terapan-6.2",
+    "subject": "Matematika Terapan",
+    "semester": 2,
+    "bab": 6,
+    "babTitle": "Sistem Persamaan Linear & Vektor",
+    "code": "6.2",
+    "title": "Vektor serta Pengantar Nilai & Vektor Eigen",
+    "ringkasan": "Vektor adalah besaran yang memiliki BESAR (panjang) sekaligus ARAH — berbeda dari skalar yang hanya berupa satu angka tanpa arah. Contoh besaran vektor sangat banyak di teknik: gaya, kecepatan, percepatan, dan perpindahan semuanya vektor, karena tidak cukup menyebut 'seberapa besar' tanpa 'ke mana arahnya'. Kita menuliskan vektor sebagai daftar komponen, misalnya v = (3, 4) di bidang dua dimensi atau v = (1, 2, 2) di ruang tiga dimensi. Operasi dasarnya intuitif: penjumlahan dilakukan komponen-per-komponen (menyatukan dua perpindahan), perkalian dengan skalar memperpanjang atau memperpendek vektor, dan besar (panjang) vektor dihitung dengan teorema Pythagoras yang diperluas: |v| = √(jumlah kuadrat komponen).\n\nDua operasi vektor sangat penting dalam rekayasa dan patut dikuasai. Perkalian titik (dot product) a·b = a1·b1 + a2·b2 + ... menghasilkan sebuah ANGKA (skalar) dan berkaitan erat dengan sudut antar dua vektor lewat rumus cos θ = (a·b)/(|a|·|b|). Konsekuensi terpentingnya: jika a·b = 0 (dan keduanya bukan vektor nol), maka kedua vektor saling TEGAK LURUS (ortogonal) — cara cepat memeriksa kesikuan tanpa mengukur sudut. Perkalian silang (cross product), khusus di ruang 3D, menghasilkan sebuah VEKTOR BARU yang tegak lurus terhadap kedua vektor asal sekaligus — berguna untuk mencari arah normal sebuah bidang, menghitung momen (torsi) gaya, dan menentukan orientasi.\n\nSekarang kita masuk ke bagian pengantar yang lebih dalam dan menjadi puncak seluruh bab aljabar linear: nilai eigen (eigenvalue) dan vektor eigen (eigenvector). Ketika sebuah matriks A mengalikan sebuah vektor, umumnya vektor itu BERUBAH arah sekaligus panjangnya — ia diputar dan diregangkan. Namun untuk setiap matriks, ada vektor-vektor ISTIMEWA v yang setelah dikalikan A hanya berubah PANJANGNYA saja, sementara arahnya tetap (atau persis berbalik). Vektor spesial ini disebut vektor eigen, dan bilangan faktor peregangannya (dilambangkan λ, lambda) disebut nilai eigen. Hubungan mendasarnya sangat ringkas: A·v = λ·v. Artinya, mengalikan v dengan seluruh matriks A memberi hasil yang sama dengan sekadar mengalikan v dengan satu angka λ — arah v adalah 'sumbu alami' dari transformasi A.\n\nBagaimana mencari nilai eigen? Kita susun ulang A·v = λ·v menjadi (A − λI)·v = 0, dengan I matriks identitas. Agar ada vektor v tak nol yang memenuhi, matriks (A − λI) haruslah singular, yaitu determinannya nol. Maka nilai eigen adalah akar-akar dari persamaan karakteristik det(A − λI) = 0. Untuk matriks 2×2, persamaan ini berbentuk kuadrat dalam λ, sehingga cara menyelesaikannya sama persis dengan mencari akar persamaan kuadrat — dan menariknya, mirip dengan persamaan karakteristik pada PDB orde dua yang sudah kamu pelajari; konsep 'persamaan karakteristik' berulang di dua tempat berbeda. Setelah λ diperoleh, vektor eigennya dicari dengan menyelesaikan sistem (A − λI)·v = 0 (menggunakan eliminasi dari topik sebelumnya).\n\nMengapa konsep ini begitu penting? Nilai dan vektor eigen muncul di jantung banyak persoalan teknik: analisis getaran menemukan frekuensi-frekuensi alami (mode) struktur lewat nilai eigen; analisis stabilitas menentukan apakah sistem akan meredam atau meledak dari tanda nilai eigen; dan dalam mekanika batuan, arah tegangan utama (principal stress) beserta besarnya justru adalah vektor eigen dan nilai eigen dari tensor tegangan. Ini pengantar saja — cukup memahami maknanya dan menguasai cara dasar mencarinya untuk matriks 2×2. Kesalahan umum: lupa mengurangkan λ HANYA di diagonal (bukan semua elemen), salah tanda saat menyusun det(A − λI), dan mengira vektor eigen tunggal padahal setiap kelipatan tak-nolnya juga vektor eigen. Selalu verifikasi dengan mengecek A·v = λ·v pada hasil akhir.",
+    "rumus": [
+      "Vektor: v = (v1, v2) di bidang atau (v1, v2, v3) di ruang",
+      "Besar vektor: |v| = √(v1² + v2² + v3²)",
+      "Penjumlahan: a + b = (a1 + b1, a2 + b2, ...)",
+      "Perkalian skalar: k·v = (k·v1, k·v2, ...)",
+      "Perkalian titik: a·b = a1·b1 + a2·b2 + a3·b3 (menghasilkan angka)",
+      "Ortogonal (tegak lurus): a·b = 0",
+      "Sudut antar vektor: cos θ = (a·b) / (|a|·|b|)",
+      "Persamaan eigen: A·v = λ·v  (dengan v ≠ 0)",
+      "Susun ulang: (A − λI)·v = 0",
+      "Persamaan karakteristik: det(A − λI) = 0 → selesaikan untuk λ (kuadrat pada 2×2)"
+    ],
+    "contoh": "Contoh 1 (operasi vektor). Diberikan a = (3, 4) dan b = (1, 2). Hitung a·b, |a|, |b|, dan sudut antar keduanya.\n\nLangkah 1: Perkalian titik. a·b = 3·1 + 4·2 = 3 + 8 = 11.\n\nLangkah 2: Besar. |a| = √(3² + 4²) = √25 = 5 ; |b| = √(1² + 2²) = √5 ≈ 2,236.\n\nLangkah 3: Sudut. cos θ = (a·b)/(|a|·|b|) = 11/(5·√5) = 11/(5·2,236) ≈ 11/11,18 ≈ 0,984.\n\nLangkah 4: θ = arccos(0,984) ≈ 10,3°. Karena a·b ≠ 0, kedua vektor tidak tegak lurus (sudutnya kecil).\n\nContoh 2 (uji tegak lurus). Tentukan apakah u = (2, −1) dan w = (1, 2) saling tegak lurus.\n\nLangkah 1: Perkalian titik. u·w = 2·1 + (−1)·2 = 2 − 2 = 0.\n\nLangkah 2: Karena u·w = 0, kedua vektor TEGAK LURUS (ortogonal). Tidak perlu menghitung sudut — nol pada dot product sudah cukup membuktikan.\n\nContoh 3 (nilai & vektor eigen). Cari nilai eigen dari A = [[2, 1], [1, 2]], lalu vektor eigen untuk salah satu λ.\n\nLangkah 1: Bentuk A − λI = [[2−λ, 1], [1, 2−λ]] (λ hanya dikurangkan di diagonal).\n\nLangkah 2: Persamaan karakteristik det(A − λI) = 0: (2−λ)(2−λ) − (1)(1) = 0.\n\nLangkah 3: Jabarkan. (2−λ)² − 1 = 4 − 4λ + λ² − 1 = λ² − 4λ + 3 = 0.\n\nLangkah 4: Selesaikan kuadrat. (λ − 1)(λ − 3) = 0 → λ1 = 1, λ2 = 3.\n\nLangkah 5: Vektor eigen untuk λ = 3. Susun (A − 3I)v = 0: A − 3I = [[−1, 1], [1, −1]]. Baris 1: −v1 + v2 = 0 → v2 = v1. Ambil v = (1, 1).\n\nLangkah 6: Verifikasi A·v = λ·v untuk v = (1, 1). A·v: baris 1 = 2·1 + 1·1 = 3; baris 2 = 1·1 + 2·1 = 3 → (3, 3) = 3·(1, 1) ✓. Cocok dengan λ = 3.",
+    "latihan": [
+      "Diberikan a = (3, 4) dan b = (1, 2). Hitung a·b dan besar masing-masing vektor |a| dan |b|.",
+      "Tentukan apakah vektor u = (2, −1) dan w = (1, 2) saling tegak lurus dengan menghitung perkalian titiknya.",
+      "Cari nilai eigen dari matriks A = [[3, 0], [0, 5]] menggunakan persamaan karakteristik det(A − λI) = 0.",
+      "Diberikan a = (1, 2, 2). Hitung |a| dan tentukan vektor satuan searah a.",
+      "Cari kedua nilai eigen dari A = [[4, 1], [2, 3]] dengan menyelesaikan persamaan karakteristik.",
+      "Untuk λ = 5 pada matriks A = [[3, 0], [0, 5]], tentukan sebuah vektor eigen dan verifikasi A·v = 5·v."
+    ],
+    "sumber": [
+      {
+        "label": "MIT OCW 18.06 Linear Algebra — Eigenvalues & Eigenvectors",
+        "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/"
+      },
+      {
+        "label": "OpenStax Calculus Volume 3 — Vectors in Space",
+        "url": "https://openstax.org/details/books/calculus-volume-3"
+      }
+    ]
+  }
+]

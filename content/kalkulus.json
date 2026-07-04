@@ -1,0 +1,731 @@
+[
+  {
+    "id": "kalkulus-1.1",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 1,
+    "babTitle": "Prakalkulus & Fungsi",
+    "code": "1.1",
+    "title": "Fungsi, Domain, dan Range",
+    "ringkasan": "Fungsi adalah aturan yang memasangkan setiap input dengan tepat satu output. Bayangkan sebuah mesin: kamu masukkan sebuah bilangan x, mesin memprosesnya, lalu keluar tepat satu nilai f(x). Kata kunci \"tepat satu\" itulah yang membedakan fungsi dari relasi biasa — kalau satu input bisa menghasilkan dua output berbeda, itu bukan fungsi. Notasi f(x) dibaca \"f dari x\"; di sini x disebut variabel bebas karena kita boleh memilihnya, sedangkan f(x) disebut variabel terikat karena nilainya bergantung pada x. Satu fungsi bisa ditulis dengan banyak cara: sebagai rumus (f(x) = 2x + 1), sebagai tabel pasangan (x, f(x)), sebagai grafik di bidang koordinat, atau sebagai kalimat verbal (\"kalikan dua lalu tambah satu\"). Keempat cara ini menggambarkan objek yang sama.\n\nSecara formal, sebuah fungsi f dari himpunan A ke himpunan B adalah aturan yang mengaitkan setiap anggota A dengan tepat satu anggota B. Himpunan A yang menjadi asal input disebut domain, sedangkan B disebut kodomain. Domain adalah himpunan semua nilai x yang BOLEH dimasukkan ke fungsi. Kita membatasi domain karena beberapa operasi terlarang dalam bilangan real: penyebut tidak boleh nol (pembagian dengan nol tak terdefinisi), dan bilangan di dalam akar berpangkat genap tidak boleh negatif (√(-4) bukan bilangan real). Misalnya f(x) = 1/(x - 2) tidak terdefinisi di x = 2, jadi domainnya semua bilangan real kecuali 2. Sementara g(x) = √x hanya berlaku untuk x ≥ 0. Jika sebuah fungsi diberikan tanpa keterangan domain, kita pakai konvensi domain alami (natural domain), yaitu himpunan terbesar dari x yang membuat rumus masuk akal.\n\nRange (daerah hasil) adalah himpunan semua nilai output yang benar-benar bisa keluar ketika kita menjalankan seluruh domain. Menentukan range sering lebih sulit daripada domain, karena kita harus memikirkan semua kemungkinan hasil, bukan sekadar batasan input. Salah satu cara paling ampuh adalah membayangkan grafiknya: domain adalah bayangan (proyeksi) seluruh grafik ke sumbu-x, sedangkan range adalah proyeksinya ke sumbu-y. Untuk fungsi kuadrat f(x) = x^2 misalnya, domain adalah semua bilangan real, tetapi range hanya [0, ∞) karena kuadrat tidak pernah negatif. Menentukan nilai minimum atau maksimum, memeriksa apakah fungsi selalu naik atau turun, dan menganalisis titik puncak semuanya membantu menemukan range.\n\nSalah satu alat penting untuk mengecek apakah sebuah kurva mewakili fungsi adalah uji garis vertikal (vertical line test): jika ada garis vertikal yang memotong kurva di lebih dari satu titik, maka kurva itu bukan fungsi, karena berarti ada satu x dengan dua nilai y. Lingkaran x^2 + y^2 = 25, misalnya, gagal uji ini sehingga bukan fungsi. Konsep fungsi juga bisa disusun (komposisi) dan dibalik (invers) — dua gagasan yang akan kembali muncul saat mempelajari aturan rantai dan fungsi logaritma.\n\nMengapa ini penting? Karena hampir seluruh kalkulus berbicara tentang fungsi: limit adalah tentang perilaku fungsi, turunan adalah laju perubahan fungsi, integral adalah akumulasi fungsi. Tanpa pemahaman kokoh tentang domain dan range, kesalahan kecil merambat ke mana-mana. Di teknik pertambangan konsep ini muncul terus, misalnya volume material sebagai fungsi kedalaman galian: domainnya kedalaman yang masuk akal (tidak negatif dan tidak melebihi batas lapisan), sedangkan rangenya volume yang mungkin. Kesalahan umum siswa antara lain: lupa mengecualikan nilai yang membuat penyebut nol, menyamakan kodomain dengan range (padahal range bisa lebih kecil), dan mengira setiap grafik pasti fungsi. Membiasakan diri menuliskan syarat domain di awal setiap soal akan menyelamatkanmu dari banyak jebakan.",
+    "rumus": [
+      "Notasi fungsi: y = f(x), x variabel bebas, y variabel terikat",
+      "Domain alami: himpunan terbesar x yang membuat f(x) terdefinisi",
+      "Syarat penyebut: penyebut ≠ 0",
+      "Syarat akar genap: yang di dalam akar ≥ 0",
+      "Range: himpunan semua nilai f(x) yang mungkin (proyeksi grafik ke sumbu-y)",
+      "Uji garis vertikal: kurva adalah fungsi jika setiap garis vertikal memotongnya paling banyak di satu titik",
+      "Komposisi fungsi: (f ∘ g)(x) = f(g(x))"
+    ],
+    "contoh": "Contoh 1: Tentukan domain dan range dari f(x) = √(x - 3).\n\nLangkah 1: Cari syarat agar fungsi terdefinisi. Karena ini akar kuadrat (akar genap), isi akar harus tak-negatif: x - 3 ≥ 0.\n\nLangkah 2: Selesaikan pertidaksamaan. x - 3 ≥ 0 berarti x ≥ 3. Jadi domainnya semua x dengan x ≥ 3, ditulis [3, ∞).\n\nLangkah 3: Cari range. Akar kuadrat selalu menghasilkan nilai tak-negatif. Nilai terkecil terjadi saat isi akar = 0, yaitu di x = 3, memberi f(3) = √0 = 0. Saat x membesar, √(x - 3) ikut membesar tanpa batas.\n\nLangkah 4: Simpulkan. Output bergerak dari 0 ke atas, jadi range = [0, ∞).\n\nContoh 2: Tentukan domain dari f(x) = (x + 5)/(x^2 - x - 6).\n\nLangkah 1: Karena ini pecahan, syaratnya penyebut ≠ 0. Cari nilai x yang membuat penyebut nol.\n\nLangkah 2: Faktorkan penyebut. x^2 - x - 6 = (x - 3)(x + 2).\n\nLangkah 3: Selesaikan (x - 3)(x + 2) = 0, diperoleh x = 3 atau x = -2. Kedua nilai ini harus DIKELUARKAN.\n\nLangkah 4: Simpulkan. Domain = semua bilangan real kecuali x = 3 dan x = -2, ditulis (-∞, -2) ∪ (-2, 3) ∪ (3, ∞).\n\nContoh 3: Diberikan f(x) = 1/√(4 - x). Tentukan domainnya.\n\nLangkah 1: Ada dua syarat sekaligus. Karena ada akar genap, isi akar harus ≥ 0. Karena akar itu berada di penyebut, isi akar juga tidak boleh nol (agar penyebut ≠ 0). Gabungan keduanya: isi akar harus > 0 (positif tegas).\n\nLangkah 2: Tulis syaratnya. 4 - x > 0.\n\nLangkah 3: Selesaikan. -x > -4, sehingga x < 4.\n\nLangkah 4: Simpulkan. Domain = semua x dengan x < 4, ditulis (-∞, 4).",
+    "latihan": [
+      "Tentukan domain dari f(x) = (x + 1)/(x^2 - 9).",
+      "Tentukan domain dan range dari g(x) = √(5 - x).",
+      "Diberikan h(x) = 2x^2 - 8. Hitung h(0), h(3), dan h(-2), lalu tentukan range fungsi tersebut.",
+      "Tentukan domain dari f(x) = √(x - 1)/(x - 4).",
+      "Jika f(x) = 3x - 2 dan g(x) = x^2, tuliskan (f ∘ g)(x) dan (g ∘ f)(x), lalu hitung nilainya di x = 2.",
+      "Gambar sebuah kurva pada kertas yang GAGAL uji garis vertikal, lalu jelaskan mengapa kurva itu bukan fungsi."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 1.1 Review of Functions",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Functions and Graphs",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Functions (domain and range)",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-1.2",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 1,
+    "babTitle": "Prakalkulus & Fungsi",
+    "code": "1.2",
+    "title": "Jenis-jenis Fungsi dan Grafiknya",
+    "ringkasan": "Sebelum masuk ke limit dan turunan, kamu perlu kenal \"tokoh-tokoh\" utama dalam kalkulus: keluarga fungsi yang akan muncul berulang kali sepanjang semester. Menguasai bentuk dasar tiap keluarga membuatmu bisa \"membaca\" soal tanpa menggambar dari nol setiap kali. Kelompok pertama adalah fungsi aljabar. Fungsi linear f(x) = mx + b berupa garis lurus dengan kemiringan m dan titik potong sumbu-y di b; kemiringan m menyatakan seberapa curam garis dan menjadi cikal bakal gagasan turunan. Fungsi kuadrat f(x) = ax^2 + bx + c berupa parabola yang membuka ke atas bila a > 0 dan ke bawah bila a < 0, dengan titik puncak di x = -b/(2a). Fungsi polinomial adalah jumlahan suku-suku berpangkat bilangan bulat tak-negatif (misalnya x^3 - 2x + 1), dan derajat (pangkat tertinggi) menentukan bentuk ujung grafiknya.\n\nFungsi rasional adalah pembagian dua polinomial, P(x)/Q(x). Di keluarga inilah muncul asimtot: garis khayal yang didekati grafik tetapi tidak disentuh. Asimtot tegak muncul di nilai x yang membuat penyebut nol (dan pembilang tidak nol), sedangkan asimtot datar ditentukan oleh perbandingan derajat pembilang dan penyebut. Contoh paling sederhana f(x) = 1/x memiliki asimtot tegak x = 0 dan asimtot datar y = 0. Ada juga fungsi akar seperti √x dan fungsi nilai mutlak |x| yang grafiknya berbentuk huruf V.\n\nKelompok kedua adalah fungsi transenden yang tidak bisa dibentuk hanya dari operasi aljabar berhingga. Fungsi eksponensial f(x) = a·b^x tumbuh (atau meluruh) sangat cepat; kasus istimewa f(x) = e^x dengan bilangan Euler e ≈ 2,718 sangat penting karena laju perubahannya sama dengan nilainya sendiri. Fungsi logaritma ln x adalah kebalikan (invers) dari e^x dan tumbuh sangat lambat. Fungsi trigonometri sin x, cos x, tan x bersifat periodik (berulang dengan periode tertentu, misalnya 2π untuk sin dan cos) dan menjadi model alami untuk gejala berayun atau bergelombang. Mengenali apakah suatu fungsi genap (simetris terhadap sumbu-y, f(-x) = f(x)) atau ganjil (simetris terhadap titik asal, f(-x) = -f(x)) juga mempercepat penggambaran.\n\nTiga alat transformasi grafik sangat berguna untuk menurunkan grafik rumit dari grafik dasar. Pertama, pergeseran (translasi): menambah konstanta di luar fungsi, f(x) + k, menggeser grafik naik/turun, sedangkan mengganti x dengan (x - h), yaitu f(x - h), menggeser grafik kiri/kanan — hati-hati, f(x - h) bergeser ke KANAN sejauh h, arahnya berlawanan dengan intuisi awal. Kedua, pencerminan (refleksi): -f(x) mencerminkan terhadap sumbu-x (membalik atas-bawah), sedangkan f(-x) mencerminkan terhadap sumbu-y (membalik kiri-kanan). Ketiga, peregangan/penyusutan (dilatasi): a·f(x) dengan a > 1 meninggikan grafik, dan 0 < a < 1 memipihkannya.\n\nDengan menguasai bentuk dasar plus tiga transformasi ini, kamu bisa membayangkan grafik fungsi rumit hanya dengan melihat rumusnya — keterampilan yang sangat menghemat waktu di ujian maupun saat memodelkan data lapangan. Misalnya, mengenali bahwa data peluruhan suatu bahan mengikuti pola eksponensial, atau bahwa siklus produksi harian berpola sinusoidal, mempercepat pengambilan keputusan. Kesalahan umum siswa: salah arah geser horizontal (mengira f(x - 2) geser ke kiri), lupa bahwa transformasi di dalam kurung memengaruhi x secara berlawanan, dan mencampur urutan transformasi ganda. Latih dengan selalu mulai dari grafik dasar dan menerapkan transformasi satu per satu.",
+    "rumus": [
+      "Linear: f(x) = mx + b, kemiringan m = Δy/Δx",
+      "Kuadrat: f(x) = ax^2 + bx + c, titik puncak di x = -b/(2a)",
+      "Polinomial derajat n: suku pangkat tertinggi menentukan perilaku ujung grafik",
+      "Rasional: f(x) = P(x)/Q(x); asimtot tegak di akar penyebut (Q(x)=0)",
+      "Eksponensial: f(x) = a·b^x (b > 0, b ≠ 1); kasus khusus e^x",
+      "Logaritma: y = log_b x kebalikan dari b^y = x; ln x kebalikan e^x",
+      "Geser vertikal: f(x) + k naik k satuan; f(x) - k turun k satuan",
+      "Geser horizontal: f(x - h) bergeser ke kanan h satuan",
+      "Pencerminan: -f(x) terhadap sumbu-x; f(-x) terhadap sumbu-y",
+      "Peregangan vertikal: a·f(x), a>1 memanjang, 0<a<1 memipih",
+      "Fungsi genap: f(-x) = f(x); fungsi ganjil: f(-x) = -f(x)"
+    ],
+    "contoh": "Contoh 1: Mulai dari grafik dasar f(x) = x^2, jelaskan bentuk grafik g(x) = (x - 2)^2 + 3.\n\nLangkah 1: Kenali fungsi dasarnya. f(x) = x^2 adalah parabola membuka ke atas dengan titik puncak di (0, 0).\n\nLangkah 2: Tinjau bagian (x - 2). Mengganti x dengan (x - 2) menggeser grafik ke KANAN sebanyak 2 satuan. Hati-hati: tanda minus di dalam kurung berarti geser ke kanan (bukan kiri).\n\nLangkah 3: Tinjau bagian + 3. Menambah 3 di luar kuadrat menggeser seluruh grafik NAIK 3 satuan.\n\nLangkah 4: Gabungkan. Titik puncak yang tadinya di (0, 0) berpindah ke (2, 3). Jadi g(x) tetap parabola membuka ke atas, hanya lokasi puncaknya pindah ke (2, 3).\n\nContoh 2: Jelaskan bagaimana grafik h(x) = -2(x + 1)^2 diperoleh dari grafik dasar y = x^2, lalu sebutkan titik puncaknya.\n\nLangkah 1: Mulai dari y = x^2, puncak di (0, 0), membuka ke atas.\n\nLangkah 2: Bagian (x + 1) = (x - (-1)) menggeser grafik ke KIRI 1 satuan, sehingga puncak pindah ke (-1, 0).\n\nLangkah 3: Faktor -2 melakukan dua hal. Tanda minus mencerminkan grafik terhadap sumbu-x (sekarang membuka ke BAWAH). Angka 2 (>1) meregangkan grafik secara vertikal sehingga lebih ramping/curam.\n\nLangkah 4: Simpulkan. Grafik adalah parabola membuka ke bawah, lebih curam dua kali, dengan titik puncak (maksimum) di (-1, 0).\n\nContoh 3: Tentukan apakah f(x) = x^3 - x fungsi genap, ganjil, atau bukan keduanya.\n\nLangkah 1: Hitung f(-x) dengan mengganti setiap x menjadi -x. f(-x) = (-x)^3 - (-x) = -x^3 + x.\n\nLangkah 2: Bandingkan dengan f(x) = x^3 - x. Perhatikan bahwa -x^3 + x = -(x^3 - x) = -f(x).\n\nLangkah 3: Karena f(-x) = -f(x), fungsi ini GANJIL. Artinya grafiknya simetris terhadap titik asal (0, 0): jika titik (a, b) ada di grafik, maka (-a, -b) juga ada.",
+    "latihan": [
+      "Gambarkan sketsa grafik y = -(x + 1)^2 mulai dari grafik dasar y = x^2, dan sebutkan koordinat titik puncaknya.",
+      "Fungsi manakah yang tumbuh lebih cepat untuk x besar: f(x) = x^3 atau g(x) = 2^x? Jelaskan dengan mencoba beberapa nilai x seperti 2, 5, dan 10.",
+      "Tuliskan rumus fungsi kuadrat yang grafiknya adalah parabola y = x^2 digeser 4 satuan ke kiri dan 2 satuan ke bawah.",
+      "Tentukan titik puncak dan sumbu simetri dari f(x) = 2x^2 - 8x + 5 menggunakan rumus x = -b/(2a).",
+      "Tentukan apakah g(x) = x^4 - 3x^2 genap, ganjil, atau bukan keduanya, dan jelaskan arti simetrinya pada grafik.",
+      "Jelaskan urutan transformasi yang mengubah y = √x menjadi y = √(x - 3) + 1, lalu sebutkan titik ujung grafik hasilnya."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 1.2 Basic Classes of Functions",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "OpenStax Calculus Vol 1 — 1.5 Exponential & 1.6 Logarithmic Functions",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Single Variable Calculus",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Graphs of functions",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-2.1",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 2,
+    "babTitle": "Limit dan Kekontinuan",
+    "code": "2.1",
+    "title": "Konsep Limit dan Sifat-sifatnya",
+    "ringkasan": "Limit adalah gagasan inti yang membuat seluruh kalkulus berjalan; tanpa limit, tidak ada turunan maupun integral. Pertanyaannya sederhana tetapi mendalam: ketika x mendekati suatu nilai a, ke mana nilai f(x) menuju? Perhatikan baik-baik, kita TIDAK peduli berapa f(a) sebenarnya — bahkan f(a) boleh tidak terdefinisi sama sekali. Yang kita amati murni adalah tujuan (tendensi) nilai fungsi ketika x makin dekat ke a, baik dari sisi kiri maupun sisi kanan. Notasinya lim(x→a) f(x) = L, dibaca \"limit f(x) untuk x mendekati a sama dengan L\". Cara paling konkret memahami ini adalah membuat tabel: ambil nilai x yang makin rapat ke a (misalnya 2,9; 2,99; 2,999 dari kiri dan 3,1; 3,01; 3,001 dari kanan) lalu amati ke angka berapa f(x) memusat.\n\nAgar sebuah limit ADA, dua sisi harus sepakat: limit dari kiri, lim(x→a⁻) f(x), dan limit dari kanan, lim(x→a⁺) f(x), harus menuju nilai yang sama. Inilah gagasan limit sepihak (one-sided limit). Kalau sisi kiri menuju satu nilai dan sisi kanan menuju nilai lain, maka limit dua sisinya tidak ada. Ini sering terjadi pada fungsi yang \"patah\" atau melompat, misalnya fungsi tangga atau fungsi bertingkat (piecewise). Selain tidak ada karena lompatan, limit juga bisa tidak ada karena fungsi meledak menuju tak hingga, atau karena berosilasi liar (seperti sin(1/x) dekat nol).\n\nUntuk banyak fungsi yang \"mulus\", menghitung limit ternyata mudah: cukup substitusi langsung, lim(x→a) f(x) = f(a). Ini berlaku untuk semua polinomial, dan lebih umum untuk fungsi yang kontinu di titik itu. Masalah baru muncul ketika substitusi langsung memberi bentuk tak-tentu (indeterminate) seperti 0/0. Bentuk 0/0 tidak berarti limitnya nol atau tak terdefinisi begitu saja — ia berarti \"belum bisa disimpulkan, perlu diselidiki lebih lanjut\". Di sinilah teknik aljabar berperan: faktorkan pembilang dan penyebut lalu coret faktor yang sama; kalikan dengan bentuk sekawan (conjugate) untuk menyingkirkan akar; atau samakan penyebut pada pecahan bertingkat. Tujuannya selalu sama, yaitu menghilangkan faktor yang menyebabkan bentuk 0/0 sehingga fungsi bisa disubstitusi dengan aman.\n\nSifat-sifat limit (limit laws) memungkinkan kita memecah limit rumit menjadi bagian-bagian yang lebih sederhana, asalkan tiap bagian limitnya ada. Limit jumlah sama dengan jumlah limit; limit selisih sama dengan selisih limit; limit hasil kali sama dengan hasil kali limit; limit hasil bagi sama dengan hasil bagi limit selama penyebutnya tidak nol; dan limit konstanta kali fungsi sama dengan konstanta kali limit fungsi. Ada pula Teorema Apit (Squeeze Theorem): jika g(x) ≤ f(x) ≤ h(x) di sekitar a, dan limit g maupun h di a sama-sama L, maka limit f di a juga L. Teorema ini menjadi alat kunci untuk membuktikan limit trigonometri terkenal lim(x→0) sin(x)/x = 1.\n\nMengapa semua ini penting? Karena turunan didefinisikan sebagai sebuah limit, dan integral tentu juga limit dari jumlah Riemann. Jadi menguasai limit adalah prasyarat mutlak. Dalam praktik pertambangan maupun fisika, limit menangkap gagasan \"nilai sesaat\" dan \"perilaku menjelang batas\" — misalnya tekanan menjelang kedalaman kritis, atau perilaku sistem saat mendekati keadaan tunak. Kesalahan umum yang harus dihindari: langsung menyimpulkan limit tidak ada begitu melihat 0/0 (padahal sering bisa disederhanakan), lupa memeriksa kedua sisi pada fungsi bertingkat, dan mengira f(a) harus sama dengan limitnya (padahal limit hanya bicara tentang di sekitar a, bukan tepat di a).",
+    "rumus": [
+      "Definisi intuitif: lim(x→a) f(x) = L artinya f(x) mendekati L saat x mendekati a",
+      "Limit ada jika: lim(x→a⁻) f(x) = lim(x→a⁺) f(x)",
+      "Substitusi langsung (fungsi kontinu): lim(x→a) f(x) = f(a)",
+      "Limit jumlah/selisih: lim [f(x) ± g(x)] = lim f(x) ± lim g(x)",
+      "Limit kelipatan konstanta: lim [c·f(x)] = c·lim f(x)",
+      "Limit hasil kali: lim [f(x)·g(x)] = lim f(x) · lim g(x)",
+      "Limit hasil bagi: lim [f(x)/g(x)] = lim f(x) / lim g(x), asalkan lim g(x) ≠ 0",
+      "Limit pangkat: lim [f(x)]^n = [lim f(x)]^n",
+      "Teorema Apit: jika g(x) ≤ f(x) ≤ h(x) dan lim g = lim h = L, maka lim f = L",
+      "Limit istimewa: lim(x→0) sin(x)/x = 1"
+    ],
+    "contoh": "Contoh 1: Hitung lim(x→3) (x^2 - 9)/(x - 3).\n\nLangkah 1: Coba substitusi langsung x = 3. Pembilang: 3^2 - 9 = 0. Penyebut: 3 - 3 = 0. Hasilnya 0/0 — bentuk tak-tentu, jadi kita belum boleh menyimpulkan dan perlu manipulasi aljabar.\n\nLangkah 2: Faktorkan pembilang. Ingat selisih kuadrat: x^2 - 9 = (x - 3)(x + 3).\n\nLangkah 3: Tulis ulang dan coret faktor yang sama. (x - 3)(x + 3)/(x - 3). Karena x hanya MENDEKATI 3 (bukan tepat 3), maka x - 3 ≠ 0, sehingga boleh dicoret. Tersisa (x + 3).\n\nLangkah 4: Substitusi ke bentuk yang sudah disederhanakan. lim(x→3) (x + 3) = 3 + 3 = 6.\n\nContoh 2: Hitung lim(x→0) (√(x + 4) - 2)/x.\n\nLangkah 1: Substitusi x = 0 memberi (√4 - 2)/0 = (2 - 2)/0 = 0/0. Bentuk tak-tentu; ada akar, jadi pakai trik sekawan.\n\nLangkah 2: Kalikan pembilang dan penyebut dengan sekawan pembilang, yaitu (√(x + 4) + 2). Pembilang menjadi (√(x + 4) - 2)(√(x + 4) + 2) = (x + 4) - 4 = x. Penyebut menjadi x·(√(x + 4) + 2).\n\nLangkah 3: Sederhanakan. Sekarang bentuknya x / [x·(√(x + 4) + 2)]. Coret x (karena x → 0 tapi x ≠ 0). Tersisa 1/(√(x + 4) + 2).\n\nLangkah 4: Substitusikan x = 0. 1/(√4 + 2) = 1/(2 + 2) = 1/4.\n\nContoh 3: Diberikan fungsi bertingkat f(x) = x + 1 untuk x < 1 dan f(x) = 4 - 2x untuk x ≥ 1. Tentukan apakah lim(x→1) f(x) ada.\n\nLangkah 1: Hitung limit kiri (x → 1⁻), gunakan potongan x < 1, yaitu f(x) = x + 1. lim(x→1⁻) (x + 1) = 1 + 1 = 2.\n\nLangkah 2: Hitung limit kanan (x → 1⁺), gunakan potongan x ≥ 1, yaitu f(x) = 4 - 2x. lim(x→1⁺) (4 - 2x) = 4 - 2 = 2.\n\nLangkah 3: Bandingkan. Limit kiri = 2 dan limit kanan = 2; keduanya sama.\n\nLangkah 4: Simpulkan. Karena kedua sisi sepakat, lim(x→1) f(x) = 2 (ada).",
+    "latihan": [
+      "Hitung lim(x→2) (x^2 + 3x - 10)/(x - 2).",
+      "Hitung lim(x→0) (√(x + 9) - 3)/x menggunakan perkalian sekawan.",
+      "Diberikan f(x) = x + 1 untuk x < 1 dan f(x) = 3 - x untuk x ≥ 1. Periksa apakah lim(x→1) f(x) ada dengan meninjau limit kiri dan kanan.",
+      "Buat tabel nilai untuk menaksir lim(x→0) sin(3x)/x memakai x = 0,1; 0,01; 0,001.",
+      "Hitung lim(x→1) (x^3 - 1)/(x - 1) (petunjuk: x^3 - 1 = (x - 1)(x^2 + x + 1)).",
+      "Hitung lim(x→4) (1/x - 1/4)/(x - 4) (petunjuk: samakan penyebut pada pembilang pecahan)."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 2.2 The Limit of a Function",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "OpenStax Calculus Vol 1 — 2.3 The Limit Laws",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Limits and Continuity",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Limits and continuity",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-2.2",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 2,
+    "babTitle": "Limit dan Kekontinuan",
+    "code": "2.2",
+    "title": "Limit Tak Hingga, Asimtot, dan Kekontinuan",
+    "ringkasan": "Ada dua situasi \"tak hingga\" yang perlu kamu bedakan dengan hati-hati karena namanya mirip tapi maknanya berbeda. Pertama, limit tak hingga (infinite limit): ketika x mendekati suatu nilai berhingga a, nilai f(x) membesar tanpa batas menuju +∞ atau mengecil tanpa batas menuju −∞. Ini terjadi di sekitar asimtot tegak (vertikal). Contoh klasik f(x) = 1/x saat x → 0: dari kanan f(x) meledak ke +∞, dari kiri meluncur ke −∞. Karena \"tak hingga\" bukan bilangan, kita katakan limitnya tidak ada dalam arti biasa, tetapi kita catat perilaku ledakannya untuk menggambar asimtot. Asimtot tegak muncul tepat di nilai x yang membuat penyebut nol sementara pembilang tidak nol.\n\nKedua, limit di tak hingga (limit at infinity): kita bertanya ke mana f(x) menuju ketika x SENDIRI menjadi sangat besar, x → +∞, atau sangat kecil, x → −∞. Jawabannya sering berupa asimtot datar (horizontal), yaitu nilai tetap yang didekati grafik di ujung jauh kiri atau kanan. Untuk fungsi rasional, tekniknya membandingkan derajat pembilang dan penyebut, atau membagi setiap suku dengan pangkat tertinggi x. Suku seperti 1/x, 1/x^2 akan menuju 0 saat x → ∞, sehingga menyederhanakan perhitungan. Aturan cepatnya: jika derajat pembilang lebih kecil dari penyebut, asimtot datar y = 0; jika derajat sama, asimtot datar adalah rasio koefisien pemimpin; jika derajat pembilang lebih besar, tidak ada asimtot datar (grafik menuju ±∞, kadang punya asimtot miring).\n\nKekontinuan (continuity) mengikat semua konsep ini menjadi satu. Secara intuitif, fungsi kontinu di sebuah titik berarti grafiknya bisa digambar tanpa mengangkat pena tepat di titik itu — tidak ada lubang, lompatan, atau letusan. Secara formal, f dikatakan kontinu di x = a jika tiga syarat terpenuhi sekaligus: (1) f(a) terdefinisi (titiknya ada), (2) lim(x→a) f(x) ada (kedua sisi sepakat), dan (3) keduanya bernilai sama, lim(x→a) f(x) = f(a). Jika salah satu gagal, fungsi diskontinu di titik itu.\n\nJenis diskontinuitas penting dikenali. Diskontinuitas terhapuskan (removable) berupa \"lubang\": limit ada tetapi tidak sama dengan f(a) atau f(a) tidak terdefinisi, seperti (x^2 - 4)/(x - 2) di x = 2 yang punya lubang di titik (2, 4). Diskontinuitas lompat (jump) terjadi ketika limit kiri dan kanan ada tapi berbeda, khas pada fungsi bertingkat. Diskontinuitas tak hingga (infinite) terjadi di asimtot tegak, ketika fungsi meledak.\n\nMengapa kekontinuan penting? Karena banyak teorema besar kalkulus hanya berlaku untuk fungsi kontinu. Teorema Nilai Antara (Intermediate Value Theorem) menjamin bahwa fungsi kontinu pada interval tertutup pasti melewati setiap nilai di antara dua ujungnya — dasar untuk membuktikan adanya akar persamaan. Teorema Nilai Ekstrem menjamin adanya nilai maksimum dan minimum pada interval tertutup, dasar untuk optimasi. Di dunia teknik, model yang kontinu memastikan tidak ada \"lompatan mustahil\" dalam prediksi, misalnya suhu, tekanan, atau volume yang berubah mulus terhadap kedalaman. Kesalahan umum siswa: mencampur limit tak hingga dengan limit di tak hingga, mengira semua nilai yang membuat penyebut nol pasti asimtot tegak (padahal bisa jadi lubang bila pembilang juga nol di situ), dan lupa mengecek ketiga syarat kekontinuan secara lengkap.",
+    "rumus": [
+      "Asimtot tegak di x = a jika lim(x→a) f(x) = ±∞ (penyebut → 0, pembilang ≠ 0)",
+      "Limit di tak hingga: lim(x→∞) 1/x = 0 dan lim(x→∞) 1/x^n = 0 untuk n > 0",
+      "Fungsi rasional, derajat pembilang p vs penyebut q: p < q → asimtot datar y = 0",
+      "p = q → asimtot datar y = rasio koefisien pemimpin; p > q → tak ada asimtot datar",
+      "Kontinu di a jika: (1) f(a) terdefinisi, (2) lim(x→a) f(x) ada, (3) lim(x→a) f(x) = f(a)",
+      "Diskontinuitas terhapuskan: limit ada tapi ≠ f(a) (lubang)",
+      "Diskontinuitas lompat: limit kiri ≠ limit kanan",
+      "Teorema Nilai Antara: f kontinu di [a,b] melewati setiap nilai antara f(a) dan f(b)"
+    ],
+    "contoh": "Contoh 1: Hitung lim(x→∞) (3x^2 + 5x - 1)/(6x^2 - 2x + 4).\n\nLangkah 1: Amati pangkat tertinggi. Pembilang maupun penyebut berpangkat tertinggi x^2. Substitusi langsung memberi ∞/∞ (tak-tentu), perlu disederhanakan.\n\nLangkah 2: Bagi setiap suku pembilang dan penyebut dengan x^2. Pembilang: 3 + 5/x - 1/x^2. Penyebut: 6 - 2/x + 4/x^2.\n\nLangkah 3: Ambil limit tiap suku saat x → ∞. Semua suku 1/x dan 1/x^2 menuju 0. Pembilang → 3; penyebut → 6.\n\nLangkah 4: Simpulkan. Limitnya 3/6 = 1/2. Grafik punya asimtot datar y = 1/2.\n\nContoh 2: Tentukan semua asimtot tegak dari f(x) = (x + 2)/(x^2 - x - 6).\n\nLangkah 1: Asimtot tegak dicari dari penyebut = 0. Faktorkan: x^2 - x - 6 = (x - 3)(x + 2). Akar penyebut: x = 3 dan x = -2.\n\nLangkah 2: Periksa apakah pembilang juga nol di titik yang sama. Pembilang x + 2 = 0 di x = -2. Karena pembilang DAN penyebut sama-sama nol di x = -2, di situ ada faktor bersama (x + 2) yang bisa dicoret — artinya x = -2 adalah LUBANG (diskontinuitas terhapuskan), bukan asimtot tegak.\n\nLangkah 3: Sederhanakan. Setelah mencoret (x + 2), f(x) = 1/(x - 3). Penyebut nol di x = 3 dan pembilang (=1) tidak nol, jadi x = 3 benar asimtot tegak.\n\nLangkah 4: Simpulkan. Asimtot tegak hanya x = 3; di x = -2 terdapat lubang.\n\nContoh 3: Periksa apakah f(x) = (x^2 - 4)/(x - 2) kontinu di x = 2. Jika tidak, sebutkan syarat mana yang gagal dan jenis diskontinuitasnya.\n\nLangkah 1: Uji syarat (1): apakah f(2) terdefinisi? Substitusi x = 2 memberi (4 - 4)/(2 - 2) = 0/0, tidak terdefinisi. Syarat (1) GAGAL.\n\nLangkah 2: Uji syarat (2): apakah limitnya ada? Faktorkan x^2 - 4 = (x - 2)(x + 2), coret (x - 2), tersisa x + 2. lim(x→2) (x + 2) = 4. Limit ADA dan bernilai 4.\n\nLangkah 3: Karena limit ada (4) tetapi f(2) tidak terdefinisi, fungsi diskontinu di x = 2.\n\nLangkah 4: Simpulkan. Ini diskontinuitas TERHAPUSKAN (lubang) di titik (2, 4); bisa \"ditambal\" dengan mendefinisikan f(2) = 4.",
+    "latihan": [
+      "Hitung lim(x→∞) (2x^3 - x)/(x^3 + 5) dan tentukan asimtot datarnya.",
+      "Tentukan semua asimtot tegak dari f(x) = (x + 2)/(x^2 - x - 6).",
+      "Periksa apakah f(x) = (x^2 - 9)/(x - 3) kontinu di x = 3. Jika tidak, jelaskan jenis diskontinuitasnya.",
+      "Hitung lim(x→∞) (4x^2 + 1)/(2x + 7) dan tentukan apakah ada asimtot datar.",
+      "Tentukan nilai konstanta k agar f(x) = x^2 untuk x ≤ 2 dan f(x) = kx - 2 untuk x > 2 kontinu di x = 2.",
+      "Gunakan Teorema Nilai Antara untuk menjelaskan mengapa f(x) = x^3 - x - 1 pasti punya akar di antara x = 1 dan x = 2."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 2.4 Continuity",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "OpenStax Calculus Vol 1 — 4.6 Limits at Infinity and Asymptotes",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Limits and Continuity",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Limits at infinity and continuity",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-3.1",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 3,
+    "babTitle": "Turunan",
+    "code": "3.1",
+    "title": "Definisi Turunan sebagai Limit",
+    "ringkasan": "Turunan lahir dari satu pertanyaan konkret yang muncul di mana-mana: seberapa cepat sebuah besaran berubah pada suatu saat tertentu? Bayangkan kamu punya grafik fungsi. Ambil dua titik pada grafik dan tarik garis lurus yang menghubungkannya; garis ini disebut garis sekan (secant line). Kemiringan garis sekan memberi laju perubahan RATA-RATA fungsi antara kedua titik itu, dihitung sebagai Δy/Δx = [f(b) - f(a)]/(b - a). Ini seperti kecepatan rata-rata dalam perjalanan: total jarak dibagi total waktu. Namun sering kita ingin tahu laju SESAAT, yaitu laju tepat pada satu titik, bukan rata-rata pada suatu selang.\n\nDi sinilah ide brilian kalkulus bekerja. Dekatkan kedua titik sekan itu makin rapat, hingga titik kedua meluncur menuju titik pertama. Ketika jaraknya menyusut menuju nol, garis sekan berputar dan berubah menjadi garis singgung (tangent line) yang menyentuh grafik tepat di satu titik. Kemiringan garis singgung inilah laju perubahan sesaat — dan itulah turunan. Secara matematis kita mengambil dua titik yang terpisah jarak kecil h, menghitung kemiringan sekan [f(x + h) - f(x)]/h, lalu mengambil limit saat h → 0. Bentuk pecahan [f(x + h) - f(x)]/h ini disebut hasil bagi selisih (difference quotient) dan merupakan jantung dari definisi turunan.\n\nHasil limit itu, jika ada, disebut turunan f di titik x, ditulis f'(x) atau dy/dx atau d/dx[f(x)]. Ada dua bentuk setara dari definisi yang berguna dalam situasi berbeda: bentuk-h, f'(x) = lim(h→0) [f(x + h) - f(x)]/h, cocok untuk mencari rumus turunan umum; dan bentuk-a, f'(a) = lim(x→a) [f(x) - f(a)]/(x - a), cocok untuk mencari turunan di satu titik spesifik. Tidak semua fungsi punya turunan di setiap titik: fungsi harus \"mulus\" di situ. Di sudut tajam (seperti |x| di 0), di titik dengan garis singgung tegak, atau di titik diskontinu, turunan tidak ada karena limit hasil bagi selisihnya gagal.\n\nSetelah turunan di sebuah titik didapat, kita bisa menuliskan persamaan garis singgung memakai bentuk titik-kemiringan: y - f(a) = f'(a)(x - a). Garis ini adalah aproksimasi linear terbaik terhadap grafik di sekitar x = a, gagasan yang nantinya berkembang menjadi diferensial dan aproksimasi.\n\nMengapa ini penting? Karena turunan menerjemahkan gagasan \"laju\" ke dalam bahasa matematika yang bisa dihitung. Dalam fisika, turunan posisi terhadap waktu adalah kecepatan, dan turunan kecepatan adalah percepatan. Dalam ekonomi, turunan biaya total adalah biaya marginal. Dalam teknik pertambangan, turunan bisa berarti laju perubahan volume galian, laju aliran fluida melalui pipa, atau laju penurunan tekanan terhadap kedalaman. Menghitung turunan langsung dari definisi memang bertele-tele dan lambat, tetapi memahami definisi ini membuatmu tahu ARTI dari aturan-aturan cepat (aturan pangkat, hasil kali, rantai) yang akan kamu pelajari nanti — bukan sekadar menghafal simbol. Kesalahan umum: salah menjabarkan f(x + h) (misalnya menulis (x + h)^2 = x^2 + h^2, lupa suku 2xh), membagi dengan h sebelum menyederhanakan sehingga terjebak 0/0, dan lupa bahwa h → 0 tetapi h ≠ 0 sehingga boleh dicoret.",
+    "rumus": [
+      "Laju perubahan rata-rata (kemiringan sekan): [f(b) - f(a)]/(b - a)",
+      "Hasil bagi selisih: [f(x + h) - f(x)]/h",
+      "Definisi turunan (bentuk-h): f'(x) = lim(h→0) [f(x + h) - f(x)]/h",
+      "Bentuk alternatif (bentuk-a): f'(a) = lim(x→a) [f(x) - f(a)]/(x - a)",
+      "Notasi setara: f'(x) = dy/dx = d/dx [f(x)] = Df(x)",
+      "Persamaan garis singgung di (a, f(a)): y - f(a) = f'(a)(x - a)",
+      "Persamaan garis normal di (a, f(a)): y - f(a) = -1/f'(a) · (x - a)"
+    ],
+    "contoh": "Contoh 1: Cari turunan f(x) = x^2 memakai definisi limit, lalu tentukan kemiringan garis singgung di x = 3.\n\nLangkah 1: Tulis definisi. f'(x) = lim(h→0) [f(x + h) - f(x)]/h.\n\nLangkah 2: Hitung f(x + h) = (x + h)^2 = x^2 + 2xh + h^2.\n\nLangkah 3: Susun pembilang. f(x + h) - f(x) = (x^2 + 2xh + h^2) - x^2 = 2xh + h^2.\n\nLangkah 4: Bagi dengan h. (2xh + h^2)/h = 2x + h (boleh, karena h ≠ 0).\n\nLangkah 5: Ambil limit h → 0. lim(h→0)(2x + h) = 2x. Jadi f'(x) = 2x.\n\nLangkah 6: Evaluasi di x = 3. f'(3) = 2·3 = 6. Kemiringan garis singgung di titik itu 6.\n\nContoh 2: Gunakan definisi limit untuk mencari turunan f(x) = 1/x, lalu tulis persamaan garis singgung di x = 2.\n\nLangkah 1: Bentuk pembilang. f(x + h) - f(x) = 1/(x + h) - 1/x. Samakan penyebut: [x - (x + h)] / [x(x + h)] = -h / [x(x + h)].\n\nLangkah 2: Bagi dengan h. { -h / [x(x + h)] } / h = -1 / [x(x + h)].\n\nLangkah 3: Ambil limit h → 0. lim(h→0) -1/[x(x + h)] = -1/x^2. Jadi f'(x) = -1/x^2.\n\nLangkah 4: Evaluasi di x = 2. f(2) = 1/2 dan f'(2) = -1/4.\n\nLangkah 5: Tulis garis singgung. y - 1/2 = -1/4 (x - 2), atau y = -1/4 x + 1.\n\nContoh 3: Sebuah benda punya posisi s(t) = t^2 - 4t (meter, t detik). Gunakan definisi turunan untuk mencari kecepatan sesaat v(t) = s'(t), lalu hitung kecepatan pada t = 5.\n\nLangkah 1: Hitung s(t + h) = (t + h)^2 - 4(t + h) = t^2 + 2th + h^2 - 4t - 4h.\n\nLangkah 2: Kurangkan s(t). s(t + h) - s(t) = (t^2 + 2th + h^2 - 4t - 4h) - (t^2 - 4t) = 2th + h^2 - 4h.\n\nLangkah 3: Bagi dengan h. (2th + h^2 - 4h)/h = 2t + h - 4.\n\nLangkah 4: Limit h → 0. v(t) = s'(t) = 2t - 4.\n\nLangkah 5: Evaluasi t = 5. v(5) = 2·5 - 4 = 6 m/detik.",
+    "latihan": [
+      "Gunakan definisi limit untuk mencari turunan f(x) = 3x + 1.",
+      "Gunakan definisi limit untuk mencari turunan f(x) = x^2 - 4x.",
+      "Sebuah benda punya posisi s(t) = t^2 (meter, t detik). Gunakan definisi turunan untuk mencari v(t) = s'(t), lalu hitung kecepatan pada t = 4.",
+      "Gunakan definisi limit untuk mencari turunan f(x) = √x, lalu tentukan kemiringan garis singgung di x = 9.",
+      "Gunakan definisi limit untuk menurunkan f(x) = x^3 (petunjuk: (x + h)^3 = x^3 + 3x^2 h + 3x h^2 + h^3).",
+      "Tulis persamaan garis singgung kurva y = x^2 - 2x di titik dengan x = 3, setelah lebih dulu mencari f'(x) dari definisi."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 3.1 Defining the Derivative",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "OpenStax Calculus Vol 1 — 3.2 The Derivative as a Function",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Rate of Change and Limits",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Derivative as a limit",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-3.2",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 3,
+    "babTitle": "Turunan",
+    "code": "3.2",
+    "title": "Arti Geometris dan Fisis Turunan",
+    "ringkasan": "Turunan punya dua wajah yang saling melengkapi, dan memahami keduanya membuat konsep ini terasa hidup, bukan sekadar rumus. Wajah pertama adalah geometris: f'(a) adalah kemiringan garis singgung grafik y = f(x) tepat di titik x = a. Tanda turunan langsung memberi tahu arah grafik. Jika f'(a) > 0, grafik sedang NAIK di titik itu (fungsi meningkat). Jika f'(a) < 0, grafik sedang TURUN (fungsi menurun). Jika f'(a) = 0, garis singgungnya mendatar, dan titik itu menjadi kandidat puncak (maksimum), lembah (minimum), atau titik belok datar. Dengan hanya memeriksa tanda turunan pada berbagai selang, kamu bisa membuat sketsa bentuk grafik tanpa memplot puluhan titik.\n\nWajah kedua adalah fisis: f'(a) adalah laju perubahan sesaat besaran itu terhadap variabel bebasnya, pada saat variabel bernilai a. Contoh paling terkenal berasal dari gerak. Jika s(t) menyatakan posisi benda pada waktu t, maka turunan pertama s'(t) adalah kecepatan v(t), dan turunan kecepatan (yaitu turunan KEDUA posisi) s''(t) adalah percepatan a(t). Tanda kecepatan memberi tahu arah gerak (maju atau mundur), dan nilai nolnya menandai saat benda berhenti sesaat sebelum berbalik. Konsep laju perubahan ini universal: laju perubahan biaya terhadap jumlah produksi (biaya marginal), laju perubahan suhu terhadap kedalaman tambang (gradien geotermal), atau laju perubahan volume air dalam tangki terhadap waktu.\n\nTurunan kedua, f''(x), memberi informasi tambahan yang halus tetapi penting: kecekungan (concavity). Jika f''(x) > 0, grafik cekung ke atas seperti mangkuk (laju perubahannya sendiri sedang meningkat); jika f''(x) < 0, grafik cekung ke bawah seperti bukit. Dalam gerak, percepatan positif berarti kecepatan bertambah, negatif berarti melambat. Titik tempat kecekungan berubah tanda disebut titik belok (inflection point), dan sangat berguna untuk memahami perubahan tren, misalnya kapan laju pertumbuhan mulai melambat.\n\nAda satu kaitan konseptual penting antara turunan dan kekontinuan yang sering ditanyakan di ujian: jika sebuah fungsi terdiferensialkan (differentiable) di suatu titik, maka fungsi itu PASTI kontinu di titik tersebut. Alasannya, agar garis singgung terdefinisi, grafik tidak boleh melompat atau berlubang. Namun perhatikan, kebalikannya TIDAK selalu benar — fungsi bisa kontinu tetapi tidak terdiferensialkan. Contoh paling terkenal f(x) = |x| di x = 0: fungsinya kontinu (grafik menyambung), tetapi di titik nol ada sudut tajam sehingga kemiringan dari kiri (-1) berbeda dengan kemiringan dari kanan (+1), membuat garis singgung tidak tunggal. Selain sudut tajam, turunan juga gagal ada di titik dengan garis singgung tegak (kemiringan tak hingga) dan di titik diskontinu.\n\nMengapa dua wajah ini penting? Karena hampir semua aplikasi turunan — analisis grafik, optimasi, gerak, laju terkait — berakar pada penerjemahan bolak-balik antara \"kemiringan\" dan \"laju perubahan\". Kemampuan membaca situasi nyata lalu menerjemahkannya menjadi pernyataan tentang f, f', dan f'' adalah inti dari berpikir kalkulus. Kesalahan umum siswa: menyamakan \"nilai fungsi besar\" dengan \"turunan besar\" (padahal turunan bicara laju, bukan nilai), mengira f'(a) = 0 pasti maksimum atau minimum (padahal bisa titik belok datar), dan menyimpulkan fungsi kontinu pasti terdiferensialkan.",
+    "rumus": [
+      "Kemiringan garis singgung di x = a adalah f'(a)",
+      "f'(x) > 0 → fungsi naik; f'(x) < 0 → fungsi turun; f'(x) = 0 → titik datar (kandidat ekstrem)",
+      "Turunan kedua: f''(x) = d/dx [f'(x)]",
+      "f''(x) > 0 → cekung ke atas; f''(x) < 0 → cekung ke bawah; ganti tanda → titik belok",
+      "Kecepatan: v(t) = s'(t)",
+      "Percepatan: a(t) = v'(t) = s''(t)",
+      "Benda berhenti sesaat saat v(t) = 0; maju bila v > 0, mundur bila v < 0",
+      "Terdiferensialkan di a ⇒ kontinu di a (tetapi tidak sebaliknya)"
+    ],
+    "contoh": "Contoh 1: Posisi sebuah alat berat di rel lurus adalah s(t) = t^2 - 6t + 5 (meter, t detik), dengan s'(t) = 2t - 6. Tentukan kapan alat berhenti sesaat dan ke arah mana ia bergerak sebelum dan sesudahnya.\n\nLangkah 1: Kecepatan v(t) = s'(t) = 2t - 6. Benda berhenti sesaat saat v(t) = 0.\n\nLangkah 2: Selesaikan 2t - 6 = 0, sehingga t = 3 detik.\n\nLangkah 3: Periksa tanda sebelum t = 3. Ambil t = 2: v(2) = 4 - 6 = -2 (negatif) → bergerak mundur.\n\nLangkah 4: Periksa tanda sesudah t = 3. Ambil t = 4: v(4) = 8 - 6 = 2 (positif) → bergerak maju.\n\nLangkah 5: Simpulkan. Pada t = 3 detik alat berhenti sesaat lalu berbalik dari mundur ke maju; ini juga posisi paling kiri (minimum) lintasan.\n\nContoh 2: Untuk fungsi yang sama, s''(t) = 2. Jelaskan arti percepatannya dan kecekungan grafik posisi.\n\nLangkah 1: Turunan kedua s''(t) = 2 adalah percepatan a(t). Nilainya konstan positif.\n\nLangkah 2: Karena a(t) = 2 > 0 sepanjang waktu, kecepatan selalu bertambah (dari negatif menuju positif), konsisten dengan hasil Contoh 1.\n\nLangkah 3: Karena s''(t) > 0 selalu, grafik posisi s(t) cekung ke atas (berbentuk mangkuk), tanpa titik belok.\n\nLangkah 4: Simpulkan. Percepatan tetap 2 m/detik^2; grafik posisi selalu cekung ke atas dengan satu titik minimum di t = 3.\n\nContoh 3: Jelaskan mengapa f(x) = |x| tidak terdiferensialkan di x = 0 meski kontinu di sana.\n\nLangkah 1: Cek kekontinuan. lim(x→0) |x| = 0 dan f(0) = 0, keduanya sama, jadi fungsi KONTINU di 0.\n\nLangkah 2: Tinjau kemiringan dari kiri. Untuk x < 0, |x| = -x, kemiringannya -1. Jadi turunan kiri = -1.\n\nLangkah 3: Tinjau kemiringan dari kanan. Untuk x > 0, |x| = x, kemiringannya +1. Jadi turunan kanan = +1.\n\nLangkah 4: Bandingkan. Karena turunan kiri (-1) ≠ turunan kanan (+1), limit hasil bagi selisih tidak ada, sehingga f'(0) tidak ada. Secara grafik, ada sudut tajam (huruf V) di titik asal, sehingga garis singgung tidak tunggal.",
+    "latihan": [
+      "Grafik f mempunyai f'(1) = 0, f'(0) = 2, dan f'(2) = -3. Jelaskan apa yang terjadi pada grafik di sekitar x = 0, x = 1, dan x = 2 (naik, turun, atau datar).",
+      "Sebuah tangki diisi air sehingga volumenya V(t) = 4t^2 liter setelah t menit, dengan V'(t) = 8t. Berapa laju pengisian (liter per menit) pada t = 5 menit?",
+      "Jelaskan dengan kata-katamu sendiri mengapa f(x) = |x| tidak memiliki turunan di x = 0 walaupun kontinu di sana.",
+      "Diberikan s(t) = t^3 - 3t^2 dengan v(t) = 3t^2 - 6t. Tentukan kapan benda berhenti sesaat dan pada selang mana ia bergerak mundur.",
+      "Untuk f(x) = x^3, tentukan tanda f''(x) di x = -1 dan x = 1, lalu simpulkan kecekungan grafik di kedua titik itu.",
+      "Sebutkan tiga situasi berbeda yang membuat sebuah fungsi tidak terdiferensialkan di suatu titik, dan beri satu contoh untuk masing-masing."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 3.2 The Derivative as a Function",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "OpenStax Calculus Vol 1 — 3.4 Derivatives as Rates of Change",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Derivatives and Rates of Change",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Derivatives: definition and basic rules",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-4.1",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 4,
+    "babTitle": "Teknik & Aturan Turunan",
+    "code": "4.1",
+    "title": "Aturan Dasar: Pangkat, Hasil Kali, dan Hasil Bagi",
+    "ringkasan": "Menghitung turunan lewat definisi limit itu benar secara konsep tetapi lambat dan melelahkan untuk dipakai berulang. Untungnya, para matematikawan sudah menurunkan (dari definisi limit itu sendiri) sekumpulan aturan cepat yang bisa langsung dipakai. Yang paling sering muncul adalah aturan pangkat (power rule): jika f(x) = x^n, maka f'(x) = n·x^(n-1). Resepnya: turunkan pangkatnya ke depan sebagai pengali, lalu kurangi pangkat itu dengan satu. Keindahannya, aturan ini berlaku untuk n bilangan bulat positif, negatif, MAUPUN pecahan. Karena itu, dengan menulis ulang √x = x^(1/2) dan 1/x = x^(-1) dan 1/x^3 = x^(-3), semua bentuk akar dan pecahan pangkat bisa diturunkan dengan resep yang sama. Menulis ulang bentuk soal ke dalam pangkat sebelum menurunkan adalah kebiasaan yang sangat menghemat waktu.\n\nDua aturan pendukung membuat hidup jauh lebih mudah. Pertama, turunan konstanta selalu nol: d/dx[c] = 0, karena garis datar tidak punya kemiringan. Kedua, konstanta yang mengalikan sebuah fungsi boleh dibawa keluar: d/dx[c·f(x)] = c·f'(x). Ditambah aturan penjumlahan dan pengurangan — turunkan suku demi suku, d/dx[f ± g] = f' ± g' — hampir semua polinomial bisa diturunkan dalam hitungan detik. Misalnya turunan dari 5x^4 - 3x^2 + 7x - 9 langsung menjadi 20x^3 - 6x + 7 (perhatikan konstanta -9 hilang).\n\nMasalah muncul ketika fungsi berupa PERKALIAN atau PEMBAGIAN dua fungsi yang masing-masing bergantung pada x. Peringatan penting yang wajib diingat: turunan hasil kali BUKAN hasil kali turunan. Artinya (u·v)' ≠ u'·v'. Ada aturan khusus. Aturan hasil kali (product rule): (u·v)' = u'·v + u·v'. Cara mengingatnya: \"turunkan yang pertama kali yang kedua, tambah yang pertama kali turunan yang kedua\". Aturan ini simetris, jadi tidak masalah mana yang disebut u atau v.\n\nUntuk pembagian, kita pakai aturan hasil bagi (quotient rule): (u/v)' = (u'·v - u·v')/v^2. Di sini urutan sangat penting karena ada pengurangan: pembilang yang diturunkan lebih dulu (u'·v), baru dikurangi u·v'. Penyebutnya adalah v dikuadratkan. Salah urutan pengurangan akan membalik tanda dan menghasilkan jawaban keliru. Sebuah jembatan keledai populer: \"bawah kali turunan atas, kurang atas kali turunan bawah, dibagi kuadrat bawah\". Kadang aturan hasil bagi bisa dihindari dengan menulis ulang, misalnya (2x)/x^3 lebih baik ditulis 2x^(-2) lalu diturunkan dengan aturan pangkat.\n\nMengapa aturan-aturan ini penting? Karena hampir semua perhitungan kalkulus di semester ini dan seterusnya bergantung pada kemampuan menurunkan dengan cepat dan benar. Kesalahan kecil dalam turunan akan merambat ke analisis grafik, optimasi, dan laju terkait. Latihan berulang membuat aturan-aturan ini menjadi refleks. Kesalahan umum siswa: memakai (u·v)' = u'·v' (salah besar), membalik urutan pengurangan pada aturan hasil bagi, lupa mengkuadratkan penyebut, dan lupa bahwa turunan konstanta nol sehingga suku konstanta masih ditulis. Biasakan menulis ulang akar dan pecahan sebagai pangkat sebelum menurunkan agar meminimalkan kesalahan.",
+    "rumus": [
+      "Aturan konstanta: d/dx [c] = 0",
+      "Aturan pangkat: d/dx [x^n] = n·x^(n-1) (berlaku n bulat, negatif, atau pecahan)",
+      "Kelipatan konstanta: d/dx [c·f(x)] = c·f'(x)",
+      "Aturan jumlah/selisih: d/dx [f ± g] = f' ± g'",
+      "Aturan hasil kali: (u·v)' = u'·v + u·v'",
+      "Aturan hasil bagi: (u/v)' = (u'·v - u·v') / v^2",
+      "Tulis ulang sebelum menurunkan: √x = x^(1/2), 1/x^n = x^(-n)",
+      "Turunan eksponensial dasar: d/dx [e^x] = e^x",
+      "Turunan logaritma dasar: d/dx [ln x] = 1/x"
+    ],
+    "contoh": "Contoh 1: Turunkan f(x) = 5x^4 - 3x^2 + 7x - 9.\n\nLangkah 1: Terapkan aturan pangkat suku demi suku. d/dx[5x^4] = 20x^3; d/dx[-3x^2] = -6x; d/dx[7x] = 7.\n\nLangkah 2: Turunan konstanta. d/dx[-9] = 0.\n\nLangkah 3: Gabungkan. f'(x) = 20x^3 - 6x + 7.\n\nContoh 2: Turunkan f(x) = (x^2 + 1)(3x - 2) menggunakan aturan hasil kali.\n\nLangkah 1: Kenali dua faktor. Misalkan u = x^2 + 1 dan v = 3x - 2. Pakai (uv)' = u'v + uv'.\n\nLangkah 2: Turunkan masing-masing. u' = 2x; v' = 3.\n\nLangkah 3: Masukkan ke rumus. f'(x) = (2x)(3x - 2) + (x^2 + 1)(3).\n\nLangkah 4: Jabarkan. (2x)(3x - 2) = 6x^2 - 4x; (x^2 + 1)(3) = 3x^2 + 3.\n\nLangkah 5: Gabungkan suku sejenis. f'(x) = 6x^2 - 4x + 3x^2 + 3 = 9x^2 - 4x + 3.\n\nContoh 3: Turunkan h(x) = (2x + 1)/(x^2 - 3) menggunakan aturan hasil bagi.\n\nLangkah 1: Tetapkan u = 2x + 1 (pembilang) dan v = x^2 - 3 (penyebut). Rumus: (u/v)' = (u'v - uv')/v^2.\n\nLangkah 2: Turunkan. u' = 2; v' = 2x.\n\nLangkah 3: Susun pembilang hasil (jaga urutan). u'v - uv' = (2)(x^2 - 3) - (2x + 1)(2x).\n\nLangkah 4: Jabarkan. (2)(x^2 - 3) = 2x^2 - 6; (2x + 1)(2x) = 4x^2 + 2x. Selisih: (2x^2 - 6) - (4x^2 + 2x) = -2x^2 - 2x - 6.\n\nLangkah 5: Bagi dengan v^2 = (x^2 - 3)^2. Jadi h'(x) = (-2x^2 - 2x - 6)/(x^2 - 3)^2.",
+    "latihan": [
+      "Turunkan f(x) = 5x^4 - 3x^2 + 7x - 9.",
+      "Turunkan g(x) = √x + 4/x (petunjuk: tulis ulang sebagai x^(1/2) dan 4x^(-1)).",
+      "Gunakan aturan hasil bagi untuk menurunkan h(x) = (2x + 1)/(x^2 - 3).",
+      "Turunkan p(x) = (x^2 - 2x)(x^3 + 1) memakai aturan hasil kali, lalu sederhanakan.",
+      "Turunkan q(x) = (3x)/(x^2 + 4) dan tentukan nilai q'(0).",
+      "Tulis ulang r(x) = (x^3 + 2x)/x^2 sebagai jumlah pangkat lalu turunkan tanpa aturan hasil bagi."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 3.3 Differentiation Rules",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Differentiation Formulas",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Derivative rules (power, product, quotient)",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-4.2",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 4,
+    "babTitle": "Teknik & Aturan Turunan",
+    "code": "4.2",
+    "title": "Aturan Rantai dan Turunan Implisit",
+    "ringkasan": "Banyak fungsi di dunia nyata berbentuk \"fungsi di dalam fungsi\", misalnya (3x + 1)^5, √(x^2 + 4), atau sin(2x). Bentuk seperti ini disebut fungsi komposisi, dan untuk menurunkannya kita memerlukan aturan rantai (chain rule) — mungkin aturan paling penting sekaligus paling sering salah dipakai pemula. Idenya: turunkan lapisan LUAR terlebih dulu (perlakukan isi sebagai satu blok utuh), lalu KALIKAN dengan turunan lapisan dalam. Rumusnya: jika y = f(g(x)), maka dy/dx = f'(g(x)) · g'(x). Analoginya seperti dua roda gigi yang bersambung: kecepatan roda luar bergantung pada roda dalam, sehingga laju totalnya adalah perkalian kedua laju. Dalam notasi Leibniz yang sangat menjelaskan, dy/dx = (dy/du)·(du/dx), di mana u = g(x) adalah lapisan dalam.\n\nCara praktis menerapkannya: tanyakan pada diri sendiri \"apa lapisan TERLUAR?\" dan \"apa ISINYA?\". Turunkan yang luar dulu sambil membiarkan isinya tetap utuh, baru kalikan dengan turunan isinya. Untuk kasus pangkat, ini menjadi aturan pangkat umum: d/dx [g(x)]^n = n·[g(x)]^(n-1) · g'(x). Lupa mengalikan turunan bagian dalam adalah kesalahan nomor satu, jadi selalu cek langkah terakhir ini. Aturan rantai juga bisa bertingkat: fungsi di dalam fungsi di dalam fungsi diturunkan lapis demi lapis, mengalikan semua turunan lapisan. Aturan rantai pula yang membuat turunan fungsi trigonometri, eksponensial, dan logaritma berkomposisi bisa dihitung, misalnya d/dx[e^(2x)] = e^(2x)·2 dan d/dx[sin(x^2)] = cos(x^2)·2x.\n\nTurunan implisit (implicit differentiation) menangani persamaan yang tidak ditulis rapi dalam bentuk y = ..., melainkan mencampur x dan y secara terkait, seperti lingkaran x^2 + y^2 = 25 atau kurva rumit x^3 + y^3 = 6xy. Dalam banyak kasus, menyelesaikan y secara eksplisit sulit atau mustahil. Triknya: anggap y diam-diam merupakan fungsi dari x, lalu turunkan KEDUA ruas terhadap x. Perbedaan kuncinya, setiap kali kita menurunkan suku yang mengandung y, kita harus mengalikan dengan dy/dx — dan ini sebenarnya adalah penerapan aturan rantai, karena y adalah fungsi dari x. Misalnya, d/dx[y^2] = 2y·(dy/dx) dan d/dx[y^3] = 3y^2·(dy/dx).\n\nLangkah pengerjaan turunan implisit cukup baku: (1) turunkan setiap suku di kedua ruas terhadap x, memasang faktor dy/dx pada setiap turunan suku-y; (2) kumpulkan semua suku yang mengandung dy/dx di satu ruas dan sisanya di ruas lain; (3) faktorkan dy/dx keluar; (4) bagi untuk mengisolasi dy/dx. Hasilnya biasanya berupa rumus dy/dx dalam x dan y sekaligus, yang tetap berguna untuk mencari kemiringan garis singgung di titik tertentu.\n\nMengapa dua teknik ini penting? Aturan rantai adalah tulang punggung hampir semua turunan yang lebih rumit, dan menjadi dasar metode substitusi dalam integral (aturan rantai yang dibalik). Turunan implisit membuka pintu untuk menganalisis kurva yang tidak berbentuk fungsi eksplisit, dan yang lebih penting menjadi fondasi masalah laju terkait (related rates), di mana kita menurunkan hubungan geometri terhadap waktu. Di teknik, banyak persamaan keadaan (misalnya hubungan tekanan-volume) berbentuk implisit sehingga teknik ini sangat relevan. Kesalahan umum: lupa mengalikan turunan bagian dalam pada aturan rantai, lupa memasang faktor dy/dx saat menurunkan suku-y, dan salah menerapkan aturan hasil kali pada suku campuran seperti xy (ingat d/dx[xy] = y + x·dy/dx).",
+    "rumus": [
+      "Aturan rantai: jika y = f(g(x)), maka dy/dx = f'(g(x)) · g'(x)",
+      "Bentuk Leibniz: dy/dx = (dy/du)·(du/dx) dengan u = g(x)",
+      "Aturan pangkat umum: d/dx [g(x)]^n = n·[g(x)]^(n-1) · g'(x)",
+      "Rantai bertingkat: d/dx f(g(h(x))) = f'(g(h(x)))·g'(h(x))·h'(x)",
+      "Contoh komposisi: d/dx [e^(g(x))] = e^(g(x))·g'(x); d/dx [ln(g(x))] = g'(x)/g(x)",
+      "Turunan implisit: turunkan kedua ruas terhadap x, dan d/dx [y] = dy/dx",
+      "Contoh suku implisit: d/dx [y^2] = 2y·dy/dx; d/dx [y^3] = 3y^2·dy/dx",
+      "Suku campuran: d/dx [xy] = y + x·(dy/dx)"
+    ],
+    "contoh": "Contoh 1: Cari dy/dx dari y = (3x^2 + 5)^4 menggunakan aturan rantai.\n\nLangkah 1: Identifikasi lapisan. Lapisan luar (...)^4; lapisan dalam g(x) = 3x^2 + 5.\n\nLangkah 2: Turunkan lapisan luar, biarkan isi utuh. Turunan (blok)^4 adalah 4·(blok)^3, jadi 4·(3x^2 + 5)^3.\n\nLangkah 3: Turunkan lapisan dalam. g'(x) = 6x.\n\nLangkah 4: Kalikan keduanya. dy/dx = 4·(3x^2 + 5)^3 · 6x.\n\nLangkah 5: Rapikan. dy/dx = 24x·(3x^2 + 5)^3.\n\nContoh 2: Turunkan f(x) = √(x^2 + 9) memakai aturan rantai.\n\nLangkah 1: Tulis ulang sebagai pangkat. f(x) = (x^2 + 9)^(1/2). Lapisan dalam g(x) = x^2 + 9.\n\nLangkah 2: Turunkan lapisan luar. d/dx (blok)^(1/2) = (1/2)(blok)^(-1/2) = (1/2)(x^2 + 9)^(-1/2).\n\nLangkah 3: Turunkan lapisan dalam. g'(x) = 2x.\n\nLangkah 4: Kalikan. f'(x) = (1/2)(x^2 + 9)^(-1/2) · 2x = x·(x^2 + 9)^(-1/2).\n\nLangkah 5: Tulis dalam bentuk akar. f'(x) = x/√(x^2 + 9).\n\nContoh 3: Gunakan turunan implisit untuk mencari dy/dx dari lingkaran x^2 + y^2 = 25, lalu tentukan kemiringan garis singgung di titik (3, 4).\n\nLangkah 1: Turunkan kedua ruas terhadap x. d/dx[x^2] + d/dx[y^2] = d/dx[25], memberi 2x + 2y·(dy/dx) = 0. (Perhatikan faktor dy/dx pada suku y^2.)\n\nLangkah 2: Isolasi dy/dx. 2y·(dy/dx) = -2x, sehingga dy/dx = -2x/(2y) = -x/y.\n\nLangkah 3: Substitusikan titik (3, 4). dy/dx = -3/4.\n\nLangkah 4: Simpulkan. Kemiringan garis singgung lingkaran di titik (3, 4) adalah -3/4 (masuk akal karena garis singgung lingkaran tegak lurus jari-jari).",
+    "latihan": [
+      "Turunkan f(x) = (2x - 7)^6.",
+      "Turunkan g(x) = √(x^2 + 9) (petunjuk: tulis sebagai (x^2 + 9)^(1/2)).",
+      "Gunakan turunan implisit untuk mencari dy/dx dari lingkaran x^2 + y^2 = 25.",
+      "Turunkan f(x) = (x^3 - 4x)^5 dengan aturan rantai.",
+      "Gunakan aturan rantai bertingkat untuk menurunkan y = √(1 + (2x + 3)^2).",
+      "Gunakan turunan implisit untuk mencari dy/dx dari x^2 + xy + y^2 = 7 (ingat aturan hasil kali pada suku xy)."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 3.6 The Chain Rule",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "OpenStax Calculus Vol 1 — 3.8 Implicit Differentiation",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Chain Rule & Implicit Differentiation",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Chain rule and implicit differentiation",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-5.1",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 5,
+    "babTitle": "Aplikasi Turunan",
+    "code": "5.1",
+    "title": "Nilai Maksimum-Minimum dan Uji Turunan",
+    "ringkasan": "Salah satu kegunaan turunan yang paling praktis dan paling banyak dipakai di dunia nyata adalah optimasi: mencari nilai terbesar (maksimum) atau terkecil (minimum) dari suatu besaran. Insinyur tambang ingin memaksimalkan volume produksi dengan biaya minimum; perancang wadah ingin menampung volume tertentu dengan bahan sesedikit mungkin; ekonom ingin memaksimalkan laba. Semua masalah ini bermuara pada satu pengamatan geometris yang elegan: pada puncak (maksimum lokal) atau lembah (minimum lokal) yang MULUS, garis singgung grafik mendatar, sehingga turunannya nol. Karena itu, mencari kandidat lokasi ekstrem berarti mencari tempat f'(x) = 0.\n\nNamun ada nuansa. Nilai x tempat f'(x) = 0 ATAU f'(x) tidak terdefinisi disebut titik kritis (critical point). Titik kritis adalah KANDIDAT lokasi maksimum/minimum, tetapi belum tentu semuanya benar-benar ekstrem — beberapa bisa jadi titik belok datar (seperti x = 0 pada f(x) = x^3, di mana turunan nol tetapi bukan puncak atau lembah). Karena itu setiap titik kritis harus DIUJI. Perlu juga dibedakan ekstrem lokal (relatif), yaitu tertinggi/terendah dibanding tetangga terdekatnya, dari ekstrem global (mutlak), yaitu tertinggi/terendah di seluruh domain yang ditinjau.\n\nAda dua cara baku menguji titik kritis. Pertama, Uji Turunan Pertama (First Derivative Test): periksa perubahan tanda f' di sekitar titik kritis. Jika f' berubah dari POSITIF ke NEGATIF (naik lalu turun), titik itu maksimum lokal — seperti puncak bukit. Jika f' berubah dari NEGATIF ke POSITIF (turun lalu naik), titik itu minimum lokal — seperti dasar lembah. Jika tanda f' tidak berubah, titik itu bukan ekstrem (melainkan titik belok datar). Uji ini selalu berlaku dan sangat intuitif jika kamu membuat garis tanda (number line) turunan.\n\nKedua, Uji Turunan Kedua (Second Derivative Test): pada titik kritis c dengan f'(c) = 0, lihat kecekungan lewat f''(c). Jika f''(c) < 0, grafik cekung ke bawah seperti bukit, sehingga c adalah maksimum lokal. Jika f''(c) > 0, grafik cekung ke atas seperti mangkuk, sehingga c adalah minimum lokal. Jika f''(c) = 0, uji ini GAGAL memberi kesimpulan dan kita harus kembali ke Uji Turunan Pertama. Uji kedua sering lebih cepat untuk polinomial, tetapi ingat batasannya.\n\nUntuk mencari ekstrem GLOBAL pada interval tertutup [a, b], ada prosedur pasti yang dijamin oleh Teorema Nilai Ekstrem: (1) cari semua titik kritis di dalam interval; (2) hitung nilai fungsi di setiap titik kritis DAN di kedua ujung interval a dan b; (3) bandingkan semua nilai itu — yang terbesar adalah maksimum global, yang terkecil adalah minimum global. Jangan pernah lupa mengevaluasi ujung interval, karena ekstrem global sering justru terletak di ujung. Dalam soal optimasi terapan, langkah tambahannya adalah menerjemahkan situasi menjadi satu fungsi satu variabel (memakai syarat/kendala untuk menghilangkan variabel lain), menentukan domain yang masuk akal, lalu menerapkan prosedur di atas. Kesalahan umum siswa: mengira setiap titik kritis pasti ekstrem, lupa titik kritis di mana turunan tidak terdefinisi, menyimpulkan dari uji kedua saat f'' = 0, dan lupa memeriksa ujung interval saat mencari ekstrem global.",
+    "rumus": [
+      "Titik kritis: nilai x dengan f'(x) = 0 atau f'(x) tidak terdefinisi",
+      "Uji Turunan Pertama: f' berubah + ke - → maksimum lokal; f' berubah - ke + → minimum lokal; tak berubah → bukan ekstrem",
+      "Uji Turunan Kedua: f'(c) = 0 dan f''(c) < 0 → maksimum lokal; f''(c) > 0 → minimum lokal; f''(c) = 0 → tak simpul (pakai uji pertama)",
+      "Kecekungan: f''(x) > 0 cekung ke atas; f''(x) < 0 cekung ke bawah; ganti tanda → titik belok",
+      "Ekstrem global pada [a,b]: bandingkan f di semua titik kritis dan di ujung a dan b",
+      "Teorema Nilai Ekstrem: f kontinu di [a,b] pasti mencapai maksimum dan minimum global",
+      "Langkah optimasi terapan: nyatakan sebagai fungsi 1 variabel → tentukan domain → cari titik kritis → uji"
+    ],
+    "contoh": "Contoh 1: Tentukan maksimum dan minimum lokal dari f(x) = x^3 - 3x^2 + 4.\n\nLangkah 1: Turunan pertama. f'(x) = 3x^2 - 6x.\n\nLangkah 2: Titik kritis dari f'(x) = 0. 3x(x - 2) = 0, jadi x = 0 atau x = 2.\n\nLangkah 3: Turunan kedua. f''(x) = 6x - 6.\n\nLangkah 4: Uji x = 0. f''(0) = -6 < 0, cekung ke bawah → maksimum lokal; f(0) = 4.\n\nLangkah 5: Uji x = 2. f''(2) = 6 > 0, cekung ke atas → minimum lokal; f(2) = 8 - 12 + 4 = 0.\n\nLangkah 6: Simpulkan. Maksimum lokal (0, 4); minimum lokal (2, 0).\n\nContoh 2: Cari nilai maksimum dan minimum GLOBAL dari f(x) = x^2 - 4x + 3 pada interval [0, 3].\n\nLangkah 1: Turunan. f'(x) = 2x - 4. Titik kritis f'(x) = 0 → x = 2, berada di dalam [0, 3].\n\nLangkah 2: Evaluasi di titik kritis dan kedua ujung. f(0) = 3; f(2) = 4 - 8 + 3 = -1; f(3) = 9 - 12 + 3 = 0.\n\nLangkah 3: Bandingkan nilai. Terbesar = 3 (di x = 0); terkecil = -1 (di x = 2).\n\nLangkah 4: Simpulkan. Maksimum global 3 di x = 0; minimum global -1 di x = 2. (Perhatikan maksimum terjadi di UJUNG interval.)\n\nContoh 3: Sebuah kotak tanpa tutup beralas persegi sisi x dan tinggi h harus bervolume 32 satuan kubik (x^2·h = 32). Tentukan x yang meminimalkan luas bahan.\n\nLangkah 1: Nyatakan kendala. Dari x^2·h = 32 diperoleh h = 32/x^2.\n\nLangkah 2: Susun fungsi luas bahan (alas + 4 sisi). L = x^2 + 4·(x·h) = x^2 + 4x·(32/x^2) = x^2 + 128/x.\n\nLangkah 3: Turunkan. L'(x) = 2x - 128/x^2. Tentukan domain x > 0.\n\nLangkah 4: Titik kritis L'(x) = 0. 2x = 128/x^2 → 2x^3 = 128 → x^3 = 64 → x = 4.\n\nLangkah 5: Uji dengan turunan kedua. L''(x) = 2 + 256/x^3; L''(4) = 2 + 256/64 = 6 > 0, cekung ke atas → minimum.\n\nLangkah 6: Simpulkan. Bahan minimum saat x = 4 (dan h = 32/16 = 2), memberi L = 16 + 32 = 48 satuan luas.",
+    "latihan": [
+      "Tentukan titik kritis dan klasifikasikan (maksimum/minimum lokal) untuk f(x) = x^3 - 12x + 1.",
+      "Cari nilai maksimum dan minimum GLOBAL dari f(x) = x^2 - 4x + 3 pada interval [0, 3].",
+      "Sebuah kotak tanpa tutup beralas persegi sisi x dan tinggi h dengan volume 32 satuan kubik (x^2·h = 32). Nyatakan luas bahan L sebagai fungsi x, lalu tentukan x yang meminimalkan bahan.",
+      "Tentukan selang naik/turun dan titik belok dari f(x) = x^3 - 3x^2 - 9x + 5.",
+      "Sebuah tukang ingin memagari kandang persegi panjang di tepi sungai (satu sisi tidak dipagari) dengan total pagar 100 m. Nyatakan luas sebagai fungsi satu sisi, lalu cari ukuran yang memaksimalkan luas.",
+      "Untuk f(x) = x^4 - 4x^3, tentukan semua titik kritis dan gunakan uji yang sesuai untuk mengklasifikasikannya (perhatikan kasus f'' = 0)."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 4.3 Maxima and Minima",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "OpenStax Calculus Vol 1 — 4.5 Derivatives and the Shape of a Graph",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "OpenStax Calculus Vol 1 — 4.7 Applied Optimization Problems",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "Khan Academy — Analyzing functions & optimization",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-5.2",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 5,
+    "babTitle": "Aplikasi Turunan",
+    "code": "5.2",
+    "title": "Laju Terkait (Related Rates)",
+    "ringkasan": "Masalah laju terkait (related rates) muncul ketika beberapa besaran berubah bersamaan seiring waktu, dan perubahan yang satu memengaruhi yang lain melalui suatu hubungan tetap. Contoh klasik: air mengalir masuk ke dalam tangki berbentuk kerucut. Ketinggian air dan volume air keduanya berubah terhadap waktu, dan keduanya terikat oleh rumus geometri kerucut. Pertanyaannya biasanya berbentuk: jika kita tahu laju perubahan satu besaran (misalnya laju air masuk, dV/dt), berapa laju perubahan besaran lain (misalnya laju tinggi air naik, dh/dt) pada suatu saat tertentu? Ini adalah aplikasi langsung dari turunan yang menghubungkan berbagai laju.\n\nRahasia teknik ini terletak pada aturan rantai. Karena semua besaran dalam soal adalah fungsi dari waktu t (walau kita tidak menuliskannya secara eksplisit), ketika kita menurunkan sebuah persamaan hubungan terhadap t, setiap variabel menghasilkan faktor lajunya sendiri, seperti dV/dt, dr/dt, dh/dt, dx/dt. Dengan kata lain, related rates pada dasarnya adalah turunan implisit terhadap waktu. Misalnya, jika V = (4/3)πr^3 dan r berubah terhadap t, maka menurunkan terhadap t memberi dV/dt = 4πr^2·(dr/dt) — muncul faktor dr/dt berkat aturan rantai.\n\nLangkah pengerjaannya cukup baku sehingga mudah diikuti dan diandalkan: (1) GAMBAR situasinya dan beri nama setiap variabel yang berubah; (2) TULIS apa yang diketahui dan apa yang dicari, semuanya dalam bentuk laju (turunan terhadap t), serta catat nilai sesaat yang berlaku pada momen yang ditanya; (3) CARI persamaan yang menghubungkan variabel-variabel itu, biasanya rumus geometri (luas, volume), Teorema Pythagoras, atau kesebangunan segitiga; (4) TURUNKAN kedua ruas persamaan terhadap t, memunculkan faktor laju pada tiap variabel; (5) SUBSTITUSIKAN angka-angka yang berlaku pada saat yang ditanyakan, lalu selesaikan untuk laju yang dicari.\n\nAda satu aturan emas yang sering dilanggar pemula: JANGAN memasukkan nilai numerik sesaat SEBELUM menurunkan. Nilai yang sedang berubah (seperti r atau h pada saat tertentu) harus tetap ditulis sebagai variabel saat proses penurunan, dan baru disubstitusi setelah persamaan laju terbentuk. Jika kamu memasukkan angka terlalu dini, variabel itu menjadi konstanta dan turunannya keliru menjadi nol. Trik tambahan yang berguna: bila ada dua variabel yang saling terkait lewat kendala tambahan (misalnya r = h/2 pada kerucut tertentu), gunakan kendala itu untuk mengurangi jumlah variabel SEBELUM menurunkan, sehingga persamaan lebih sederhana.\n\nMengapa teknik ini penting? Related rates melatih kemampuan memodelkan sistem dinamis, yaitu sistem yang berubah terhadap waktu — inti dari banyak persoalan rekayasa. Menaksir seberapa cepat permukaan air naik saat mengisi tangki, seberapa cepat bayangan memanjang, seberapa cepat jarak dua kendaraan berubah, atau seberapa cepat tekanan turun saat volume gas mengembang, semuanya adalah masalah laju terkait. Di lapangan tambang, memodelkan laju pengisian, laju aliran fluida, dan laju penurunan permukaan galian sangat bergantung pada keterampilan ini. Kesalahan umum: memasukkan angka sebelum menurunkan, lupa memasang faktor laju (dr/dt, dh/dt) saat menurunkan terhadap t, salah memilih persamaan hubungan, dan lupa mencantumkan satuan pada jawaban akhir.",
+    "rumus": [
+      "Semua variabel adalah fungsi waktu; laju ditulis dx/dt, dV/dt, dh/dt, dst.",
+      "Kunci: turunkan persamaan hubungan terhadap t (turunan implisit terhadap waktu, aturan rantai)",
+      "Luas lingkaran: A = π·r^2 → dA/dt = 2π·r·(dr/dt)",
+      "Luas persegi: A = s^2 → dA/dt = 2s·(ds/dt)",
+      "Volume bola: V = (4/3)·π·r^3 → dV/dt = 4π·r^2·(dr/dt)",
+      "Volume kerucut: V = (1/3)·π·r^2·h",
+      "Hubungan Pythagoras (jarak/tangga): x^2 + y^2 = z^2 → 2x(dx/dt) + 2y(dy/dt) = 2z(dz/dt)",
+      "Aturan emas: substitusi nilai sesaat HANYA setelah menurunkan, bukan sebelumnya"
+    ],
+    "contoh": "Contoh 1: Balon bola ditiup sehingga jari-jarinya bertambah 2 cm/detik. Seberapa cepat volumenya bertambah saat r = 5 cm?\n\nLangkah 1: Kumpulkan info. dr/dt = 2 cm/detik; dicari dV/dt saat r = 5.\n\nLangkah 2: Persamaan hubungan. V = (4/3)·π·r^3.\n\nLangkah 3: Turunkan terhadap t (aturan rantai). dV/dt = 4π·r^2·(dr/dt).\n\nLangkah 4: Substitusi r = 5, dr/dt = 2. dV/dt = 4π·25·2 = 200π.\n\nLangkah 5: Simpulkan. dV/dt = 200π ≈ 628 cm^3/detik.\n\nContoh 2: Tangga sepanjang 5 m bersandar pada dinding. Ujung bawahnya ditarik menjauhi dinding 1 m/detik. Seberapa cepat ujung atas meluncur turun saat ujung bawah berjarak 3 m dari dinding?\n\nLangkah 1: Beri nama. x = jarak ujung bawah ke dinding, y = tinggi ujung atas. Diketahui dx/dt = 1 m/detik; dicari dy/dt saat x = 3.\n\nLangkah 2: Persamaan hubungan (Pythagoras). x^2 + y^2 = 5^2 = 25.\n\nLangkah 3: Saat x = 3, cari y. y = √(25 - 9) = √16 = 4 m.\n\nLangkah 4: Turunkan terhadap t. 2x(dx/dt) + 2y(dy/dt) = 0.\n\nLangkah 5: Substitusi x = 3, y = 4, dx/dt = 1. 2·3·1 + 2·4·(dy/dt) = 0 → 6 + 8(dy/dt) = 0 → dy/dt = -6/8 = -0,75 m/detik.\n\nLangkah 6: Simpulkan. Ujung atas turun 0,75 m/detik (tanda negatif menunjukkan y mengecil).\n\nContoh 3: Air dituang ke tangki kerucut (ujung runcing di bawah) 4 m^3/menit. Jari-jari dan tinggi selalu memenuhi r = h/2. Seberapa cepat tinggi air naik saat h = 2 m?\n\nLangkah 1: Kumpulkan info. dV/dt = 4 m^3/menit; kendala r = h/2; dicari dh/dt saat h = 2.\n\nLangkah 2: Volume kerucut V = (1/3)π r^2 h. Kurangi variabel dengan kendala: r = h/2, jadi r^2 = h^2/4. Maka V = (1/3)π·(h^2/4)·h = (π/12)h^3.\n\nLangkah 3: Turunkan terhadap t. dV/dt = (π/12)·3h^2·(dh/dt) = (π/4)h^2·(dh/dt).\n\nLangkah 4: Substitusi h = 2, dV/dt = 4. 4 = (π/4)·4·(dh/dt) = π·(dh/dt).\n\nLangkah 5: Selesaikan. dh/dt = 4/π ≈ 1,27 m/menit.\n\nLangkah 6: Simpulkan. Tinggi air naik sekitar 1,27 m/menit saat h = 2 m.",
+    "latihan": [
+      "Sisi bujur sangkar bertambah 3 cm/detik. Seberapa cepat luasnya bertambah saat sisinya 10 cm? (A = s^2.)",
+      "Tangga 5 m bersandar di dinding. Ujung bawah ditarik menjauh 1 m/detik. Seberapa cepat ujung atas meluncur turun saat ujung bawah berjarak 3 m? (x^2 + y^2 = 25.)",
+      "Air dituang ke tangki kerucut (runcing di bawah) 4 m^3/menit dengan r = h/2. Nyatakan V dalam h, lalu cari laju kenaikan tinggi saat h = 2 m.",
+      "Jari-jari lingkaran riak air membesar 0,5 m/detik. Seberapa cepat luas riak bertambah saat jari-jari 4 m?",
+      "Dua mobil berangkat dari satu titik; satu ke utara 60 km/jam, satu ke timur 80 km/jam. Seberapa cepat jarak keduanya bertambah setelah 1 jam? (Pythagoras.)",
+      "Sebuah lampu setinggi 6 m menyinari orang setinggi 1,8 m yang berjalan menjauhi tiang 1,5 m/detik. Gunakan kesebangunan segitiga untuk mencari seberapa cepat panjang bayangannya bertambah."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 4.1 Related Rates",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Related Rates",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Related rates",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-6.1",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 6,
+    "babTitle": "Integral Tak Tentu",
+    "code": "6.1",
+    "title": "Antiturunan dan Integral Dasar",
+    "ringkasan": "Integral tak tentu (indefinite integral) adalah kebalikan dari turunan, dan menguasainya membuka gerbang menuju separuh kedua kalkulus. Kalau turunan bertanya \"berapa laju perubahan fungsi ini?\", antiturunan bertanya sebaliknya: \"fungsi apa yang turunannya adalah ini?\". Misalnya, karena kita tahu turunan dari x^2 adalah 2x, maka antiturunan dari 2x adalah x^2. Fungsi F disebut antiturunan (antiderivative) dari f jika F'(x) = f(x). Proses mencari antiturunan disebut integrasi atau pengintegralan, dan dilambangkan dengan tanda ∫ f(x) dx, dibaca \"integral f(x) terhadap x\". Bagian dx menandakan variabel yang menjadi acuan integrasi.\n\nAda satu detail yang WAJIB selalu diingat: konstanta +C. Karena turunan dari sebuah konstanta selalu nol, maka fungsi x^2, x^2 + 5, dan x^2 - 100 semuanya memiliki turunan 2x yang sama persis. Akibatnya, ketika kita membalik proses (mencari antiturunan), kita tidak bisa memastikan konstanta aslinya. Untuk mewakili SEMUA kemungkinan itu sekaligus, kita selalu menambahkan +C (konstanta integrasi). Jadi ∫ 2x dx = x^2 + C. Inilah mengapa hasilnya disebut integral \"tak tentu\" — ia bukan satu fungsi tunggal, melainkan keluarga fungsi yang grafiknya sejajar, berbeda hanya pada pergeseran vertikal. Melupakan +C adalah kesalahan klasik yang menurunkan nilai di ujian dan menyebabkan jawaban salah pada masalah nilai awal.\n\nAturan-aturan dasar integrasi adalah kebalikan langsung dari aturan turunan. Yang paling pokok adalah aturan pangkat untuk integral: ∫ x^n dx = x^(n+1)/(n+1) + C. Resepnya: NAIKKAN pangkat satu tingkat, lalu BAGI dengan pangkat yang baru itu — persis kebalikan dari aturan pangkat turunan (yang menurunkan pangkat lalu mengalikan). Aturan ini berlaku untuk semua nilai n KECUALI n = -1, karena kalau n = -1 kita akan membagi dengan nol. Kasus khusus n = -1 ini ditangani terpisah: ∫ (1/x) dx = ln|x| + C. Tanda mutlak diperlukan agar berlaku untuk x negatif maupun positif.\n\nSifat linearitas membuat integral bisa dipecah dan dikerjakan bagian demi bagian, sama seperti turunan. Konstanta yang mengalikan boleh dikeluarkan dari integral, ∫ k·f(x) dx = k·∫ f(x) dx, dan integral dari jumlah/selisih sama dengan jumlah/selisih integral, ∫ [f(x) ± g(x)] dx = ∫ f(x) dx ± ∫ g(x) dx. Dengan sifat ini, mengintegralkan polinomial menjadi rutin: integralkan tiap suku dengan aturan pangkat lalu jumlahkan. Selain aturan pangkat, ada daftar integral dasar yang perlu dihafal: integral konstanta ∫ k dx = kx + C, integral fungsi eksponensial ∫ e^x dx = e^x + C, dan integral fungsi trigonometri dasar seperti ∫ cos x dx = sin x + C dan ∫ sin x dx = -cos x + C.\n\nCara terbaik memverifikasi hasil integral adalah dengan MENURUNKANNYA kembali: jika turunan jawabanmu menghasilkan integran semula, berarti benar. Kebiasaan mengecek ini sangat berharga dan menangkap banyak kesalahan aritmetika. Antiturunan juga menjadi kunci menyelesaikan masalah nilai awal (initial value problem), di mana kita diberi f'(x) dan satu nilai fungsi (misalnya f(1) = 4) untuk menentukan C secara pasti, sehingga keluarga fungsi menyusut menjadi satu jawaban tunggal. Aplikasi fisiknya nyata: dari percepatan yang diketahui kita mengintegralkan untuk mendapat kecepatan, lalu mengintegralkan lagi untuk mendapat posisi. Kesalahan umum siswa: lupa +C, salah menerapkan aturan pangkat pada n = -1, dan mengira ∫ 1/x dx = ln x tanpa tanda mutlak.",
+    "rumus": [
+      "Definisi: ∫ f(x) dx = F(x) + C, di mana F'(x) = f(x)",
+      "Aturan pangkat: ∫ x^n dx = x^(n+1)/(n+1) + C, untuk n ≠ -1",
+      "Kasus khusus: ∫ (1/x) dx = ln|x| + C (yaitu n = -1)",
+      "∫ k dx = kx + C (k konstanta)",
+      "∫ k·f(x) dx = k·∫ f(x) dx (kelipatan konstanta)",
+      "∫ [f(x) ± g(x)] dx = ∫ f(x) dx ± ∫ g(x) dx (linearitas)",
+      "∫ e^x dx = e^x + C",
+      "∫ cos x dx = sin x + C dan ∫ sin x dx = -cos x + C",
+      "Cek jawaban: turunkan hasil integral, harus kembali ke integran semula"
+    ],
+    "contoh": "Contoh 1: Hitung ∫ (6x^2 - 4x + 5) dx.\n\nLangkah 1: Pecah dengan linearitas menjadi ∫ 6x^2 dx - ∫ 4x dx + ∫ 5 dx.\n\nLangkah 2: Integralkan 6x^2. ∫ 6x^2 dx = 6·(x^3/3) = 2x^3.\n\nLangkah 3: Integralkan 4x. ∫ 4x dx = 4·(x^2/2) = 2x^2; dengan tanda minus menjadi -2x^2.\n\nLangkah 4: Integralkan 5. ∫ 5 dx = 5x.\n\nLangkah 5: Gabungkan dan tambahkan +C. Hasil: 2x^3 - 2x^2 + 5x + C.\n\nLangkah 6: Cek. d/dx (2x^3 - 2x^2 + 5x + C) = 6x^2 - 4x + 5. Cocok.\n\nContoh 2: Hitung ∫ (√x + 1/x^2) dx.\n\nLangkah 1: Tulis ulang sebagai pangkat. √x = x^(1/2) dan 1/x^2 = x^(-2). Jadi ∫ (x^(1/2) + x^(-2)) dx.\n\nLangkah 2: Integralkan x^(1/2). Pangkat naik jadi 3/2, bagi 3/2: x^(3/2)/(3/2) = (2/3)x^(3/2).\n\nLangkah 3: Integralkan x^(-2). Pangkat naik jadi -1, bagi -1: x^(-1)/(-1) = -x^(-1) = -1/x.\n\nLangkah 4: Gabungkan dengan +C. Hasil: (2/3)x^(3/2) - 1/x + C.\n\nContoh 3: Masalah nilai awal. Jika f'(x) = 3x^2 - 2 dan f(1) = 4, tentukan f(x) lengkap.\n\nLangkah 1: Integralkan f'(x) untuk mendapat bentuk umum. f(x) = ∫ (3x^2 - 2) dx = x^3 - 2x + C.\n\nLangkah 2: Gunakan syarat awal f(1) = 4 untuk menemukan C. Substitusi x = 1: 1 - 2 + C = 4, jadi -1 + C = 4.\n\nLangkah 3: Selesaikan. C = 5.\n\nLangkah 4: Simpulkan. f(x) = x^3 - 2x + 5.",
+    "latihan": [
+      "Hitung ∫ (4x^3 - 9x^2 + 2) dx.",
+      "Hitung ∫ (√x + 1/x^2) dx (petunjuk: tulis ulang sebagai x^(1/2) dan x^(-2)).",
+      "Jika f'(x) = 3x^2 - 2 dan f(1) = 4, tentukan rumus f(x) lengkap (termasuk mencari C).",
+      "Hitung ∫ (5/x + 3x) dx (ingat kasus khusus 1/x).",
+      "Sebuah benda punya percepatan a(t) = 6t dengan kecepatan awal v(0) = 4. Tentukan v(t) dengan mengintegralkan.",
+      "Hitung ∫ (2x + 1)^2 dx (petunjuk: jabarkan dulu menjadi polinomial sebelum mengintegralkan)."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 4.10 Antiderivatives",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "OpenStax Calculus Vol 1 — 5.4 Integration Formulas",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Antiderivatives",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Indefinite integrals",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-6.2",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 6,
+    "babTitle": "Integral Tak Tentu",
+    "code": "6.2",
+    "title": "Integral dengan Substitusi",
+    "ringkasan": "Aturan dasar integral sangat baik untuk fungsi sederhana, tetapi banyak integral tampak menakutkan karena mengandung fungsi komposisi, misalnya ∫ 2x·(x^2 + 1)^5 dx atau ∫ x·√(x^2 + 5) dx. Untuk kasus seperti ini kita memakai metode substitusi (sering disebut u-substitution atau substitusi peubah), yang pada hakikatnya adalah ATURAN RANTAI yang dibalik. Ingat, ketika kita menurunkan fungsi komposisi dengan aturan rantai, muncul perkalian dengan turunan bagian dalam. Metode substitusi \"menangkap kembali\" turunan bagian dalam itu untuk mengembalikan integral ke bentuk sederhana. Memahami hubungan ini membuat metode substitusi terasa alami, bukan sekadar trik menghafal.\n\nIde intinya: pilih sebuah bagian dari integral yang kita namai u — biasanya \"fungsi dalam\" yang rumit, seperti isi tanda kurung, isi akar, atau eksponen. Lalu hitung diferensialnya, du = u'(x) dx, yang menyatakan hubungan antara du dan dx. Kalau kita beruntung — dan soal-soal latihan memang dirancang begitu — sisa bagian integral (di luar u) akan pas cocok dengan du, sehingga seluruh integral berubah menjadi bentuk sederhana dalam variabel u yang bisa langsung diselesaikan dengan aturan pangkat atau integral dasar lainnya. Kunci keberhasilannya adalah MEMILIH u yang tepat: cari bagian yang turunannya (kurang lebih, mengabaikan konstanta) juga muncul di soal.\n\nLangkah-langkah bakunya: (1) PILIH u = g(x), umumnya fungsi dalam yang turunannya juga ada di integral; (2) HITUNG du = g'(x) dx; (3) GANTI seluruh integral ke dalam variabel u — pastikan tidak ada x yang tersisa sama sekali, termasuk mengganti dx; (4) INTEGRALKAN dalam u; (5) KEMBALIKAN u ke bentuk x semula agar jawaban akhir dinyatakan dalam variabel asli. Kadang konstanta tidak persis cocok; misalnya integral mengandung x dx padahal du = 2x dx. Dalam hal ini kita menyesuaikan dengan menuliskan x dx = (1/2) du, memindahkan faktor konstanta 1/2 ke depan integral. Penyesuaian konstanta seperti ini boleh, tetapi menyesuaikan VARIABEL (misalnya menukar x tersisa) tidak boleh — semua x harus lenyap.\n\nUntuk mengenali kapan substitusi tepat dipakai, perhatikan pola \"fungsi dalam beserta turunannya\". Bentuk klasiknya ∫ f(g(x))·g'(x) dx: begitu kamu melihat sebuah blok rumit sekaligus (mendekati) turunannya sebagai faktor pengali, substitusi hampir pasti berhasil. Contoh, dalam ∫ 2x·(x^2 + 1)^5 dx, blok rumit (x^2 + 1) memiliki turunan 2x yang kebetulan menjadi faktor di depan — cocok sempurna. Dalam ∫ (2x + 3)/(x^2 + 3x - 1)^2 dx, pembilang 2x + 3 adalah turunan penyebut x^2 + 3x - 1, sehingga substitusi u = x^2 + 3x - 1 melenyapkannya.\n\nMengapa metode ini penting? Substitusi adalah teknik integrasi yang PALING SERING dipakai, menjadi fondasi bagi teknik lanjutan (integral parsial, substitusi trigonometri) dan bagi menghitung integral tentu pada aplikasi luas, volume, dan kerja. Menguasainya berarti bisa menyelesaikan mayoritas integral yang muncul di soal semester 1. Kesalahan umum siswa: memilih u yang turunannya tidak muncul di soal (sehingga masih ada x tersisa dan buntu), lupa mengganti dx menjadi du, lupa mengembalikan u ke x di akhir, dan mencoba \"menyesuaikan\" variabel x yang tersisa dengan cara yang tidak sah. Selalu cek jawaban dengan menurunkannya kembali.",
+    "rumus": [
+      "Prinsip: ∫ f(g(x))·g'(x) dx = ∫ f(u) du, dengan u = g(x)",
+      "Langkah 1: pilih u = g(x) (fungsi dalam yang turunannya muncul di integral)",
+      "Langkah 2: hitung du = g'(x) dx",
+      "Penyesuaian konstanta: jika du = k·(bentuk di soal) dx, tulis (bentuk) dx = (1/k) du",
+      "Setelah substitusi (kasus pangkat): ∫ u^n du = u^(n+1)/(n+1) + C, n ≠ -1",
+      "Kasus logaritma: ∫ (1/u) du = ln|u| + C, berguna saat pembilang = turunan penyebut",
+      "Langkah terakhir: kembalikan u ke variabel x semula",
+      "Tips memilih u: ambil isi kurung, isi akar, atau eksponen yang turunannya juga ada di soal"
+    ],
+    "contoh": "Contoh 1: Hitung ∫ 2x·(x^2 + 1)^5 dx dengan substitusi.\n\nLangkah 1: Pilih u. Bagian rumit adalah (x^2 + 1) di dalam pangkat, jadi u = x^2 + 1.\n\nLangkah 2: Hitung du. du/dx = 2x, sehingga du = 2x dx.\n\nLangkah 3: Amati kecocokan. Integral punya faktor 2x dx — persis du. Cocok.\n\nLangkah 4: Tulis ulang dalam u. ∫ (u)^5 du = ∫ u^5 du (tak ada x tersisa).\n\nLangkah 5: Integralkan. ∫ u^5 du = u^6/6 + C.\n\nLangkah 6: Kembalikan u = x^2 + 1. Hasil: (x^2 + 1)^6 / 6 + C.\n\nContoh 2: Hitung ∫ x·√(x^2 + 5) dx.\n\nLangkah 1: Pilih u = x^2 + 5 (isi akar).\n\nLangkah 2: du = 2x dx. Tetapi di soal hanya ada x dx, bukan 2x dx. Sesuaikan konstanta: x dx = (1/2) du.\n\nLangkah 3: Tulis ulang. ∫ √u · (1/2) du = (1/2) ∫ u^(1/2) du.\n\nLangkah 4: Integralkan. (1/2)·[u^(3/2)/(3/2)] = (1/2)·(2/3)u^(3/2) = (1/3)u^(3/2).\n\nLangkah 5: Kembalikan u = x^2 + 5. Hasil: (1/3)(x^2 + 5)^(3/2) + C.\n\nContoh 3: Hitung ∫ (2x + 3)/(x^2 + 3x - 1)^2 dx.\n\nLangkah 1: Amati bahwa pembilang 2x + 3 adalah turunan penyebut x^2 + 3x - 1. Ini isyarat kuat untuk substitusi. Pilih u = x^2 + 3x - 1.\n\nLangkah 2: du = (2x + 3) dx — persis pembilang dikali dx. Cocok sempurna.\n\nLangkah 3: Tulis ulang. Integral menjadi ∫ (1/u^2) du = ∫ u^(-2) du.\n\nLangkah 4: Integralkan. ∫ u^(-2) du = u^(-1)/(-1) = -1/u.\n\nLangkah 5: Kembalikan u. Hasil: -1/(x^2 + 3x - 1) + C.",
+    "latihan": [
+      "Hitung ∫ 3x^2·(x^3 + 2)^4 dx (petunjuk: pilih u = x^3 + 2).",
+      "Hitung ∫ (2x + 3)/(x^2 + 3x - 1)^2 dx (petunjuk: pembilang = turunan penyebut).",
+      "Hitung ∫ x·√(x^2 + 5) dx dengan substitusi u = x^2 + 5.",
+      "Hitung ∫ x·(x^2 - 4)^3 dx (petunjuk: sesuaikan konstanta karena du = 2x dx).",
+      "Hitung ∫ (x^2)/(x^3 + 1) dx (petunjuk: kasus logaritma, pembilang mendekati turunan penyebut).",
+      "Hitung ∫ (2x + 1)·√(x^2 + x) dx dengan memilih u = x^2 + x."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 5.5 Substitution",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Techniques of Integration (Substitution)",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — u-substitution",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-7.1",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 7,
+    "babTitle": "Integral Tentu & Teorema Dasar Kalkulus",
+    "code": "7.1",
+    "title": "Jumlah Riemann dan Integral Tentu",
+    "ringkasan": "Integral tentu (definite integral) menjawab sebuah pertanyaan geometris yang tampak sederhana namun mendalam: berapa luas daerah di bawah kurva y = f(x) antara x = a dan x = b? Untuk daerah dengan sisi lurus, luas mudah dihitung dengan rumus geometri biasa. Tetapi untuk kurva yang melengkung, kita tidak punya rumus luas langsung. Idenya jenius dan menjadi salah satu gagasan terpenting dalam matematika: potong daerah itu menjadi banyak persegi panjang tipis, hitung luas tiap persegi panjang (tinggi × lebar), lalu jumlahkan semuanya. Penjumlahan luas persegi panjang inilah yang disebut jumlah Riemann (Riemann sum), diambil dari nama matematikawan Bernhard Riemann.\n\nSecara teknis, kita membagi interval [a, b] menjadi n bagian sama lebar, masing-masing selebar Δx = (b - a)/n. Pada setiap bagian kita dirikan sebuah persegi panjang yang tingginya adalah nilai fungsi di suatu titik sampel di bagian itu. Bergantung pilihan titik sampel, kita mengenal jumlah Riemann ujung kiri (memakai nilai f di ujung kiri tiap bagian), ujung kanan (ujung kanan tiap bagian), atau titik tengah (midpoint). Untuk fungsi yang naik, jumlah ujung kanan cenderung melebih-lebihkan luas dan ujung kiri cenderung terlalu kecil; untuk fungsi turun sebaliknya. Perbedaan ini mengecil seiring bertambahnya n.\n\nKunci pemahamannya: makin banyak persegi panjang (makin tipis lebarnya), makin akurat perkiraan kita terhadap luas sebenarnya, karena persegi panjang tipis lebih mampu mengikuti lekukan kurva. Ketika jumlah persegi panjang menuju tak hingga (n → ∞) dan lebarnya menuju nol (Δx → 0), jumlah Riemann memusat ke satu nilai pasti — dan nilai limit inilah yang kita definisikan sebagai integral tentu, ditulis ∫ dari a sampai b f(x) dx = lim(n→∞) Σ f(x_i)·Δx. Lambang ∫ yang memanjang sebenarnya adalah huruf S (dari kata Sum/jumlah dalam bahasa Latin) yang direntangkan, mengingatkan asal-usulnya sebagai penjumlahan tak berhingga.\n\nSatu hal penting yang membedakannya dari integral tak tentu: integral tentu menghasilkan sebuah ANGKA (bilangan tunggal), bukan fungsi + C. Angka ini menyatakan luas BERSIH (net area). Kata \"bersih\" penting: daerah yang berada DI BAWAH sumbu-x dihitung sebagai luas negatif, karena di situ nilai f(x) negatif sehingga tinggi persegi panjangnya negatif. Jadi jika kurva sebagian di atas dan sebagian di bawah sumbu, integral tentu menghitung selisih luas atas dikurangi luas bawah. Nilai a disebut batas bawah dan b batas atas integrasi. Beberapa sifat berguna: integral dengan batas sama bernilai nol (∫ dari a sampai a = 0), dan menukar batas membalik tanda (∫ dari a sampai b = -∫ dari b sampai a).\n\nMengapa konsep ini penting jauh melampaui \"luas\"? Karena jumlah Riemann adalah cara UMUM untuk menjumlahkan efek dari sesuatu yang berubah terus-menerus. Kalau kecepatan berubah setiap saat, total jarak tempuh adalah integral kecepatan terhadap waktu. Kalau laju penggalian berubah, total material adalah integral laju terhadap waktu. Kalau gaya berubah sepanjang lintasan, total kerja adalah integral gaya terhadap jarak. Pola \"iris tipis, hitung tiap potong, lalu jumlahkan lewat integral\" akan muncul berulang di seluruh aplikasi integral. Memahami integral tentu sebagai limit jumlah Riemann adalah fondasi konseptual sebelum kita memakai Teorema Dasar Kalkulus untuk menghitungnya dengan cepat. Kesalahan umum siswa: salah menghitung Δx, keliru memilih titik sampel (mencampur ujung kiri dan kanan), lupa bahwa luas di bawah sumbu bertanda negatif, dan mengira integral tentu menghasilkan fungsi (padahal sebuah angka).",
+    "rumus": [
+      "Lebar tiap partisi: Δx = (b - a)/n",
+      "Titik ujung kanan partisi ke-i: x_i = a + i·Δx",
+      "Titik ujung kiri partisi ke-i: x_i = a + (i-1)·Δx",
+      "Jumlah Riemann: Σ (i=1 sampai n) f(x_i)·Δx",
+      "Integral tentu sebagai limit: ∫ (a→b) f(x) dx = lim(n→∞) Σ f(x_i)·Δx",
+      "Sifat: ∫ (a→a) f(x) dx = 0",
+      "Sifat balik batas: ∫ (a→b) f dx = -∫ (b→a) f dx",
+      "Sifat penjumlahan interval: ∫ (a→b) f dx = ∫ (a→c) f dx + ∫ (c→b) f dx",
+      "Luas bersih: daerah di bawah sumbu-x dihitung negatif"
+    ],
+    "contoh": "Contoh 1: Perkirakan luas di bawah f(x) = x^2 pada [0, 2] memakai jumlah Riemann n = 4 dengan titik ujung KANAN.\n\nLangkah 1: Lebar tiap persegi panjang. Δx = (2 - 0)/4 = 0,5.\n\nLangkah 2: Titik ujung kanan. Partisi [0; 0,5], [0,5; 1], [1; 1,5], [1,5; 2]; ujung kanan x = 0,5; 1; 1,5; 2.\n\nLangkah 3: Tinggi f di tiap ujung. f(0,5) = 0,25; f(1) = 1; f(1,5) = 2,25; f(2) = 4.\n\nLangkah 4: Jumlahkan (tinggi × lebar). Luas ≈ 0,5·(0,25 + 1 + 2,25 + 4) = 0,5·7,5 = 3,75.\n\nLangkah 5: Tafsirkan. Perkiraan luas 3,75. Nilai eksak ∫ dari 0 sampai 2 x^2 dx = 8/3 ≈ 2,67; hasil kita berlebih karena ujung kanan pada kurva menaik. Makin besar n, makin dekat.\n\nContoh 2: Perkirakan ∫ dari 0 sampai 4 (x + 1) dx dengan jumlah Riemann n = 4 memakai titik ujung KANAN, lalu bandingkan dengan nilai eksak.\n\nLangkah 1: Δx = (4 - 0)/4 = 1. Ujung kanan x = 1, 2, 3, 4.\n\nLangkah 2: Tinggi f(x) = x + 1: f(1) = 2; f(2) = 3; f(3) = 4; f(4) = 5.\n\nLangkah 3: Jumlahkan. Luas ≈ 1·(2 + 3 + 4 + 5) = 14.\n\nLangkah 4: Bandingkan. Luas eksak = ∫(x+1)dx dari 0 ke 4 = [x^2/2 + x] dari 0 ke 4 = (8 + 4) - 0 = 12. Perkiraan 14 sedikit berlebih (ujung kanan, fungsi naik).\n\nContoh 3: Gunakan jumlah Riemann n = 5 dengan titik ujung KIRI untuk memperkirakan ∫ dari 0 sampai 5 (2x) dx, lalu bandingkan dengan luas segitiga.\n\nLangkah 1: Δx = (5 - 0)/5 = 1. Ujung kiri x = 0, 1, 2, 3, 4.\n\nLangkah 2: Tinggi f(x) = 2x: f(0) = 0; f(1) = 2; f(2) = 4; f(3) = 6; f(4) = 8.\n\nLangkah 3: Jumlahkan. Luas ≈ 1·(0 + 2 + 4 + 6 + 8) = 20.\n\nLangkah 4: Bandingkan dengan luas segitiga di bawah y = 2x dari 0 ke 5: alas 5, tinggi 10, luas = (1/2)·5·10 = 25. Perkiraan ujung kiri (20) terlalu kecil karena fungsi naik; memperbesar n mendekatkannya ke 25.",
+    "latihan": [
+      "Perkirakan luas di bawah f(x) = x + 1 pada [0, 4] dengan jumlah Riemann n = 4 memakai titik ujung kanan.",
+      "Gunakan jumlah Riemann n = 5 dengan titik ujung KIRI untuk memperkirakan ∫ dari 0 sampai 5 (2x) dx, lalu bandingkan dengan luas segitiga yang seharusnya.",
+      "Jelaskan dengan kata-katamu sendiri mengapa memperbanyak jumlah persegi panjang (n makin besar) membuat perkiraan jumlah Riemann makin akurat.",
+      "Perkirakan ∫ dari 0 sampai 2 x^2 dx dengan n = 4 memakai titik ujung KIRI, lalu bandingkan dengan hasil ujung kanan (3,75) dan nilai eksak 8/3.",
+      "Hitung Δx dan tuliskan titik-titik ujung kanan untuk memperkirakan ∫ dari 1 sampai 3 (1/x) dx dengan n = 4 (cukup susun jumlahnya).",
+      "Sebuah mobil memiliki kecepatan (m/detik) tercatat tiap detik: v(0)=0, v(1)=4, v(2)=6, v(3)=6, v(4)=2. Perkirakan jarak tempuh selama 4 detik memakai jumlah Riemann ujung kiri."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 5.1 Approximating Areas",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "OpenStax Calculus Vol 1 — 5.2 The Definite Integral",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — The Definite Integral",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Riemann sums and definite integrals",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-7.2",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 7,
+    "babTitle": "Integral Tentu & Teorema Dasar Kalkulus",
+    "code": "7.2",
+    "title": "Teorema Dasar Kalkulus",
+    "ringkasan": "Menghitung integral tentu lewat limit jumlah Riemann yang tak hingga jelas melelahkan dan tidak praktis untuk dipakai sehari-hari. Di sinilah Teorema Dasar Kalkulus (TDK, Fundamental Theorem of Calculus) tampil sebagai salah satu hasil paling indah dan berpengaruh dalam sejarah matematika. TDK menghubungkan dua konsep yang tadinya tampak sama sekali berbeda — turunan (yang mengukur laju perubahan sesaat) dan integral (yang mengukur akumulasi/luas) — dan menunjukkan bahwa keduanya sebenarnya adalah operasi yang saling MEMBALIKKAN. Penemuan hubungan ini oleh Newton dan Leibniz pada abad ke-17 memberi kita jalan pintas ajaib: menghitung luas tanpa harus menjumlahkan persegi panjang satu per satu.\n\nTDK terdiri dari dua bagian yang saling melengkapi. Bagian Pertama (TDK 1) berbicara tentang fungsi akumulasi. Jika kita definisikan G(x) = ∫ dari a sampai x f(t) dt, yaitu luas di bawah kurva f dari titik tetap a sampai titik berubah x, maka turunan fungsi luas itu adalah fungsi asalnya: G'(x) = f(x). Dengan kata lain, menurunkan sebuah integral (terhadap batas atasnya) mengembalikan integrannya — bukti tegas bahwa integrasi dan diferensiasi saling meniadakan. Bagian ini juga menjamin bahwa setiap fungsi kontinu PASTI memiliki antiturunan, yaitu fungsi akumulasi G itu sendiri.\n\nBagian Kedua (TDK 2) adalah yang paling sering kita pakai untuk MENGHITUNG. Ia menyatakan: untuk menghitung ∫ dari a sampai b f(x) dx, cukup cari sebuah antiturunan F (fungsi apa saja yang turunannya adalah f), lalu hitung selisih F(b) - F(a). Inilah alasan mengapa semua keterampilan mencari antiturunan yang sudah kamu latih (aturan pangkat, substitusi) langsung menjadi berguna untuk menghitung luas dan besaran fisik secara EKSAK, bukan sekadar perkiraan.\n\nResep praktisnya sangat rapi: (1) INTEGRALKAN f untuk mendapat sebuah antiturunan F — di sini kita TIDAK perlu menuliskan +C, karena konstanta itu akan saling hilang saat dikurangkan (F(b) + C) - (F(a) + C) = F(b) - F(a); (2) MASUKKAN batas atas b ke F; (3) MASUKKAN batas bawah a ke F; (4) KURANGKAN hasil batas atas dengan hasil batas bawah. Notasi [F(x)] dari a sampai b adalah singkatan dari F(b) - F(a), dan tanda kurung siku dengan batas ini dipakai untuk merapikan pekerjaan. Untuk integral yang memerlukan substitusi, ada dua pilihan: ganti batasnya ikut ke variabel u, atau kembalikan dulu ke x baru masukkan batas x — keduanya sah asal konsisten.\n\nMengapa TDK begitu penting? Karena ia mengubah integral dari konsep abstrak (limit penjumlahan tak hingga) menjadi alat hitung yang cepat dan pasti, membuka seluruh dunia aplikasi: menghitung luas daerah, volume benda putar, panjang lintasan, jarak dari kecepatan, kerja dari gaya, dan nilai rata-rata suatu besaran. Hampir semua perhitungan integral kuantitatif di sains dan teknik bertumpu pada TDK 2. Kesalahan umum siswa: salah tanda saat mengurangkan (menghitung F(a) - F(b) alih-alih F(b) - F(a)), lupa mengevaluasi kedua batas, keliru mencari antiturunan sehingga seluruh hasil salah, dan lupa menyesuaikan batas ketika memakai substitusi. Biasakan menuliskan notasi [F(x)] dari a sampai b secara eksplisit agar tidak ada batas yang terlewat.",
+    "rumus": [
+      "TDK Bagian 1: jika G(x) = ∫ (a→x) f(t) dt dengan f kontinu, maka G'(x) = f(x)",
+      "TDK 1 dengan aturan rantai: d/dx ∫ (a→u(x)) f(t) dt = f(u(x))·u'(x)",
+      "TDK Bagian 2 (untuk menghitung): ∫ (a→b) f(x) dx = F(b) - F(a), dengan F'(x) = f(x)",
+      "Notasi evaluasi: [F(x)] dari a sampai b = F(b) - F(a)",
+      "Tidak perlu +C pada integral tentu (saling meniadakan saat dikurangkan)",
+      "Nilai rata-rata fungsi pada [a,b]: (1/(b-a))·∫ (a→b) f(x) dx",
+      "Substitusi pada integral tentu: ubah batas ikut ke variabel u, atau kembalikan ke x lebih dulu"
+    ],
+    "contoh": "Contoh 1: Hitung ∫ dari 1 sampai 3 (2x) dx dengan TDK.\n\nLangkah 1: Cari antiturunan 2x. ∫ 2x dx = x^2, sebut F(x) = x^2 (abaikan C).\n\nLangkah 2: Tulis notasi evaluasi. ∫ dari 1 sampai 3 (2x) dx = [x^2] dari 1 sampai 3.\n\nLangkah 3: Batas atas. F(3) = 9.\n\nLangkah 4: Batas bawah. F(1) = 1.\n\nLangkah 5: Kurangkan. 9 - 1 = 8. Jadi hasilnya 8 (luas di bawah y = 2x dari x = 1 ke 3).\n\nContoh 2: Hitung ∫ dari 1 sampai 4 √x dx.\n\nLangkah 1: Tulis ulang √x = x^(1/2). Antiturunannya x^(3/2)/(3/2) = (2/3)x^(3/2). Sebut F(x) = (2/3)x^(3/2).\n\nLangkah 2: Batas atas x = 4. 4^(3/2) = (√4)^3 = 2^3 = 8, jadi F(4) = (2/3)·8 = 16/3.\n\nLangkah 3: Batas bawah x = 1. 1^(3/2) = 1, jadi F(1) = (2/3)·1 = 2/3.\n\nLangkah 4: Kurangkan. F(4) - F(1) = 16/3 - 2/3 = 14/3 ≈ 4,67.\n\nContoh 3: Hitung ∫ dari 0 sampai 2 x·(x^2 + 1)^3 dx memakai substitusi dengan mengubah batas.\n\nLangkah 1: Pilih u = x^2 + 1, maka du = 2x dx, sehingga x dx = (1/2) du.\n\nLangkah 2: Ubah batas ke u. Saat x = 0, u = 0^2 + 1 = 1. Saat x = 2, u = 2^2 + 1 = 5.\n\nLangkah 3: Tulis ulang integral. ∫ dari x=0 sampai x=2 x·(x^2+1)^3 dx = (1/2)∫ dari u=1 sampai u=5 u^3 du.\n\nLangkah 4: Antiturunan u^3 adalah u^4/4. Jadi (1/2)·[u^4/4] dari 1 sampai 5 = (1/8)[u^4] dari 1 sampai 5.\n\nLangkah 5: Evaluasi. (1/8)(5^4 - 1^4) = (1/8)(625 - 1) = 624/8 = 78.",
+    "latihan": [
+      "Hitung ∫ dari 0 sampai 2 (3x^2) dx menggunakan TDK.",
+      "Hitung ∫ dari 1 sampai 4 √x dx (petunjuk: tulis √x sebagai x^(1/2) dulu).",
+      "Hitung ∫ dari 0 sampai 1 (x^2 + 2x + 1) dx dan jelaskan mengapa hasilnya positif dari sudut pandang luas.",
+      "Hitung ∫ dari 1 sampai 2 (1/x) dx dan nyatakan jawabannya dalam bentuk ln.",
+      "Hitung ∫ dari 0 sampai 3 x·√(x^2 + 16) dx dengan substitusi, ubah batasnya ke variabel u.",
+      "Gunakan TDK Bagian 1 untuk mencari G'(x) jika G(x) = ∫ dari 2 sampai x (t^3 + 1) dt."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 5.3 The Fundamental Theorem of Calculus",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "OpenStax Calculus Vol 1 — 5.5 Substitution (untuk integral tentu)",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Fundamental Theorem of Calculus",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Fundamental theorem of calculus",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-8.1",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 8,
+    "babTitle": "Aplikasi Integral",
+    "code": "8.1",
+    "title": "Luas Daerah antara Dua Kurva",
+    "ringkasan": "Setelah menguasai integral tentu dan Teorema Dasar Kalkulus, aplikasi pertama yang paling alami adalah menghitung luas daerah yang lebih rumit daripada sekadar \"di bawah satu kurva\". Kita sudah tahu ∫ dari a sampai b f(x) dx memberi luas bersih antara kurva f dan sumbu-x. Sekarang kita perluas: bagaimana menghitung luas daerah yang TERKURUNG di antara DUA kurva, katakanlah kurva atas y = f(x) dan kurva bawah y = g(x)? Ini masalah yang sangat sering muncul, misalnya menghitung luas penampang antara dua profil permukaan tanah atau dua kurva desain.\n\nJawabannya intuitif dan mengikuti pola \"iris tipis lalu jumlahkan\" yang sudah kita kenal dari jumlah Riemann. Bayangkan mengiris daerah di antara dua kurva itu menjadi banyak strip (jalur) tegak yang sangat tipis. Tinggi tiap strip adalah SELISIH antara kurva atas dan kurva bawah, yaitu [f(x) - g(x)], dan lebarnya dx. Luas satu strip adalah [f(x) - g(x)]·dx. Menjumlahkan (mengintegralkan) semua strip dari batas kiri x = a sampai batas kanan x = b memberi luas total: A = ∫ dari a sampai b [f(x) - g(x)] dx. Kunci utama yang tidak boleh keliru adalah selalu mengurangkan kurva yang berada di ATAS dengan kurva yang di BAWAH, agar tinggi strip (dan hasil integral) bernilai positif.\n\nLangkah pengerjaan yang rapi dan aman: (1) SKETSA kedua kurva, minimal kasar, agar tahu bentuk daerah dan mana kurva yang di atas pada selang yang ditinjau; (2) CARI titik potong kedua kurva dengan menyamakan f(x) = g(x) dan menyelesaikannya — titik-titik potong ini biasanya menjadi batas integrasi a dan b; (3) TENTUKAN kurva atas dengan menguji satu titik di antara batas (masukkan nilai x uji ke kedua fungsi, yang lebih besar adalah kurva atas); (4) SUSUN integral selisih [atas - bawah]; (5) HITUNG dengan TDK. Kalau kurva atas dan bawah bertukar posisi di dalam selang (saling menyilang), daerah harus dipecah menjadi beberapa bagian, masing-masing dengan selisih yang benar, lalu dijumlahkan.\n\nAda variasi penting: kadang lebih mudah mengiris secara HORIZONTAL (strip mendatar) dan mengintegralkan terhadap y, terutama bila kurva lebih gampang dinyatakan sebagai x = fungsi dari y. Dalam hal itu rumusnya A = ∫ dari c sampai d [x_kanan(y) - x_kiri(y)] dy. Pilihan iris tegak (dx) atau mendatar (dy) sebaiknya disesuaikan agar batas dan fungsi paling sederhana. Perlu diingat pula bahwa luas SELALU positif; jika perhitungan memberi hasil negatif, kemungkinan kamu membalik urutan pengurangan atau salah menentukan kurva atas.\n\nMengapa aplikasi ini penting? Selain langsung berguna untuk menghitung luas, pola pikir \"mengiris menjadi elemen kecil lalu menjumlahkan lewat integral\" adalah cara berpikir yang akan terus dipakai di aplikasi integral berikutnya — volume benda putar, panjang busur, kerja, dan pusat massa semuanya memakai kerangka yang sama. Menguasai luas antara dua kurva sekarang membangun fondasi kuat untuk topik-topik itu. Kesalahan umum siswa: lupa mencari titik potong sehingga salah batas, membalik urutan (bawah dikurangi atas) sehingga hasilnya negatif, tidak menyadari kurva saling menyilang sehingga perlu memecah integral, dan salah memilih variabel integrasi sehingga soal jadi berbelit.",
+    "rumus": [
+      "Luas di bawah satu kurva (di atas sumbu-x): A = ∫ (a→b) f(x) dx",
+      "Luas antara dua kurva (iris tegak): A = ∫ (a→b) [f_atas(x) - f_bawah(x)] dx",
+      "Luas antara dua kurva (iris mendatar): A = ∫ (c→d) [x_kanan(y) - x_kiri(y)] dy",
+      "Batas a dan b diperoleh dari titik potong: selesaikan f(x) = g(x)",
+      "Tentukan kurva atas dengan menguji satu titik di antara batas",
+      "Selalu ambil (atas - bawah) atau (kanan - kiri) agar hasil positif",
+      "Jika kurva menyilang di dalam selang, pecah integral pada titik silang"
+    ],
+    "contoh": "Contoh 1: Hitung luas daerah yang dibatasi kurva y = x^2 dan garis y = x + 2.\n\nLangkah 1: Cari titik potong. x^2 = x + 2 → x^2 - x - 2 = 0 → (x - 2)(x + 1) = 0, jadi x = -1 dan x = 2. Batas a = -1, b = 2.\n\nLangkah 2: Tentukan kurva atas. Uji x = 0: garis 0 + 2 = 2; parabola 0. Karena 2 > 0, garis y = x + 2 di ATAS.\n\nLangkah 3: Susun integral selisih. A = ∫ dari -1 sampai 2 [(x + 2) - x^2] dx.\n\nLangkah 4: Antiturunan. ∫ (x + 2 - x^2) dx = x^2/2 + 2x - x^3/3.\n\nLangkah 5: Batas atas x = 2. 2 + 4 - 8/3 = 6 - 8/3 = 10/3.\n\nLangkah 6: Batas bawah x = -1. 1/2 - 2 + 1/3 = -7/6.\n\nLangkah 7: Kurangkan. A = 10/3 - (-7/6) = 20/6 + 7/6 = 27/6 = 9/2 = 4,5 satuan luas.\n\nContoh 2: Hitung luas daerah di antara kurva y = x^2 dan garis y = 4.\n\nLangkah 1: Titik potong. x^2 = 4 → x = -2 dan x = 2. Batas -2 dan 2.\n\nLangkah 2: Kurva atas. Uji x = 0: garis 4; parabola 0. Garis y = 4 di atas.\n\nLangkah 3: Susun integral. A = ∫ dari -2 sampai 2 [4 - x^2] dx.\n\nLangkah 4: Antiturunan 4x - x^3/3. Batas atas x = 2: 8 - 8/3 = 16/3. Batas bawah x = -2: -8 + 8/3 = -16/3.\n\nLangkah 5: Kurangkan. A = 16/3 - (-16/3) = 32/3 ≈ 10,67 satuan luas.\n\nContoh 3: Hitung luas daerah yang dibatasi kurva y = √x dan garis y = x.\n\nLangkah 1: Titik potong. √x = x → x = x^2 (kuadratkan) → x^2 - x = 0 → x(x - 1) = 0, jadi x = 0 dan x = 1. Batas 0 dan 1.\n\nLangkah 2: Kurva atas. Uji x = 0,25: √0,25 = 0,5; garis 0,25. Karena 0,5 > 0,25, kurva y = √x di ATAS.\n\nLangkah 3: Susun integral. A = ∫ dari 0 sampai 1 [√x - x] dx = ∫ (x^(1/2) - x) dx.\n\nLangkah 4: Antiturunan. (2/3)x^(3/2) - x^2/2.\n\nLangkah 5: Batas atas x = 1. (2/3)·1 - 1/2 = 2/3 - 1/2 = 4/6 - 3/6 = 1/6. Batas bawah x = 0 memberi 0.\n\nLangkah 6: Kurangkan. A = 1/6 - 0 = 1/6 satuan luas.",
+    "latihan": [
+      "Hitung luas daerah di antara kurva y = x^2 dan garis y = 4 (petunjuk: cari dulu titik potongnya).",
+      "Hitung luas daerah yang dibatasi oleh y = √x dan y = x pada interval antara kedua titik potongnya.",
+      "Hitung luas daerah antara kurva y = 6 - x^2 dan garis y = 2 - x.",
+      "Hitung luas daerah yang dibatasi oleh y = x^2 dan y = 2x (petunjuk: titik potong di x = 0 dan x = 2).",
+      "Hitung luas daerah antara y = x^3 dan y = x pada selang di mana keduanya membentuk daerah tertutup (perhatikan kurva saling menyilang, mungkin perlu memecah integral).",
+      "Nyatakan luas daerah yang dibatasi x = y^2 dan x = y + 2 sebagai integral terhadap y, lalu hitung nilainya."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 6.1 Areas between Curves",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Areas Between Curves",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Area between curves",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  },
+  {
+    "id": "kalkulus-8.2",
+    "subject": "Kalkulus",
+    "semester": 1,
+    "bab": 8,
+    "babTitle": "Aplikasi Integral",
+    "code": "8.2",
+    "title": "Volume Benda Putar (Metode Cakram)",
+    "ringkasan": "Salah satu aplikasi integral yang paling memuaskan secara visual adalah menghitung volume benda putar (solid of revolution), yaitu bangun ruang yang terbentuk ketika sebuah daerah datar diputar mengelilingi sebuah sumbu. Contohnya: putar daerah di bawah kurva y = √x mengelilingi sumbu-x, dan kamu memperoleh bentuk mirip terompet; putar setengah lingkaran mengelilingi diameternya, dan kamu mendapat bola. Banyak benda nyata — tabung, kubah, corong, botol, silo, komponen mesin yang dibubut — bisa dimodelkan sebagai benda putar, sehingga kemampuan menghitung volumenya sangat praktis di rekayasa.\n\nCara memikirkannya adalah metode cakram (disk method), yang merupakan kelanjutan langsung dari pola \"iris tipis lalu jumlahkan\". Bayangkan mengiris benda putar itu menjadi banyak cakram (keping) yang sangat tipis, seperti tumpukan koin. Setiap cakram sebenarnya adalah tabung yang sangat pipih dengan jari-jari sama dengan tinggi kurva pada posisi itu, r = f(x), dan tebal dx. Volume satu tabung pipih adalah luas lingkaran alas dikali tebal, yaitu π·r^2·dx = π·[f(x)]^2·dx. Menjumlahkan (mengintegralkan) volume semua cakram dari x = a sampai x = b memberi volume total benda putar.\n\nRumus intinya: V = π·∫ dari a sampai b [f(x)]^2 dx, ketika daerah diputar mengelilingi sumbu-x. Perhatikan baik-baik bahwa f(x) DIKUADRATKAN — ini karena berasal dari rumus luas lingkaran π·r^2, dan lupa mengkuadratkan adalah kesalahan paling umum di topik ini. Langkah pengerjaannya: (1) IDENTIFIKASI jari-jari cakram; saat memutar terhadap sumbu-x, jari-jari biasanya adalah tinggi kurva r = f(x); (2) SUSUN integral π·∫ [f(x)]^2 dx dengan batas yang benar; (3) SEDERHANAKAN integran (sering (√x)^2 = x menyederhanakan banyak); (4) HITUNG dengan TDK; (5) kalikan hasilnya dengan π.\n\nAda beberapa variasi yang perlu dikenali. Bila daerah diputar mengelilingi sumbu-y, kita menyatakan kurva sebagai x = g(y) dan mengiris cakram mendatar: V = π·∫ dari c sampai d [g(y)]^2 dy. Bila daerah yang diputar memiliki \"lubang\" di tengah (misalnya daerah antara dua kurva diputar), kita memakai metode cincin/washer, yaitu selisih dua cakram: V = π·∫ [R_luar^2 - R_dalam^2] dx, di mana R_luar dan R_dalam adalah jari-jari tepi luar dan tepi dalam. Metode cakram adalah kasus khusus washer ketika tidak ada lubang (R_dalam = 0). Memutar mengelilingi sumbu selain sumbu koordinat (misalnya garis y = 2) hanya menggeser rumus jari-jari, bukan mengubah gagasan dasarnya.\n\nMengapa aplikasi ini penting? Selain menghitung volume benda simetris putar secara eksak, metode cakram memperkuat pola pikir integral sebagai \"penjumlahan elemen tak-hingga kecil\", pola yang menjadi bahasa umum seluruh fisika dan rekayasa. Bagi calon insinyur tambang, kemampuan menghitung volume dari bentuk yang berputar berguna untuk menaksir volume tangki, silo penyimpanan, corong, atau timbunan material yang simetris terhadap suatu sumbu. Kesalahan umum siswa: lupa mengkuadratkan jari-jari, lupa mengalikan dengan π, salah mengidentifikasi jari-jari saat sumbu putarnya bukan sumbu-x, dan memakai metode cakram padahal daerahnya berlubang (seharusnya washer). Selalu gambar sketsa cakram wakil untuk memastikan jari-jari yang benar.",
+    "rumus": [
+      "Volume satu cakram tipis: dV = π·r^2·dx dengan r = f(x)",
+      "Metode cakram (putar terhadap sumbu-x): V = π·∫ (a→b) [f(x)]^2 dx",
+      "Putar terhadap sumbu-y: V = π·∫ (c→d) [g(y)]^2 dy, dengan x = g(y)",
+      "Metode cincin/washer (ada lubang): V = π·∫ (a→b) [R_luar^2 - R_dalam^2] dx",
+      "Putar terhadap garis y = k: jari-jari menjadi |f(x) - k|",
+      "Ingat: fungsi jari-jari harus DIKUADRATKAN sebelum diintegralkan, dan hasil dikali π"
+    ],
+    "contoh": "Contoh 1: Daerah di bawah kurva y = √x dari x = 0 sampai x = 4 diputar mengelilingi sumbu-x. Hitung volumenya.\n\nLangkah 1: Jari-jari cakram. Saat diputar terhadap sumbu-x, r = f(x) = √x.\n\nLangkah 2: Rumus cakram. V = π·∫ dari 0 sampai 4 (√x)^2 dx.\n\nLangkah 3: Sederhanakan integran. (√x)^2 = x, jadi V = π·∫ dari 0 sampai 4 x dx.\n\nLangkah 4: Antiturunan. ∫ x dx = x^2/2.\n\nLangkah 5: Evaluasi. [x^2/2] dari 0 sampai 4 = 16/2 - 0 = 8.\n\nLangkah 6: Kalikan π. V = 8π ≈ 25,13 satuan volume.\n\nContoh 2: Daerah di bawah y = x^2 dari x = 0 sampai x = 2 diputar mengelilingi sumbu-x. Hitung volumenya.\n\nLangkah 1: Jari-jari r = x^2.\n\nLangkah 2: Rumus. V = π·∫ dari 0 sampai 2 (x^2)^2 dx = π·∫ dari 0 sampai 2 x^4 dx.\n\nLangkah 3: Antiturunan x^4 adalah x^5/5.\n\nLangkah 4: Evaluasi. [x^5/5] dari 0 sampai 2 = 32/5 - 0 = 32/5.\n\nLangkah 5: Kalikan π. V = 32π/5 ≈ 20,11 satuan volume.\n\nContoh 3 (washer): Daerah antara y = x dan y = x^2 (dari x = 0 sampai x = 1) diputar mengelilingi sumbu-x. Hitung volumenya.\n\nLangkah 1: Tentukan kurva luar dan dalam. Uji x = 0,5: y = x memberi 0,5; y = x^2 memberi 0,25. Jadi y = x lebih jauh dari sumbu (jari-jari luar R = x) dan y = x^2 lebih dekat (jari-jari dalam r = x^2).\n\nLangkah 2: Rumus washer. V = π·∫ dari 0 sampai 1 [R^2 - r^2] dx = π·∫ dari 0 sampai 1 [x^2 - x^4] dx.\n\nLangkah 3: Antiturunan. ∫ (x^2 - x^4) dx = x^3/3 - x^5/5.\n\nLangkah 4: Evaluasi dari 0 sampai 1. (1/3 - 1/5) - 0 = 5/15 - 3/15 = 2/15.\n\nLangkah 5: Kalikan π. V = 2π/15 ≈ 0,42 satuan volume.",
+    "latihan": [
+      "Daerah di bawah y = x dari x = 0 sampai x = 3 diputar mengelilingi sumbu-x. Hitung volume benda putarnya.",
+      "Daerah di bawah y = x^2 dari x = 0 sampai x = 2 diputar mengelilingi sumbu-x. Hitung volumenya (petunjuk: (x^2)^2 = x^4).",
+      "Daerah di bawah y = √x dari x = 1 sampai x = 4 diputar mengelilingi sumbu-x. Susun dan hitung integral volumenya.",
+      "Daerah di bawah y = √(9 - x^2) dari x = -3 sampai x = 3 diputar mengelilingi sumbu-x. Hitung volumenya dan periksa apakah sama dengan rumus volume bola.",
+      "Daerah di bawah y = 2x dari x = 0 sampai x = 1 diputar mengelilingi sumbu-x. Hitung volumenya, lalu bandingkan dengan rumus volume kerucut.",
+      "Daerah antara y = √x dan y = x (dari x = 0 sampai x = 1) diputar mengelilingi sumbu-x. Gunakan metode cincin (washer) untuk menyusun dan menghitung volumenya."
+    ],
+    "sumber": [
+      {
+        "label": "OpenStax Calculus Vol 1 — 6.2 Determining Volumes by Slicing (Disk/Washer)",
+        "url": "https://openstax.org/details/books/calculus-volume-1"
+      },
+      {
+        "label": "MIT OCW 18.01SC — Volumes by Disks and Shells",
+        "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      },
+      {
+        "label": "Khan Academy — Volume: disc method",
+        "url": "https://www.khanacademy.org/math/calculus-1"
+      }
+    ]
+  }
+]
